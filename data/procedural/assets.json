@@ -1,0 +1,50 @@
+{
+  "gz": {
+    "filename": "procedural-gz.tar.zst",
+    "bytes": 288066855,
+    "sha256": "22c1d5dbc3a2d0c8f932702b3e7f392826f7848560d3f949e19cbb3a34edff31",
+    "frames": 250,
+    "point_count_range": [
+      95136,
+      95136
+    ],
+    "point_count_total": 23784000,
+    "numpy_version": "2.5.3",
+    "pairs_per_point": [
+      "track_id",
+      "sample_id"
+    ]
+  },
+  "dg": {
+    "filename": "procedural-dg.tar.zst",
+    "bytes": 265216724,
+    "sha256": "3d5ca1e438c222c91f01a626c1656850394acf7e75c1fb85dbea81509df6c011",
+    "frames": 250,
+    "point_count_range": [
+      74880,
+      95136
+    ],
+    "point_count_total": 21857472,
+    "numpy_version": "2.5.3",
+    "pairs_per_point": [
+      "track_id",
+      "sample_id"
+    ]
+  },
+  "long360": {
+    "filename": "procedural-long360.tar.zst",
+    "bytes": 792824375,
+    "sha256": "f525a5ab9b0bce738d0a5083990dca2f538d91467c973752213bbf6ed80a5980",
+    "frames": 700,
+    "point_count_range": [
+      74880,
+      95136
+    ],
+    "point_count_total": 65159616,
+    "numpy_version": "2.5.3",
+    "pairs_per_point": [
+      "track_id",
+      "sample_id"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "fps": 25,
+  "delay_frames": 5,
+  "tile_widths_m": [
+    1,
+    2,
+    4
+  ],
+  "method": "Current native points inside the ball-following frustum are covered when their tile contained any in-frustum point five timestamps earlier. Require six consecutive valid ball targets. Ball samples use track_id 0. Recall pools sample counts. Full ball loss requires an in-frustum ball and zero covered ball samples.",
+  "verification": "Per-frame counts for all objects and all three tile widths match procedural_workload_frames.csv.",
+  "sequences": {
+    "gz": {
+      "1": {
+        "frames": 245,
+        "all_in_frustum": 14914141,
+        "all_delivered": 12897359,
+        "all_recall": 0.8647738411484778,
+        "ball_in_frustum": 376320,
+        "ball_delivered": 203673,
+        "ball_recall": 0.5412228954081633,
+        "full_ball_loss_frames": 85,
+        "partial_ball_loss_frames": 63
+      },
+      "2": {
+        "frames": 245,
+        "all_in_frustum": 14914141,
+        "all_delivered": 14213106,
+        "all_recall": 0.9529952814580471,
+        "ball_in_frustum": 376320,
+        "ball_delivered": 288735,
+        "ball_recall": 0.7672592474489796,
+        "full_ball_loss_frames": 42,
+        "partial_ball_loss_frames": 31
+      },
+      "4": {
+        "frames": 245,
+        "all_in_frustum": 14914141,
+        "all_delivered": 14693515,
+        "all_recall": 0.9852069254273511,
+        "ball_in_frustum": 376320,
+        "ball_delivered": 350627,
+        "ball_recall": 0.9317256590136055,
+        "full_ball_loss_frames": 13,
+        "partial_ball_loss_frames": 7
+      }
+    },
+    "dg": {
+      "1": {
+        "frames": 71,
+        "all_in_frustum": 4383085,
+        "all_delivered": 3929101,
+        "all_recall": 0.8964236376889794,
+        "ball_in_frustum": 109056,
+        "ball_delivered": 75578,
+        "ball_recall": 0.6930200997652582,
+        "full_ball_loss_frames": 12,
+        "partial_ball_loss_frames": 20
+      },
+      "2": {
+        "frames": 71,
+        "all_in_frustum": 4383085,
+        "all_delivered": 4257382,
+        "all_recall": 0.9713208847193244,
+        "ball_in_frustum": 109056,
+        "ball_delivered": 101397,
+        "ball_recall": 0.9297700264084507,
+        "full_ball_loss_frames": 0,
+        "partial_ball_loss_frames": 10
+      },
+      "4": {
+        "frames": 71,
+        "all_in_frustum": 4383085,
+        "all_delivered": 4306138,
+        "all_recall": 0.9824445567448498,
+        "ball_in_frustum": 109056,
+        "ball_delivered": 103131,
+        "ball_recall": 0.9456701144366197,
+        "full_ball_loss_frames": 0,
+        "partial_ball_loss_frames": 7
+      }
+    },
+    "long360": {
+      "1": {
+        "frames": 422,
+        "all_in_frustum": 24746118,
+        "all_delivered": 19042084,
+        "all_recall": 0.769497825881215,
+        "ball_in_frustum": 648192,
+        "ball_delivered": 268466,
+        "ball_recall": 0.41417666370458134,
+        "full_ball_loss_frames": 196,
+        "partial_ball_loss_frames": 112
+      },
+      "2": {
+        "frames": 422,
+        "all_in_frustum": 24746118,
+        "all_delivered": 22213661,
+        "all_recall": 0.8976624535614031,
+        "ball_in_frustum": 648192,
+        "ball_delivered": 457641,
+        "ball_recall": 0.706026917950237,
+        "full_ball_loss_frames": 105,
+        "partial_ball_loss_frames": 44
+      },
+      "4": {
+        "frames": 422,
+        "all_in_frustum": 24746118,
+        "all_delivered": 23392168,
+        "all_recall": 0.9452863677446297,
+        "ball_in_frustum": 648192,
+        "ball_delivered": 573647,
+        "ball_recall": 0.8849954951619273,
+        "full_ball_loss_frames": 39,
+        "partial_ball_loss_frames": 25
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "scope": "In-frame joint and ball center rays against court frame strips, support, and conservative capsules for ring, net and arm. No inter-player occlusion.",
+  "baseline": "Unadjusted 2.5 m rig",
+  "frames": 700,
+  "joint_samples": 83616,
+  "ball_samples": 521,
+  "samples": 84137,
+  "cameras": [
+    {
+      "camera": "VVCam_000",
+      "old_hits": 5,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_001",
+      "old_hits": 56,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_002",
+      "old_hits": 1,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_003",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_004",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_005",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_006",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_007",
+      "old_hits": 1,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_008",
+      "old_hits": 23,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_009",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_010",
+      "old_hits": 50,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_011",
+      "old_hits": 421,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_012",
+      "old_hits": 81820,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_013",
+      "old_hits": 817,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_014",
+      "old_hits": 274,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_015",
+      "old_hits": 2,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_016",
+      "old_hits": 1,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_017",
+      "old_hits": 5,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_018",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_019",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_020",
+      "old_hits": 5,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_021",
+      "old_hits": 2,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_022",
+      "old_hits": 5,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_023",
+      "old_hits": 18,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_024",
+      "old_hits": 2,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_025",
+      "old_hits": 132,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_026",
+      "old_hits": 585,
+      "new_hits": 1,
+      "ball_hits": 1
+    },
+    {
+      "camera": "VVCam_027",
+      "old_hits": 77561,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_028",
+      "old_hits": 3242,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_029",
+      "old_hits": 790,
+      "new_hits": 1,
+      "ball_hits": 1
+    }
+  ],
+  "minimum_clear_views": 10,
+  "previous_minimum_clear_views": 12,
+  "minimum_joint_views": 10,
+  "minimum_ball_views": 12
+}

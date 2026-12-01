@@ -1,0 +1,180 @@
+[
+  {
+    "sequence": "GZ",
+    "frames": 250,
+    "fps": 25,
+    "landmark_order": [
+      "nose",
+      "left_eye",
+      "right_eye",
+      "left_ear",
+      "right_ear",
+      "left_shoulder",
+      "right_shoulder",
+      "left_elbow",
+      "right_elbow",
+      "left_wrist",
+      "right_wrist",
+      "left_hip",
+      "right_hip",
+      "left_knee",
+      "right_knee",
+      "left_ankle",
+      "right_ankle"
+    ],
+    "landmark_provenance_counts": {
+      "observed": 41665,
+      "interpolated": 826,
+      "multiview_recovered": 9
+    },
+    "ball_provenance_counts": {
+      "observed": 239,
+      "interpolated": 11
+    },
+    "court_corners_m": [
+      [
+        0.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        -7.5,
+        0.0
+      ],
+      [
+        0.0,
+        -7.5,
+        0.0
+      ]
+    ],
+    "source_dataset_revision": "8592b0ddd27938e2c12dbd592fca2ecca54dec38",
+    "input_pose_sha256": "12d48864a77d4bad360dc8453cfc33ad353a582754a5333297c1be6c8cf3afb1",
+    "fitted_motion_sha256": "7c2975f63eb55709854faa5c2d1d18ea2978acb322bc02a06fecec1921c7ea2f"
+  },
+  {
+    "sequence": "DG",
+    "frames": 250,
+    "fps": 25,
+    "landmark_order": [
+      "nose",
+      "left_eye",
+      "right_eye",
+      "left_ear",
+      "right_ear",
+      "left_shoulder",
+      "right_shoulder",
+      "left_elbow",
+      "right_elbow",
+      "left_wrist",
+      "right_wrist",
+      "left_hip",
+      "right_hip",
+      "left_knee",
+      "right_knee",
+      "left_ankle",
+      "right_ankle"
+    ],
+    "landmark_provenance_counts": {
+      "observed": 37758,
+      "interpolated": 1887,
+      "missing": 774,
+      "multiview_recovered": 1707
+    },
+    "ball_provenance_counts": {
+      "missing": 133,
+      "observed": 100,
+      "interpolated": 17
+    },
+    "court_corners_m": [
+      [
+        0.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        -7.5,
+        0.0
+      ],
+      [
+        0.0,
+        -7.5,
+        0.0
+      ]
+    ],
+    "source_dataset_revision": "8592b0ddd27938e2c12dbd592fca2ecca54dec38",
+    "input_pose_sha256": "0d2d8fda1f8c97bcc3b5ce526f36413ba3c9c773d1833cdd898e88b3c6fa6ea7",
+    "fitted_motion_sha256": "4e5413fef25dd40e6d22e2a21f96fa128bd0293aa7db5052cce1c7eaecb3f546"
+  },
+  {
+    "sequence": "LONG360",
+    "frames": 700,
+    "fps": 25,
+    "landmark_order": [
+      "nose",
+      "left_eye",
+      "right_eye",
+      "left_ear",
+      "right_ear",
+      "left_shoulder",
+      "right_shoulder",
+      "left_elbow",
+      "right_elbow",
+      "left_wrist",
+      "right_wrist",
+      "left_hip",
+      "right_hip",
+      "left_knee",
+      "right_knee",
+      "left_ankle",
+      "right_ankle"
+    ],
+    "landmark_provenance_counts": {
+      "observed": 114912,
+      "interpolated": 2069,
+      "multiview_recovered": 1025,
+      "missing": 467
+    },
+    "ball_provenance_counts": {
+      "missing": 179,
+      "observed": 456,
+      "interpolated": 65
+    },
+    "court_corners_m": [
+      [
+        0.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        7.5,
+        0.0
+      ],
+      [
+        28.0,
+        -7.5,
+        0.0
+      ],
+      [
+        0.0,
+        -7.5,
+        0.0
+      ]
+    ],
+    "source_dataset_revision": "8592b0ddd27938e2c12dbd592fca2ecca54dec38",
+    "input_pose_sha256": "b1b416749863063102cf39d22d296573b739d7859ef37ffd8a50f06059545cca",
+    "fitted_motion_sha256": "fd652077526a30f43f51eb3d806b21792f5a8277c1e942193261cd5aeceb5321"
+  }
+]

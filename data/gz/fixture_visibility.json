@@ -1,0 +1,188 @@
+{
+  "scope": "In-frame rays to 12 FK joints/player and ball centers, conservative closed fixture boxes, no inter-player occlusion.",
+  "samples": 30250,
+  "cameras": [
+    {
+      "camera": "VVCam_000",
+      "old_hits": 10,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_001",
+      "old_hits": 2,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_002",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_003",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_004",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_005",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_006",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_007",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_008",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_009",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_010",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_011",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_012",
+      "old_hits": 30250,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_013",
+      "old_hits": 140,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_014",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_015",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_016",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_017",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_018",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_019",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_020",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_021",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_022",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_023",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_024",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_025",
+      "old_hits": 0,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_026",
+      "old_hits": 701,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_027",
+      "old_hits": 27710,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_028",
+      "old_hits": 4549,
+      "new_hits": 0,
+      "ball_hits": 0
+    },
+    {
+      "camera": "VVCam_029",
+      "old_hits": 539,
+      "new_hits": 0,
+      "ball_hits": 0
+    }
+  ],
+  "minimum_clear_views": 13,
+  "previous_minimum_clear_views": 12
+}

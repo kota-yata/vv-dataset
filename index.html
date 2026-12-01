@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MPSVV · Basketball volumetric video</title><meta name="description" content="Court-scale basketball motion, virtual camera calibrations and dynamic color point clouds for reproducible multimedia experiments."><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="./" class="mark">MPSVV</a><nav><a href="#sequences">Sequences</a><a href="#access">Data access</a><a href="https://github.com/kota-yata/vv-dataset">GitHub ↗</a></nav></header>
+<main><section class="hero"><div><h1>Court-scale<br>basketball in motion</h1><p>Player and ball motion in three basketball sequences, reconstructed from multi-view video in a common court coordinate system.</p><a class="action" href="#sequences">Browse the sequences ↓</a></div><figure><img src="media/gz-trajectories.svg" alt="Overhead plot of ten player trajectories and the ball in GZ"><figcaption>GZ, 10 seconds · Player hips in teal and white, ball in orange</figcaption></figure></section>
+<section id="sequences"><h2>Sequences</h2><p class="sub">25 frames per second · 28 × 15 m court · 30 calibrated virtual views per sequence</p>
+<div class="table"><table><thead><tr><th>Sequence</th><th>Duration</th><th>Ball coverage</th><th>Downloads</th></tr></thead><tbody>
+<tr><th>GZ</th><td>10 s</td><td>250 / 250 frames</td><td><a href="data/gz/motion.jsonl.gz">Motion</a> <a href="data/gz/cameras.json">Cameras</a> <a href="data/gz/camera_layout.svg">Layout</a></td></tr>
+<tr><th>DG</th><td>10 s</td><td>117 / 250 frames</td><td><a href="data/dg/motion.jsonl.gz">Motion</a> <a href="data/dg/cameras.json">Cameras</a> <a href="data/dg/camera_layout.svg">Layout</a></td></tr>
+<tr><th>Long360</th><td>28 s</td><td>521 / 700 frames</td><td><a href="data/long360/motion.jsonl.gz">Motion</a> <a href="data/long360/cameras.json">Cameras</a> <a href="data/long360/camera_layout.svg">Layout</a></td></tr>
+</tbody></table></div></section>
+<section id="access"><h2>Data access</h2><p>Motion files carry a timestamp, track identifiers, 17 landmarks per player, and a ball center where available. Provenance is retained for reconstructed, recovered and interpolated positions. Each timestamp uses the same metric court frame.</p><div class="links"><a href="https://github.com/kota-yata/vv-dataset#motion-and-calibration">Schema and Python example ↗</a><a href="data/sequences.json">Sequence metadata</a><a href="https://github.com/kota-yata/vv-dataset/blob/main/LICENSE-Data.md">Credits and terms ↗</a></div></section></main>
+<footer>MPSVV <a href="https://huggingface.co/datasets/BestWJH/VRU_Basketball">Source motion · VRU Basketball ↗</a></footer>
+</body></html>

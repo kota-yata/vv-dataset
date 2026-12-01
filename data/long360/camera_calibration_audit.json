@@ -1,0 +1,197 @@
+{
+  "status": "complete",
+  "minimum_camera_count": 11,
+  "sample_count": 10602,
+  "heights_m": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "actual_saved_ue_camera_parameters": true,
+  "records": [
+    {
+      "camera": "VVCam_000",
+      "clearance_m": 2.5,
+      "height_m": 3.05,
+      "geometric_coverage_fraction": 0.9437841916619506
+    },
+    {
+      "camera": "VVCam_001",
+      "clearance_m": 2.5,
+      "height_m": 2.4,
+      "geometric_coverage_fraction": 0.785323523863422
+    },
+    {
+      "camera": "VVCam_002",
+      "clearance_m": 2.5,
+      "height_m": 6.8,
+      "geometric_coverage_fraction": 0.8073948311639313
+    },
+    {
+      "camera": "VVCam_003",
+      "clearance_m": 2.5,
+      "height_m": 3.2,
+      "geometric_coverage_fraction": 0.7506130918694586
+    },
+    {
+      "camera": "VVCam_004",
+      "clearance_m": 2.5,
+      "height_m": 5.0,
+      "geometric_coverage_fraction": 0.745048104131296
+    },
+    {
+      "camera": "VVCam_005",
+      "clearance_m": 2.5,
+      "height_m": 6.8,
+      "geometric_coverage_fraction": 0.7768345595170723
+    },
+    {
+      "camera": "VVCam_006",
+      "clearance_m": 2.5,
+      "height_m": 3.2,
+      "geometric_coverage_fraction": 0.7506130918694586
+    },
+    {
+      "camera": "VVCam_007",
+      "clearance_m": 2.5,
+      "height_m": 5.0,
+      "geometric_coverage_fraction": 0.7975853612525938
+    },
+    {
+      "camera": "VVCam_008",
+      "clearance_m": 2.5,
+      "height_m": 2.4,
+      "geometric_coverage_fraction": 0.8345595170722505
+    },
+    {
+      "camera": "VVCam_009",
+      "clearance_m": 2.5,
+      "height_m": 3.2,
+      "geometric_coverage_fraction": 0.931899641577061
+    },
+    {
+      "camera": "VVCam_010",
+      "clearance_m": 2.5,
+      "height_m": 1.2,
+      "geometric_coverage_fraction": 0.8975664968873798
+    },
+    {
+      "camera": "VVCam_011",
+      "clearance_m": 2.5,
+      "height_m": 1.2,
+      "geometric_coverage_fraction": 0.8940765893227693
+    },
+    {
+      "camera": "VVCam_012",
+      "clearance_m": 2.5,
+      "height_m": 1.2,
+      "geometric_coverage_fraction": 0.8927560837577816
+    },
+    {
+      "camera": "VVCam_013",
+      "clearance_m": 2.5,
+      "height_m": 1.2,
+      "geometric_coverage_fraction": 0.8923787964534994
+    },
+    {
+      "camera": "VVCam_014",
+      "clearance_m": 2.5,
+      "height_m": 1.2,
+      "geometric_coverage_fraction": 0.8975664968873798
+    },
+    {
+      "camera": "VVCam_015",
+      "clearance_m": 2.5,
+      "height_m": 1.6,
+      "geometric_coverage_fraction": 0.9269005847953217
+    },
+    {
+      "camera": "VVCam_016",
+      "clearance_m": 2.5,
+      "height_m": 1.6,
+      "geometric_coverage_fraction": 0.857008111677042
+    },
+    {
+      "camera": "VVCam_017",
+      "clearance_m": 2.5,
+      "height_m": 1.6,
+      "geometric_coverage_fraction": 0.7905112242973024
+    },
+    {
+      "camera": "VVCam_018",
+      "clearance_m": 2.5,
+      "height_m": 3.2,
+      "geometric_coverage_fraction": 0.7506130918694586
+    },
+    {
+      "camera": "VVCam_019",
+      "clearance_m": 2.5,
+      "height_m": 5.0,
+      "geometric_coverage_fraction": 0.745048104131296
+    },
+    {
+      "camera": "VVCam_020",
+      "clearance_m": 2.5,
+      "height_m": 6.8,
+      "geometric_coverage_fraction": 0.7734389737785323
+    },
+    {
+      "camera": "VVCam_021",
+      "clearance_m": 2.5,
+      "height_m": 3.2,
+      "geometric_coverage_fraction": 0.7375966798717223
+    },
+    {
+      "camera": "VVCam_022",
+      "clearance_m": 2.5,
+      "height_m": 4.65,
+      "geometric_coverage_fraction": 0.7673080550839464
+    },
+    {
+      "camera": "VVCam_023",
+      "clearance_m": 2.5,
+      "height_m": 5.25,
+      "geometric_coverage_fraction": 0.8780418788907753
+    },
+    {
+      "camera": "VVCam_024",
+      "clearance_m": 2.5,
+      "height_m": 2.85,
+      "geometric_coverage_fraction": 0.9303904923599321
+    },
+    {
+      "camera": "VVCam_025",
+      "clearance_m": 2.5,
+      "height_m": 1.65,
+      "geometric_coverage_fraction": 0.9021882663648368
+    },
+    {
+      "camera": "VVCam_026",
+      "clearance_m": 2.5,
+      "height_m": 0.65,
+      "geometric_coverage_fraction": 0.8883229579324655
+    },
+    {
+      "camera": "VVCam_027",
+      "clearance_m": 2.5,
+      "height_m": 0.85,
+      "geometric_coverage_fraction": 0.8889832107149594
+    },
+    {
+      "camera": "VVCam_028",
+      "clearance_m": 2.5,
+      "height_m": 0.6,
+      "geometric_coverage_fraction": 0.8876627051499717
+    },
+    {
+      "camera": "VVCam_029",
+      "clearance_m": 2.5,
+      "height_m": 1.85,
+      "geometric_coverage_fraction": 0.9022825881909073
+    }
+  ],
+  "limitation": "Geometric frustum coverage; dynamic occlusion is not excluded."
+}

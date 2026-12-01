@@ -1,40 +1,128 @@
 {
-  "frames": 250,
-  "track_ids": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    11
-  ],
-  "seed": 2027,
-  "draws": 1000,
-  "method": "Independent per-player uniform circular integer time offsets; ball trajectory remains fixed. Horizontal distances between centers, including airborne ball samples.",
-  "metric_order": [
-    "mean_nearest_pelvis_horizontal_distance_m",
-    "fraction_with_a_pelvis_within_2m"
-  ],
-  "synchronized": [
-    0.9526506007961286,
-    0.848
-  ],
-  "shifted_quantiles": {
-    "0.025": [
-      1.2231388719696918,
-      0.11590000000000002
+  "gz": {
+    "frames": 250,
+    "ball_frames": 250,
+    "track_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11
     ],
-    "0.5": [
-      2.895715691651265,
-      0.334
+    "minimum_players_across_native_frames": 10,
+    "seed": 2027,
+    "draws": 1000,
+    "method": "Independent per-player uniform circular integer time shifts, including missing hips; ball remains fixed. Horizontal distances to midpoint of two valid hips, on ball-valid frames, including interpolated samples.",
+    "metric_order": [
+      "mean_nearest_pelvis_horizontal_distance_m",
+      "fraction_with_a_pelvis_within_2m"
     ],
-    "0.975": [
-      4.441610314295466,
-      0.8400999999999998
-    ]
+    "synchronized": [
+      0.9526506007961288,
+      0.848
+    ],
+    "shifted_quantiles": {
+      "0.025": [
+        1.2231388719696918,
+        0.11590000000000002
+      ],
+      "0.5": [
+        2.895715691651265,
+        0.334
+      ],
+      "0.975": [
+        4.441610314295466,
+        0.8400999999999998
+      ]
+    }
+  },
+  "dg": {
+    "frames": 250,
+    "ball_frames": 117,
+    "track_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      14
+    ],
+    "minimum_players_across_native_frames": 9,
+    "seed": 2027,
+    "draws": 1000,
+    "method": "Independent per-player uniform circular integer time shifts, including missing hips; ball remains fixed. Horizontal distances to midpoint of two valid hips, on ball-valid frames, including interpolated samples.",
+    "metric_order": [
+      "mean_nearest_pelvis_horizontal_distance_m",
+      "fraction_with_a_pelvis_within_2m"
+    ],
+    "synchronized": [
+      0.5145842423380057,
+      1.0
+    ],
+    "shifted_quantiles": {
+      "0.025": [
+        0.8743329916237846,
+        0.5128205128205128
+      ],
+      "0.5": [
+        1.5072869008242107,
+        0.7521367521367521
+      ],
+      "0.975": [
+        2.1206302413195206,
+        0.9829059829059829
+      ]
+    }
+  },
+  "long360": {
+    "frames": 700,
+    "ball_frames": 521,
+    "track_ids": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13
+    ],
+    "minimum_players_across_native_frames": 9,
+    "seed": 2027,
+    "draws": 1000,
+    "method": "Independent per-player uniform circular integer time shifts, including missing hips; ball remains fixed. Horizontal distances to midpoint of two valid hips, on ball-valid frames, including interpolated samples.",
+    "metric_order": [
+      "mean_nearest_pelvis_horizontal_distance_m",
+      "fraction_with_a_pelvis_within_2m"
+    ],
+    "synchronized": [
+      0.8876849999218167,
+      0.9232245681381958
+    ],
+    "shifted_quantiles": {
+      "0.025": [
+        2.081574534354077,
+        0.20153550863723607
+      ],
+      "0.5": [
+        3.009248094900296,
+        0.3570057581573896
+      ],
+      "0.975": [
+        4.277889738868912,
+        0.6008157389635317
+      ]
+    }
   }
 }

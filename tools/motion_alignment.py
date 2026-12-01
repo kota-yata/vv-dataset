@@ -1,57 +1,68 @@
-"""Measure horizontal ball-to-player proximity before and after temporal shifts.
+"""Compare synchronized and time-shifted player locations against the ball.
 
-Run from any directory with Python >=3.10 and NumPy. Adjacent frames are
-correlated; quantiles below describe offset combinations and are not confidence
-intervals for games. No ball-possession or viewer annotations are used.
+Uses the released per-frame landmarks. Quantiles summarize the offset draws
+within a clip, rather than uncertainty across matches.
 """
 import argparse
-import csv
+import gzip
 import json
 from pathlib import Path
 
 import numpy as np
 
-HERE = Path(__file__).parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
-def load_xy(path):
-    with path.open() as f:
-        rows = list(csv.DictReader(f))
-    return rows, np.array([[float(r['x_m']), float(r['y_m'])] for r in rows])
+def measure(players, ball):
+    nearest = np.nanmin(np.linalg.norm(players - ball[:, None], axis=2), axis=1)
+    if not np.isfinite(nearest).all():
+        raise ValueError('A sampled frame lacks any usable player centers')
+    return np.array([np.mean(nearest), np.mean(nearest <= 2.)])
 
 
-def metrics(players, ball):
-    nearest = np.linalg.norm(players-ball[:, None],axis=2).min(axis=1)
-    return np.array([np.mean(nearest), np.mean(nearest<=2.)])
+def analyze(path):
+    with gzip.open(path,'rt') as f:
+        motion = [json.loads(line) for line in f]
+    n = len(motion)
+    assert [r['frame'] for r in motion] == list(range(n))
+    ids = sorted({p['id'] for r in motion for p in r['players']})
+    pos = np.full((n,len(ids),2), np.nan)
+    ball = np.full((n,2), np.nan)
+    for i, r in enumerate(motion):
+        if r['ball_m'] is not None:
+            ball[i] = r['ball_m'][:2]
+        for p in r['players']:
+            hips = p['landmarks_m'][11:13]
+            if all(v is not None for v in hips):
+                pos[i,ids.index(p['id'])] = np.mean(hips,axis=0)[:2]
+    valid = np.isfinite(ball).all(axis=1)
+    actual = measure(pos[valid],ball[valid])
+    rng = np.random.default_rng(2027)
+    t = np.arange(n)[:, None]
+    samples = []
+    for _ in range(1000):
+        offsets = rng.integers(n, size=len(ids))
+        shifted = pos[(t+offsets)%n,np.arange(len(ids))]
+        samples.append(measure(shifted[valid],ball[valid]))
+    counts = np.isfinite(pos[:,:,0]).sum(axis=1)
+    return dict(frames=n,ball_frames=int(valid.sum()),track_ids=ids,
+                minimum_players_across_native_frames=int(counts.min()),
+                seed=2027,draws=len(samples),
+                method='Independent per-player uniform circular integer time shifts, including missing hips; ball remains fixed. Horizontal distances to midpoint of two valid hips, on ball-valid frames, including interpolated samples.',
+                metric_order=['mean_nearest_pelvis_horizontal_distance_m','fraction_with_a_pelvis_within_2m'],
+                synchronized=actual.tolist(),
+                shifted_quantiles={str(q):np.quantile(samples,q,axis=0).tolist() for q in (.025,.5,.975)})
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--ball',type=Path,default=HERE/'gz_ball_view_targets.csv')
-    parser.add_argument('--players',type=Path,default=HERE/'gz_player_centers.csv')
-    parser.add_argument('--output',type=Path,default=Path('results/motion_alignment.json'))
+    parser.add_argument('--data', type=Path, default=ROOT/'data')
+    parser.add_argument('--output', type=Path, default=Path('results/motion_alignment.json'))
     args = parser.parse_args()
-    ball_rows, ball = load_xy(args.ball)
-    player_rows, positions = load_xy(args.players)
-    n = len(ball)
-    ids = sorted({int(r['track_id']) for r in player_rows})
-    assert [int(r['frame']) for r in ball_rows] == list(range(n))
-    keys = [(int(r['frame']),int(r['track_id'])) for r in player_rows]
-    assert keys == [(i,tid) for i in range(n) for tid in ids]
-    positions = positions.reshape(n,len(ids),2)
-    observed = metrics(positions,ball)
-    rng = np.random.default_rng(2027)
-    time = np.arange(n)[:,None]
-    shifts = np.stack([metrics(positions[(time+rng.integers(n,size=len(ids)))%n,np.arange(len(ids))], ball)
-                       for _ in range(1000)])
-    result = dict(frames=n,track_ids=ids,seed=2027,draws=len(shifts),
-                  method='Independent per-player uniform circular integer time offsets; ball trajectory remains fixed. Horizontal distances between centers, including airborne ball samples.',
-                  metric_order=['mean_nearest_pelvis_horizontal_distance_m','fraction_with_a_pelvis_within_2m'],
-                  synchronized=observed.tolist(),
-                  shifted_quantiles={str(q):np.quantile(shifts,q,axis=0).tolist() for q in (.025,.5,.975)})
+    reports = {seq:analyze(args.data/seq/'motion.jsonl.gz') for seq in ('gz','dg','long360')}
     args.output.parent.mkdir(parents=True,exist_ok=True)
-    args.output.write_text(json.dumps(result,indent=2)+'\n')
-    print(json.dumps(result,indent=2))
+    args.output.write_text(json.dumps(reports,indent=2)+'\n')
+    print(json.dumps({seq:r['synchronized'] for seq,r in reports.items()}))
 
 
 if __name__=='__main__':

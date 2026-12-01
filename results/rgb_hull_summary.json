@@ -1,0 +1,121 @@
+{
+  "w": 1024,
+  "h": 540,
+  "voxel_mm": 5,
+  "fps": 25,
+  "cameras": 30,
+  "heldout_camera_ids": [
+    4,
+    26
+  ],
+  "source_rgb": "Unlit analytic bodies, flat source colors and black background. No court fixture or lighting simulation.",
+  "score": "Mean foreground silhouette IoU across two excluded views and three predetermined frames per clip. Geometry statistics are medians across those three per-frame statistics. Native reference includes hidden/overlapping surfaces.",
+  "sequences": {
+    "gz": {
+      "frames": 250,
+      "rgb_images": 7500,
+      "pts_min": 748851,
+      "pts_max": 839773,
+      "pts_total": 200417301,
+      "ply_bytes": 3006304515,
+      "rgb_bytes": 91344343,
+      "validation_frames": [
+        62,
+        125,
+        187
+      ],
+      "budgets": {
+        "14": {
+          "heldout_iou_mean": 0.901093773859698,
+          "hull_to_native_median_mm": 11.878462693199525,
+          "hull_to_native_p95_mm": 75.34271553924721,
+          "native_to_hull_median_mm": 7.680292536625054,
+          "native_to_hull_p95_mm": 43.69186705417362
+        },
+        "28": {
+          "heldout_iou_mean": 0.9352848008087328,
+          "hull_to_native_median_mm": 11.524984622239657,
+          "hull_to_native_p95_mm": 28.602063102540896,
+          "native_to_hull_median_mm": 8.615504980922337,
+          "native_to_hull_p95_mm": 38.44676427214891
+        }
+      }
+    },
+    "dg": {
+      "frames": 250,
+      "rgb_images": 7500,
+      "pts_min": 595894,
+      "pts_max": 842204,
+      "pts_total": 184936872,
+      "ply_bytes": 2774098080,
+      "rgb_bytes": 82997486,
+      "validation_frames": [
+        62,
+        125,
+        187
+      ],
+      "budgets": {
+        "14": {
+          "heldout_iou_mean": 0.8910343363777657,
+          "hull_to_native_median_mm": 11.499793166085862,
+          "hull_to_native_p95_mm": 65.7825940720565,
+          "native_to_hull_median_mm": 7.472570832363023,
+          "native_to_hull_p95_mm": 40.533173625825974
+        },
+        "28": {
+          "heldout_iou_mean": 0.9253179614594649,
+          "hull_to_native_median_mm": 11.28252806339501,
+          "hull_to_native_p95_mm": 25.941701960157875,
+          "native_to_hull_median_mm": 8.521650340379182,
+          "native_to_hull_p95_mm": 36.58643162694282
+        }
+      }
+    },
+    "long360": {
+      "frames": 700,
+      "rgb_images": 21000,
+      "pts_min": 644111,
+      "pts_max": 902853,
+      "pts_total": 565922224,
+      "ply_bytes": 8488959360,
+      "rgb_bytes": 231091814,
+      "validation_frames": [
+        175,
+        350,
+        525
+      ],
+      "budgets": {
+        "14": {
+          "heldout_iou_mean": 0.8763687361007442,
+          "hull_to_native_median_mm": 11.50083108506839,
+          "hull_to_native_p95_mm": 29.035691582275113,
+          "native_to_hull_median_mm": 8.316760952772412,
+          "native_to_hull_p95_mm": 41.47969849183881
+        },
+        "28": {
+          "heldout_iou_mean": 0.9096111885328094,
+          "hull_to_native_median_mm": 11.979874559144388,
+          "hull_to_native_p95_mm": 24.53499543531812,
+          "native_to_hull_median_mm": 9.296196033363156,
+          "native_to_hull_p95_mm": 37.50415638075915
+        }
+      }
+    }
+  },
+  "pooled": {
+    "14": {
+      "heldout_iou_mean": 0.8894989487794026,
+      "hull_to_native_median_mm": 11.583237993387417,
+      "hull_to_native_p95_mm": 65.7825940720565,
+      "native_to_hull_median_mm": 7.752043119489951,
+      "native_to_hull_p95_mm": 41.47969849183881
+    },
+    "28": {
+      "heldout_iou_mean": 0.9234046502670024,
+      "hull_to_native_median_mm": 11.524984622239657,
+      "hull_to_native_p95_mm": 25.941701960157875,
+      "native_to_hull_median_mm": 8.782355431742936,
+      "native_to_hull_p95_mm": 37.50415638075915
+    }
+  }
+}

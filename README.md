@@ -10,6 +10,11 @@ MPSVV reconstructs coordinated player and ball motion from three VRU Basketball 
 | DG | 250 | 10 s | 117 |
 | Long360 | 700 | 28 s | 521 |
 
+## Download aligned representations
+
+- [Native analytic surfaces, v1.0](https://github.com/kota-yata/vv-dataset/releases/tag/v1.0) include persistent track and surface sample IDs for 1,200 timestamps.
+- [Calibrated RGB capture and 5 mm visual hulls, v1.1](https://github.com/kota-yata/vv-dataset/releases/tag/v1.1) include all 36,000 synchronized 1024 × 540 PNGs and 1,200 reconstructed XYZRGB PLY frames. The [one-frame example and reproduction commands](data/rgb-hull/README.md) reconstruct a published PLY directly from its downloadable RGB images.
+
 ## Motion and calibration
 
 Each `data/{gz,dg,long360}/motion.jsonl.gz` is standard gzip-compressed UTF-8 JSON Lines. Each line is one native 25-Hz timestamp. The world frame is left-handed with z up; x runs along the 28 m court and y spans −7.5 to +7.5 m. Positions in the motion files use **metres**. Camera extrinsic translations in `cameras.json` use **centimetres**. For a point in metres, multiply coordinates by 100 before applying the inverse of the stored camera-to-world transform. Camera axes are right, down and forward.

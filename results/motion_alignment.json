@@ -1,0 +1,40 @@
+{
+  "frames": 250,
+  "track_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "seed": 2027,
+  "draws": 1000,
+  "method": "Independent per-player uniform circular integer time offsets; ball trajectory remains fixed. Horizontal distances between centers, including airborne ball samples.",
+  "metric_order": [
+    "mean_nearest_pelvis_horizontal_distance_m",
+    "fraction_with_a_pelvis_within_2m"
+  ],
+  "synchronized": [
+    0.9526506007961286,
+    0.848
+  ],
+  "shifted_quantiles": {
+    "0.025": [
+      1.2231388719696918,
+      0.11590000000000002
+    ],
+    "0.5": [
+      2.895715691651265,
+      0.334
+    ],
+    "0.975": [
+      4.441610314295466,
+      0.8400999999999998
+    ]
+  }
+}

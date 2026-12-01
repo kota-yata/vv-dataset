@@ -1,0 +1,603 @@
+{
+  "GZ": {
+    "method": "Project unmodified reconstructed 3D into 4 excluded cameras; match independent image-only 2D torso detections.",
+    "interpretation": "Agreement with detector estimates, not independent annotated 3D accuracy. Detector errors and occlusion also affect this score. Unmatched people are explicitly reported, not silently assigned zero error.",
+    "heldout_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "heldout_reprojection_px": {
+      "n": 168443,
+      "mean": 3.7333013533770023,
+      "median": 1.6184617926339095,
+      "p90": 7.163808272832769,
+      "maximum": 283.508244707782
+    },
+    "heldout_per_view": {
+      "0": {
+        "n": 39177,
+        "mean": 4.996286521224824,
+        "median": 2.3673993848264567,
+        "p90": 10.823114484401438,
+        "maximum": 193.51440695879313,
+        "matched_person_frames": 2331,
+        "unmatched_person_frames": 777,
+        "errors_above_px": {
+          "5": 8853,
+          "10": 4256,
+          "20": 1575,
+          "50": 409
+        }
+      },
+      "10": {
+        "n": 42202,
+        "mean": 3.4190567895628523,
+        "median": 1.3902474743326947,
+        "p90": 6.232367863660555,
+        "maximum": 247.21804587923083,
+        "matched_person_frames": 2523,
+        "unmatched_person_frames": 585,
+        "errors_above_px": {
+          "5": 5352,
+          "10": 2589,
+          "20": 1183,
+          "50": 326
+        }
+      },
+      "20": {
+        "n": 45971,
+        "mean": 3.7468724625637306,
+        "median": 1.4350541787586777,
+        "p90": 7.3654376936420975,
+        "maximum": 283.508244707782,
+        "matched_person_frames": 2758,
+        "unmatched_person_frames": 350,
+        "errors_above_px": {
+          "5": 6843,
+          "10": 3416,
+          "20": 1620,
+          "50": 374
+        }
+      },
+      "30": {
+        "n": 41093,
+        "mean": 2.836747237125756,
+        "median": 1.5061886818721215,
+        "p90": 5.081084702997744,
+        "maximum": 195.33766876466655,
+        "matched_person_frames": 2435,
+        "unmatched_person_frames": 673,
+        "errors_above_px": {
+          "5": 4202,
+          "10": 1751,
+          "20": 676,
+          "50": 101
+        }
+      }
+    },
+    "heldout_by_joint": {
+      "nose": {
+        "n": 10012,
+        "mean": 2.8002456718230646,
+        "median": 1.427872415627601,
+        "p90": 5.501947492858088,
+        "maximum": 118.65092213071321
+      },
+      "left_eye": {
+        "n": 9961,
+        "mean": 2.7210052293032176,
+        "median": 1.3941475471801215,
+        "p90": 5.298237911660988,
+        "maximum": 283.508244707782
+      },
+      "right_eye": {
+        "n": 9971,
+        "mean": 2.5967632371899194,
+        "median": 1.37039480907469,
+        "p90": 5.41701051949382,
+        "maximum": 83.39089884808728
+      },
+      "left_ear": {
+        "n": 9978,
+        "mean": 3.2175422015786728,
+        "median": 1.6538151676871582,
+        "p90": 6.117216962886324,
+        "maximum": 247.21804587923083
+      },
+      "right_ear": {
+        "n": 9968,
+        "mean": 2.6215458176516764,
+        "median": 1.3977336410654346,
+        "p90": 5.028582206637953,
+        "maximum": 195.33766876466655
+      },
+      "left_shoulder": {
+        "n": 10035,
+        "mean": 2.8996705475958904,
+        "median": 1.337727590180315,
+        "p90": 5.482592983561586,
+        "maximum": 143.04014407816766
+      },
+      "right_shoulder": {
+        "n": 10032,
+        "mean": 2.322024738422071,
+        "median": 1.2264673667631785,
+        "p90": 4.345331893095826,
+        "maximum": 63.37328001177378
+      },
+      "left_elbow": {
+        "n": 9906,
+        "mean": 4.254390515289913,
+        "median": 1.6145262671698362,
+        "p90": 9.59979137976389,
+        "maximum": 150.40486407287705
+      },
+      "right_elbow": {
+        "n": 9946,
+        "mean": 3.3530543889092526,
+        "median": 1.378773109326248,
+        "p90": 7.133329897977996,
+        "maximum": 96.68715859170685
+      },
+      "left_wrist": {
+        "n": 9623,
+        "mean": 4.4428893196770565,
+        "median": 1.5803942681756216,
+        "p90": 9.635882014732404,
+        "maximum": 117.12381114113406
+      },
+      "right_wrist": {
+        "n": 9687,
+        "mean": 3.6897398214324713,
+        "median": 1.4288622948376122,
+        "p90": 7.576090715577289,
+        "maximum": 132.89684863317592
+      },
+      "left_hip": {
+        "n": 10033,
+        "mean": 4.295258304048144,
+        "median": 2.4624458431541947,
+        "p90": 8.60305573503754,
+        "maximum": 77.86276700515846
+      },
+      "right_hip": {
+        "n": 10042,
+        "mean": 3.9312097920549673,
+        "median": 2.4839489346352353,
+        "p90": 8.452041076961546,
+        "maximum": 63.911808535858555
+      },
+      "left_knee": {
+        "n": 9889,
+        "mean": 4.082695458177889,
+        "median": 1.9497994623861352,
+        "p90": 8.144046861879385,
+        "maximum": 154.2940913437407
+      },
+      "right_knee": {
+        "n": 9911,
+        "mean": 3.939805844052427,
+        "median": 1.901804745513978,
+        "p90": 7.749881014606614,
+        "maximum": 173.51411580507113
+      },
+      "left_ankle": {
+        "n": 9719,
+        "mean": 5.902442105389787,
+        "median": 1.7634496028279896,
+        "p90": 13.621743885201402,
+        "maximum": 196.39705885551345
+      },
+      "right_ankle": {
+        "n": 9730,
+        "mean": 6.56102196915107,
+        "median": 1.7826053761292062,
+        "p90": 13.64981375595767,
+        "maximum": 193.51440695879313
+      }
+    }
+  },
+  "DG": {
+    "method": "Project unmodified reconstructed 3D into 4 excluded cameras; match independent image-only 2D torso detections.",
+    "interpretation": "Agreement with detector estimates, not independent annotated 3D accuracy. Detector errors and occlusion also affect this score. Unmatched people are explicitly reported, not silently assigned zero error.",
+    "heldout_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "heldout_reprojection_px": {
+      "n": 148200,
+      "mean": 4.073417393663031,
+      "median": 1.9737066741428335,
+      "p90": 7.494807723145394,
+      "maximum": 271.4475978636254
+    },
+    "heldout_per_view": {
+      "0": {
+        "n": 40984,
+        "mean": 4.298465310111598,
+        "median": 2.507901936650631,
+        "p90": 8.170222598221772,
+        "maximum": 271.4475978636254,
+        "matched_person_frames": 2454,
+        "unmatched_person_frames": 547,
+        "errors_above_px": {
+          "5": 8708,
+          "10": 3127,
+          "20": 1091,
+          "50": 163
+        }
+      },
+      "10": {
+        "n": 36894,
+        "mean": 4.513321270462546,
+        "median": 1.7730535206600004,
+        "p90": 8.857562818384247,
+        "maximum": 246.88059337766236,
+        "matched_person_frames": 2241,
+        "unmatched_person_frames": 760,
+        "errors_above_px": {
+          "5": 6437,
+          "10": 3291,
+          "20": 1645,
+          "50": 416
+        }
+      },
+      "20": {
+        "n": 40233,
+        "mean": 3.2681213843883423,
+        "median": 1.604794466113856,
+        "p90": 5.530717830331918,
+        "maximum": 213.69974083545605,
+        "matched_person_frames": 2440,
+        "unmatched_person_frames": 561,
+        "errors_above_px": {
+          "5": 4609,
+          "10": 1841,
+          "20": 868,
+          "50": 219
+        }
+      },
+      "30": {
+        "n": 30089,
+        "mean": 4.304275743983059,
+        "median": 2.1774561717292324,
+        "p90": 7.914483719587063,
+        "maximum": 246.28325732295175,
+        "matched_person_frames": 1820,
+        "unmatched_person_frames": 1181,
+        "errors_above_px": {
+          "5": 5478,
+          "10": 2328,
+          "20": 1014,
+          "50": 198
+        }
+      }
+    },
+    "heldout_by_joint": {
+      "nose": {
+        "n": 8895,
+        "mean": 3.3082823798646315,
+        "median": 1.849381421258386,
+        "p90": 6.355254806698431,
+        "maximum": 105.78544993914316
+      },
+      "left_eye": {
+        "n": 8805,
+        "mean": 3.6034114685510334,
+        "median": 1.7625440367441192,
+        "p90": 6.637570934027341,
+        "maximum": 271.4475978636254
+      },
+      "right_eye": {
+        "n": 8810,
+        "mean": 3.1419016051810633,
+        "median": 1.80409660187963,
+        "p90": 6.1680745641261465,
+        "maximum": 99.05074747924205
+      },
+      "left_ear": {
+        "n": 8844,
+        "mean": 3.5287985497464835,
+        "median": 2.006920048962625,
+        "p90": 6.625866720121692,
+        "maximum": 246.88059337766236
+      },
+      "right_ear": {
+        "n": 8826,
+        "mean": 3.469548500846844,
+        "median": 1.963926061468082,
+        "p90": 6.374661614377536,
+        "maximum": 246.28325732295175
+      },
+      "left_shoulder": {
+        "n": 8924,
+        "mean": 3.010271760300003,
+        "median": 1.7020324776883125,
+        "p90": 5.03695238006432,
+        "maximum": 88.53329052894586
+      },
+      "right_shoulder": {
+        "n": 8948,
+        "mean": 3.1676111496831605,
+        "median": 1.8016001639113637,
+        "p90": 5.262437067982957,
+        "maximum": 90.49925303635351
+      },
+      "left_elbow": {
+        "n": 8856,
+        "mean": 3.7927022713618896,
+        "median": 1.8110844266904764,
+        "p90": 6.187589644002065,
+        "maximum": 124.53497934464745
+      },
+      "right_elbow": {
+        "n": 8817,
+        "mean": 3.865735318408644,
+        "median": 1.7640859661346595,
+        "p90": 7.078821220173336,
+        "maximum": 115.44281695972191
+      },
+      "left_wrist": {
+        "n": 8522,
+        "mean": 4.060421620701837,
+        "median": 1.6593034998022071,
+        "p90": 7.851198618769783,
+        "maximum": 157.50448802804246
+      },
+      "right_wrist": {
+        "n": 8375,
+        "mean": 4.224667492788416,
+        "median": 1.6682765255633012,
+        "p90": 7.749522396940216,
+        "maximum": 177.26939163359296
+      },
+      "left_hip": {
+        "n": 8936,
+        "mean": 4.858202392901204,
+        "median": 2.8499010942710816,
+        "p90": 9.60395326626739,
+        "maximum": 63.11429323983326
+      },
+      "right_hip": {
+        "n": 8929,
+        "mean": 4.411645293331368,
+        "median": 2.929297808758808,
+        "p90": 9.122497645672624,
+        "maximum": 64.45573490257244
+      },
+      "left_knee": {
+        "n": 8447,
+        "mean": 4.748986356028834,
+        "median": 2.337159294236203,
+        "p90": 9.215672007505457,
+        "maximum": 98.66371087684598
+      },
+      "right_knee": {
+        "n": 8556,
+        "mean": 5.057411080687904,
+        "median": 2.4433697142650077,
+        "p90": 10.866527191966572,
+        "maximum": 150.41700732025757
+      },
+      "left_ankle": {
+        "n": 8397,
+        "mean": 5.696402935107267,
+        "median": 1.9646890498406815,
+        "p90": 10.786127454006659,
+        "maximum": 185.02030067325066
+      },
+      "right_ankle": {
+        "n": 8313,
+        "mean": 5.548752907583573,
+        "median": 1.89872299510074,
+        "p90": 11.42981929156801,
+        "maximum": 231.42487904239107
+      }
+    }
+  },
+  "Long360": {
+    "method": "Project unmodified reconstructed 3D into 4 excluded cameras; match independent image-only 2D torso detections.",
+    "interpretation": "Agreement with detector estimates, not independent annotated 3D accuracy. Detector errors and occlusion also affect this score. Unmatched people are explicitly reported, not silently assigned zero error.",
+    "heldout_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "heldout_reprojection_px": {
+      "n": 472077,
+      "mean": 3.3896359781401983,
+      "median": 2.139230625741757,
+      "p90": 6.600106193412753,
+      "maximum": 200.53515129173064
+    },
+    "heldout_per_view": {
+      "0": {
+        "n": 112840,
+        "mean": 3.0447715268955253,
+        "median": 1.9782086648028985,
+        "p90": 6.062485645836492,
+        "maximum": 149.15535490521742,
+        "matched_person_frames": 6665,
+        "unmatched_person_frames": 1735,
+        "errors_above_px": {
+          "5": 16014,
+          "10": 3987,
+          "20": 961,
+          "50": 148
+        }
+      },
+      "10": {
+        "n": 102681,
+        "mean": 3.1078986300759315,
+        "median": 1.9512487658245268,
+        "p90": 6.043478508231567,
+        "maximum": 186.21000645888847,
+        "matched_person_frames": 6080,
+        "unmatched_person_frames": 2320,
+        "errors_above_px": {
+          "5": 14609,
+          "10": 3761,
+          "20": 1095,
+          "50": 203
+        }
+      },
+      "20": {
+        "n": 123537,
+        "mean": 3.865201062768565,
+        "median": 2.2930658608619257,
+        "p90": 7.471556114713503,
+        "maximum": 200.53515129173064,
+        "matched_person_frames": 7330,
+        "unmatched_person_frames": 1070,
+        "errors_above_px": {
+          "5": 23278,
+          "10": 7492,
+          "20": 2176,
+          "50": 509
+        }
+      },
+      "30": {
+        "n": 133019,
+        "mean": 3.457999846875501,
+        "median": 2.269684539368972,
+        "p90": 6.737827367774903,
+        "maximum": 126.28025057525998,
+        "matched_person_frames": 7872,
+        "unmatched_person_frames": 528,
+        "errors_above_px": {
+          "5": 22537,
+          "10": 5796,
+          "20": 1496,
+          "50": 316
+        }
+      }
+    },
+    "heldout_by_joint": {
+      "nose": {
+        "n": 27905,
+        "mean": 2.546976092989907,
+        "median": 1.9762274755633318,
+        "p90": 4.650863040075632,
+        "maximum": 120.76733757111579
+      },
+      "left_eye": {
+        "n": 27823,
+        "mean": 2.6469730444004242,
+        "median": 1.8973605018312178,
+        "p90": 4.903712935274664,
+        "maximum": 186.21000645888847
+      },
+      "right_eye": {
+        "n": 27804,
+        "mean": 2.961606837220739,
+        "median": 2.3263593220224714,
+        "p90": 5.466193219950381,
+        "maximum": 90.99598019616046
+      },
+      "left_ear": {
+        "n": 27862,
+        "mean": 3.041882201628265,
+        "median": 2.2246480715420014,
+        "p90": 5.878024290655648,
+        "maximum": 130.7743837811856
+      },
+      "right_ear": {
+        "n": 27836,
+        "mean": 3.1263754540023845,
+        "median": 2.3980123670114795,
+        "p90": 6.058436251797922,
+        "maximum": 135.89863460477594
+      },
+      "left_shoulder": {
+        "n": 27941,
+        "mean": 2.7370412298199,
+        "median": 2.048172368659898,
+        "p90": 5.4682174385266995,
+        "maximum": 95.24663105462378
+      },
+      "right_shoulder": {
+        "n": 27943,
+        "mean": 2.5932213525243917,
+        "median": 1.9734109328237863,
+        "p90": 5.057722752039451,
+        "maximum": 105.17807420933298
+      },
+      "left_elbow": {
+        "n": 27858,
+        "mean": 3.558689037337807,
+        "median": 1.7502502953489305,
+        "p90": 8.891160055198885,
+        "maximum": 125.18804565706652
+      },
+      "right_elbow": {
+        "n": 27873,
+        "mean": 3.2985976182524563,
+        "median": 1.6404009463842943,
+        "p90": 8.327935181982282,
+        "maximum": 149.0251388487204
+      },
+      "left_wrist": {
+        "n": 27197,
+        "mean": 4.106681025738298,
+        "median": 1.928819438129314,
+        "p90": 9.44968986284736,
+        "maximum": 137.63616479885852
+      },
+      "right_wrist": {
+        "n": 27261,
+        "mean": 3.6582557730579257,
+        "median": 1.7599939061084617,
+        "p90": 8.004312377281385,
+        "maximum": 139.70139807691456
+      },
+      "left_hip": {
+        "n": 27936,
+        "mean": 4.889570726840864,
+        "median": 4.1772736492595754,
+        "p90": 9.006297141644414,
+        "maximum": 69.77775919210016
+      },
+      "right_hip": {
+        "n": 27935,
+        "mean": 4.747695025862214,
+        "median": 4.122399927889789,
+        "p90": 8.656756120308986,
+        "maximum": 64.54738048188327
+      },
+      "left_knee": {
+        "n": 27829,
+        "mean": 3.190500568965131,
+        "median": 2.13592163513727,
+        "p90": 5.534594196395921,
+        "maximum": 149.15535490521742
+      },
+      "right_knee": {
+        "n": 27825,
+        "mean": 2.9792195154342216,
+        "median": 2.041806312103741,
+        "p90": 5.144322754014144,
+        "maximum": 104.4260845957706
+      },
+      "left_ankle": {
+        "n": 27614,
+        "mean": 3.7873981359421,
+        "median": 1.7915105681081598,
+        "p90": 5.971143347221455,
+        "maximum": 156.70659442544144
+      },
+      "right_ankle": {
+        "n": 27635,
+        "mean": 3.7777664922989054,
+        "median": 1.8193085649143803,
+        "p90": 6.066896603515352,
+        "maximum": 200.53515129173064
+      }
+    }
+  },
+  "scope": "Initial multiview reconstruction before role filtering and trajectory completion. Residuals against independent 2D detector estimates in excluded cameras, conditional on a matched person. Unmatched counts are person-frame/view incidences."
+}

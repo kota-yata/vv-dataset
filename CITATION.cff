@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the version of the data you used and acknowledge the VRU Basketball source."
+type: dataset
+title: "MPSVV: Court-Scale Basketball Point Cloud Video from Game-Derived Player and Ball Motion"
+authors:
+  - family-names: Yatagai
+    given-names: Kota
+version: "1.0"
+date-released: 2026-12-01
+url: "https://kota-yata.github.io/vv-dataset/"
+repository-code: "https://github.com/kota-yata/vv-dataset"
+identifiers:
+  - type: url
+    value: "https://github.com/kota-yata/vv-dataset/releases/tag/v1.0"
+    description: "Native analytic surface sequences"

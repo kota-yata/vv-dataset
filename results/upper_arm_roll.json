@@ -1,0 +1,59 @@
+{
+  "definition": "One transition per side and track in adjacent 25 Hz timestamps with complete native poses. An event requires shoulder-to-elbow axis change <20 degrees and directed first-ring sample diameter change >90 degrees in world coordinates.",
+  "diameter": "The angle-zero tube basis in generate_surface.py gives the diameter oriented from first-ring sample 12 to sample 0: (3308 to 3296) on the left arm and (6340 to 6328) on the right. Circular tube cross-sections do not identify physical skin orientation.",
+  "provenance": "Observed-endpoint subset requires shoulder and elbow marked observed in both timestamps. Other landmarks driving the torso guide may be interpolated.",
+  "sequences": {
+    "gz": {
+      "adjacent_arm_transitions": 4980,
+      "axis_under_20_deg": 4935,
+      "events": 0,
+      "observed_endpoints_axis_under_20_deg": 4746,
+      "observed_endpoint_events": 0,
+      "details": []
+    },
+    "dg": {
+      "adjacent_arm_transitions": 4584,
+      "axis_under_20_deg": 4520,
+      "events": 0,
+      "observed_endpoints_axis_under_20_deg": 4255,
+      "observed_endpoint_events": 0,
+      "details": []
+    },
+    "long360": {
+      "adjacent_arm_transitions": 13724,
+      "axis_under_20_deg": 13504,
+      "events": 3,
+      "observed_endpoints_axis_under_20_deg": 13168,
+      "observed_endpoint_events": 2,
+      "details": [
+        {
+          "frame_from": 547,
+          "frame_to": 548,
+          "track_id": 9,
+          "side": "left",
+          "axis_deg": 9.5996,
+          "diameter_deg": 127.5069,
+          "observed_endpoints": true
+        },
+        {
+          "frame_from": 637,
+          "frame_to": 638,
+          "track_id": 6,
+          "side": "right",
+          "axis_deg": 9.1834,
+          "diameter_deg": 129.0178,
+          "observed_endpoints": true
+        },
+        {
+          "frame_from": 640,
+          "frame_to": 641,
+          "track_id": 9,
+          "side": "left",
+          "axis_deg": 10.0247,
+          "diameter_deg": 129.2252,
+          "observed_endpoints": false
+        }
+      ]
+    }
+  }
+}

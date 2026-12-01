@@ -25,6 +25,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('surfaces',type=Path)
+    parser.add_argument('--layer',choices=['native','optical'],default='native')
+    parser.add_argument('--tile-widths',type=int,nargs='+',choices=CELL_WIDTHS_M,default=list(CELL_WIDTHS_M))
     parser.add_argument('--data',type=Path,default=ROOT/'data')
     parser.add_argument('--output',type=Path,default=Path('results'))
     parser.add_argument('--workers',type=int,default=4)
@@ -37,7 +39,8 @@ def main():
         assert [r['frame'] for r in motion] == list(range(len(motion)))
         available=[r['ball_m'] is not None for r in motion]
         # Supply a harmless target for frames where only fixed-camera results are used.
-        jobs=[(args.surfaces/seq/f'frame_{i:06d}.ply', np.array(r['ball_m']) if available[i] else FIXED_TARGET_M)
+        paths=[args.surfaces/seq/(f'frame_{i:06d}.ply' if args.layer=='native' else f'frame_{i:06d}/hull_30views_5mm.ply') for i in range(len(motion))]
+        jobs=[(paths[i], np.array(r['ball_m']) if available[i] else FIXED_TARGET_M, args.tile_widths)
               for i,r in enumerate(motion)]
         with ProcessPoolExecutor(max_workers=args.workers) as pool:
             tiles=list(pool.map(process_frame,jobs))
@@ -48,11 +51,12 @@ def main():
         frame_rows.extend([dict(sequence=seq,**r) for r in rows])
         print(seq, len(motion), 'frames processed',flush=True)
     args.output.mkdir(parents=True,exist_ok=True)
-    with (args.output/'procedural_workload_frames.csv').open('w') as f:
+    prefix='procedural_workload' if args.layer=='native' else 'optical_workload'
+    with (args.output/(prefix+'_frames.csv')).open('w') as f:
         writer=csv.DictWriter(f,fieldnames=frame_rows[0].keys(),lineterminator='\n')
         writer.writeheader()
         writer.writerows(frame_rows)
-    metadata=dict(fps=FPS,tile_edges_m=CELL_WIDTHS_M,tile_origin_m=[0,0,0],
+    metadata=dict(fps=FPS,tile_edges_m=args.tile_widths,tile_origin_m=[0,0,0],
                   position_m=EYE_M.tolist(),fixed_look_at_m=FIXED_TARGET_M.tolist(),
                   ball_look_at='published ball_m (including flagged interpolation); omit null targets',
                   hfov_deg=HORIZONTAL_FOV_DEG,aspect_ratio='16:9',delay_frames=DELAY,
@@ -60,7 +64,7 @@ def main():
                   recall='pooled in-frustum points in currently occupied tiles requested with stale t-5 membership, six consecutive valid frames',
                   churn='mean Jaccard distance of adjacent requested sets on consecutive valid frame pairs',
                   python=platform.python_version(),numpy=np.__version__,zlib=zlib.ZLIB_RUNTIME_VERSION)
-    (args.output/'procedural_workload_summary.json').write_text(json.dumps(dict(config=metadata,sequences=reports),indent=2)+'\n')
+    (args.output/(prefix+'_summary.json')).write_text(json.dumps(dict(config=metadata,sequences=reports),indent=2)+'\n')
 
 
 if __name__=='__main__':

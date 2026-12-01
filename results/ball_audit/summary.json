@@ -1,0 +1,306 @@
+{
+  "gz": {
+    "verified_frames": 239,
+    "support_cameras": {
+      "min": 6.0,
+      "median": 21.0,
+      "p90": 32.0,
+      "max": 34.0
+    },
+    "per_frame_median_inlier_px": {
+      "min": 0.2677863949664645,
+      "median": 0.902553758488102,
+      "p90": 1.352132734843036,
+      "max": 1.8158553991413118
+    },
+    "disjoint_view_fits_distance_m": {
+      "min": 0.0003910472476741092,
+      "median": 0.007429982507437507,
+      "p90": 0.028341391800456237,
+      "max": 0.12867155756815346
+    },
+    "targeted_visual_audit": {
+      "ball": 8
+    },
+    "rejected_candidate_fits": [],
+    "revised_frames": [],
+    "interpolation_withheld_windows": {
+      "1": {
+        "windows": 225,
+        "evaluated_centers": 225,
+        "Euclidean_error_m": {
+          "min": 0.0014899237373508494,
+          "median": 0.010949188765412905,
+          "p90": 0.03695848309399472,
+          "max": 0.18841094911974385
+        }
+      },
+      "2": {
+        "windows": 219,
+        "evaluated_centers": 438,
+        "Euclidean_error_m": {
+          "min": 0.002634451706369256,
+          "median": 0.018665581233206927,
+          "p90": 0.06696803338332502,
+          "max": 0.26054735838642534
+        }
+      },
+      "3": {
+        "windows": 213,
+        "evaluated_centers": 639,
+        "Euclidean_error_m": {
+          "min": 0.004841475296007605,
+          "median": 0.030189264045927866,
+          "p90": 0.0987106426609752,
+          "max": 0.38317401381419064
+        }
+      }
+    },
+    "proximity": {
+      "v1_0_all": {
+        "n": 250,
+        "synchronized": [
+          0.9526506007961288,
+          0.848
+        ],
+        "common_shift_median": [
+          3.6054536516777786,
+          0.276
+        ]
+      },
+      "v1_2_all": {
+        "n": 250,
+        "synchronized": [
+          0.9526506007961288,
+          0.848
+        ],
+        "common_shift_median": [
+          3.6054536516777786,
+          0.276
+        ]
+      },
+      "v1_2_observed_only": {
+        "n": 239,
+        "synchronized": [
+          0.936114693326731,
+          0.8577405857740585
+        ],
+        "common_shift_median": [
+          3.6100613747761736,
+          0.2803347280334728
+        ]
+      }
+    }
+  },
+  "dg": {
+    "verified_frames": 100,
+    "support_cameras": {
+      "min": 6.0,
+      "median": 15.0,
+      "p90": 25.0,
+      "max": 32.0
+    },
+    "per_frame_median_inlier_px": {
+      "min": 0.390063324434452,
+      "median": 0.7655049892198225,
+      "p90": 1.1920395734877718,
+      "max": 2.0196082111762848
+    },
+    "disjoint_view_fits_distance_m": {
+      "min": 0.001305811776603832,
+      "median": 0.009667301008803567,
+      "p90": 0.05139791301988494,
+      "max": 0.09827038961282199
+    },
+    "targeted_visual_audit": {
+      "ball": 9
+    },
+    "rejected_candidate_fits": [],
+    "revised_frames": [],
+    "interpolation_withheld_windows": {
+      "1": {
+        "windows": 58,
+        "evaluated_centers": 58,
+        "Euclidean_error_m": {
+          "min": 0.00304620815273053,
+          "median": 0.012897105703071891,
+          "p90": 0.03318769742645598,
+          "max": 0.2590799618275081
+        }
+      },
+      "2": {
+        "windows": 41,
+        "evaluated_centers": 82,
+        "Euclidean_error_m": {
+          "min": 0.002248794089469683,
+          "median": 0.0228799683614796,
+          "p90": 0.09065974779423998,
+          "max": 0.3366830417656437
+        }
+      },
+      "3": {
+        "windows": 30,
+        "evaluated_centers": 90,
+        "Euclidean_error_m": {
+          "min": 0.007328007986091766,
+          "median": 0.03545241195177271,
+          "p90": 0.10919803323327569,
+          "max": 0.4820653004607367
+        }
+      }
+    },
+    "proximity": {
+      "v1_0_all": {
+        "n": 117,
+        "synchronized": [
+          0.5145842423380057,
+          1.0
+        ],
+        "common_shift_median": [
+          1.5765040821721752,
+          0.7350427350427351
+        ]
+      },
+      "v1_2_all": {
+        "n": 117,
+        "synchronized": [
+          0.5145842423380057,
+          1.0
+        ],
+        "common_shift_median": [
+          1.5765040821721752,
+          0.7350427350427351
+        ]
+      },
+      "v1_2_observed_only": {
+        "n": 100,
+        "synchronized": [
+          0.5189476558099758,
+          1.0
+        ],
+        "common_shift_median": [
+          1.5728375766003921,
+          0.735
+        ]
+      }
+    }
+  },
+  "long360": {
+    "verified_frames": 453,
+    "support_cameras": {
+      "min": 8.0,
+      "median": 27.0,
+      "p90": 35.0,
+      "max": 36.0
+    },
+    "per_frame_median_inlier_px": {
+      "min": 0.5051606602630406,
+      "median": 1.3716286417363766,
+      "p90": 2.140437153413215,
+      "max": 3.864164201179285
+    },
+    "disjoint_view_fits_distance_m": {
+      "min": 0.0005412575806479543,
+      "median": 0.00839850669252625,
+      "p90": 0.021471750158408798,
+      "max": 0.07036600767630402
+    },
+    "targeted_visual_audit": {
+      "ball": 9,
+      "shoe": 3
+    },
+    "rejected_candidate_fits": [
+      {
+        "frame": 18,
+        "cameras": 22,
+        "median_inlier_px": 1.3561083579368987,
+        "split_m": 0.004543082004516192
+      },
+      {
+        "frame": 19,
+        "cameras": 22,
+        "median_inlier_px": 1.3234501736817106,
+        "split_m": 0.00683169863936754
+      },
+      {
+        "frame": 289,
+        "cameras": 19,
+        "median_inlier_px": 1.7009122077237186,
+        "split_m": 0.006821638565917292
+      }
+    ],
+    "revised_frames": [
+      17,
+      18,
+      19,
+      289
+    ],
+    "interpolation_withheld_windows": {
+      "1": {
+        "windows": 336,
+        "evaluated_centers": 336,
+        "Euclidean_error_m": {
+          "min": 0.003560344232463824,
+          "median": 0.011609138502189505,
+          "p90": 0.05014345460034502,
+          "max": 0.2359673618198537
+        }
+      },
+      "2": {
+        "windows": 301,
+        "evaluated_centers": 602,
+        "Euclidean_error_m": {
+          "min": 0.002558281568707401,
+          "median": 0.02220164947341633,
+          "p90": 0.13271764578561565,
+          "max": 0.3339193647773697
+        }
+      },
+      "3": {
+        "windows": 272,
+        "evaluated_centers": 816,
+        "Euclidean_error_m": {
+          "min": 0.005943750318863033,
+          "median": 0.03728178411909511,
+          "p90": 0.20425165882988078,
+          "max": 0.4906337393590689
+        }
+      }
+    },
+    "proximity": {
+      "v1_0_all": {
+        "n": 521,
+        "synchronized": [
+          0.8876849999218167,
+          0.9232245681381958
+        ],
+        "common_shift_median": [
+          5.73962280414703,
+          0.2456813819577735
+        ]
+      },
+      "v1_2_all": {
+        "n": 517,
+        "synchronized": [
+          0.8892904294838457,
+          0.9226305609284333
+        ],
+        "common_shift_median": [
+          5.753250209805071,
+          0.24564796905222436
+        ]
+      },
+      "v1_2_observed_only": {
+        "n": 453,
+        "synchronized": [
+          0.9306581026614844,
+          0.9116997792494481
+        ],
+        "common_shift_median": [
+          5.734543637991125,
+          0.24061810154525387
+        ]
+      }
+    }
+  }
+}

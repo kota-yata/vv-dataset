@@ -1,6 +1,6 @@
 # Calibrated RGB capture and 5 mm visual hulls
 
-Each of the three plays is available at 25 Hz as native analytic samples, synchronous virtual-camera images, and color point clouds reconstructed from the images. The [v1.1 release](https://github.com/kota-yata/vv-dataset/releases/tag/v1.1) contains 36,000 RGB PNGs and 1,200 corresponding 30-view reconstructions. The [native samples](../procedural/README.md) are the rendering reference for this experiment.
+Each of the three plays is available at 25 Hz as native analytic samples, synchronous virtual-camera images, and color point clouds reconstructed from the images. The [current download index](../downloads-v1.2.json) contains 36,000 RGB PNGs and 1,200 corresponding 30-view reconstructions. The [native samples](../procedural/README.md) are the rendering reference for this experiment.
 
 ## Try one timestamp
 
@@ -38,7 +38,7 @@ Each pixel in each PNG has three 8-bit color channels. The PLY vertex layout is 
 
 The virtual camera transforms and pinhole intrinsics are in `data/<sequence>/cameras.json`. Multiply the first and second rows of the reference intrinsic matrix by the ratio between the output and stored reference width and height respectively (1024/2048 and 540/1080). The extrinsic translation is in centimetres and the 3D data are in metres. The script converts the translation to metres and inverts the camera-to-world rigid transform. Camera IDs are zero-based indices in the calibration table.
 
-The [archive manifest](assets.json) gives byte sizes and SHA-256 checksums. Inclusive frame ranges appear in archive names; the manifest's numeric `stop` is exclusive. The per-file indexes for [GZ](gz-files.csv.gz), [DG](dg-files.csv.gz), and [Long360](long360-files.csv.gz) report path, byte count, SHA-256 and PLY vertex count. The small [frame-receipts archive](https://github.com/kota-yata/vv-dataset/releases/download/v1.1/frame-receipts.tar.zst) supplies the calibration, native-reference, RGB and output digests recorded by the capture process.
+The [archive manifest](assets.json) gives byte sizes and SHA-256 checksums. Inclusive frame ranges appear in archive names; the manifest's numeric `stop` is exclusive. The per-file indexes for [GZ](gz-files.csv.gz), [DG](dg-files.csv.gz), and [Long360](long360-files.csv.gz) report path, byte count, SHA-256 and PLY vertex count. The small [frame-receipts archive](https://github.com/kota-yata/vv-dataset/releases/download/v1.2/frame-receipts.tar.zst) supplies the calibration, native-reference, RGB and output digests recorded by the capture process.
 
 ## Capture and reconstruction
 

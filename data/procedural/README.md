@@ -6,7 +6,7 @@ The public surface representation uses original analytically sampled geometry dr
 | --- | ---: | ---: | ---: | ---: |
 | GZ | 250 | 2,500 / 2,500 | 250 | 23,784,000 |
 | DG | 250 | 2,316 / 2,500 | 117 | 21,857,472 |
-| Long360 | 700 | 6,876 / 7,000 | 521 | 65,159,616 |
+| Long360 | 700 | 6,876 / 7,000 | 517 | 65,153,472 |
 
 ## Geometry and provenance
 
@@ -20,7 +20,7 @@ Each frame is a binary little-endian PLY file. Per-vertex properties in order ar
 
 ## Generate files
 
-After cloning the repository, install Python 3.9 or newer and NumPy. The release was produced with NumPy as recorded in the asset manifest. Paths below are relative to the repository root.
+After cloning the repository, install Python 3.10 or newer and NumPy. The release was produced with NumPy as recorded in the asset manifest. Paths below are relative to the repository root.
 
 ```sh
 python3 -m pip install numpy

@@ -147,9 +147,9 @@
       "missing": 467
     },
     "ball_provenance_counts": {
-      "missing": 179,
-      "observed": 456,
-      "interpolated": 65
+      "missing": 183,
+      "observed": 453,
+      "interpolated": 64
     },
     "court_corners_m": [
       [
@@ -175,6 +175,19 @@
     ],
     "source_dataset_revision": "8592b0ddd27938e2c12dbd592fca2ecca54dec38",
     "input_pose_sha256": "b1b416749863063102cf39d22d296573b739d7859ef37ffd8a50f06059545cca",
-    "fitted_motion_sha256": "fd652077526a30f43f51eb3d806b21792f5a8277c1e942193261cd5aeceb5321"
+    "fitted_motion_sha256": "fd652077526a30f43f51eb3d806b21792f5a8277c1e942193261cd5aeceb5321",
+    "ball_revision": {
+      "version": "1.2",
+      "rejected_observed_frames": [
+        18,
+        19,
+        289
+      ],
+      "invalidated_interpolation_frames": [
+        17
+      ],
+      "evidence": "results/ball_audit/source_image_review.json",
+      "earlier_motion_sha256": "84b4bbc23bd302f464eda956cc4724297ec8bb012d01880cb1d86147e3d70de9"
+    }
   }
 ]

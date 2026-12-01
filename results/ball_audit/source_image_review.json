@@ -1,0 +1,517 @@
+[
+  {
+    "sequence": "gz",
+    "frame": 33,
+    "selection": "views q0.5",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      15.529303958649813,
+      6.422561247003804,
+      1.0152809253080024
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 60,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      13.989012627499376,
+      6.254364686745228,
+      0.5576710167901169
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 84,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      12.571016150312161,
+      5.616894993762162,
+      0.3240602253490144
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 171,
+    "selection": "views q0.75",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      8.963713722247205,
+      1.9870748164562229,
+      2.0245610277749315
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 199,
+    "selection": "views q1",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      4.360734954767941,
+      0.6566760366562177,
+      4.646511451924775
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 211,
+    "selection": "views q0.25",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      2.068831410846794,
+      -0.002326840741244023,
+      3.596112827859253
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 214,
+    "selection": "views q0",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      1.5202080030110294,
+      -0.14051614752331104,
+      3.0896348770262985
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "gz",
+    "frame": 232,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      1.1666903452415704,
+      2.3906770334250655,
+      3.517369320552283
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 10,
+    "selection": "views q0",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      12.564781612099075,
+      3.611935558197713,
+      0.8967979633939289
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 17,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      11.560519588029338,
+      3.9844309381734266,
+      0.46669627399487673
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 113,
+    "selection": "views q0.5",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      9.88038364322098,
+      4.304168298101552,
+      1.0913185762390754
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 120,
+    "selection": "views q0.75",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      9.844754171576051,
+      4.49040716698923,
+      1.0682855603312145
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 164,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      8.70242010204006,
+      4.674571633997564,
+      0.3196432028044458
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 186,
+    "selection": "low Z",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      9.463569232340397,
+      3.110386993038689,
+      0.0809734970460542
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 207,
+    "selection": "views q0.25",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      9.425595304533951,
+      1.8924318207584605,
+      0.9784934885175487
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 216,
+    "selection": "views q1",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      9.864962956527561,
+      1.5269565103005156,
+      0.5996781979643993
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "dg",
+    "frame": 233,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      9.079379810641585,
+      2.5958709907876063,
+      0.25350476784134035
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 15,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      24.382804543353103,
+      2.9758908582486323,
+      0.9753320365326732
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 18,
+    "selection": "low Z",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      17.56863680350914,
+      6.147575362476483,
+      0.04219230355426797
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "shoe"
+  },
+  {
+    "sequence": "long360",
+    "frame": 19,
+    "selection": "low Z",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      17.568249467284073,
+      6.147372382087008,
+      0.04236718215876442
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "shoe"
+  },
+  {
+    "sequence": "long360",
+    "frame": 129,
+    "selection": "views q0.75",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      1.8746441260257962,
+      0.9581909454514566,
+      2.984611662251873
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 177,
+    "selection": "views q0.25",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      2.8848738967120564,
+      4.983626405461946,
+      0.6905860196715949
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 249,
+    "selection": "views q0",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      0.9729484831277627,
+      0.04436999871474834,
+      1.0822906111724884
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 288,
+    "selection": "jump t-1",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      2.2932718430278873,
+      -2.2696895515508495,
+      1.2100286563987848
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 289,
+    "selection": "jump t",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      2.3358202556097822,
+      -2.7545895634731297,
+      0.06583881540407131
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "shoe"
+  },
+  {
+    "sequence": "long360",
+    "frame": 329,
+    "selection": "views q1",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      15.451811968758726,
+      -5.7112252153534815,
+      2.2690810677913507
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 354,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      23.002822316014466,
+      -4.827673103068268,
+      0.9901463678058755
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 580,
+    "selection": "views q0.5",
+    "reviewed_provenance": "observed",
+    "reviewed_xyz_m": [
+      11.516206843136764,
+      -0.796025560060369,
+      1.056917463410276
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  },
+  {
+    "sequence": "long360",
+    "frame": 675,
+    "selection": "interpolated",
+    "reviewed_provenance": "interpolated",
+    "reviewed_xyz_m": [
+      1.6663141712689236,
+      -0.022132356384516837,
+      3.1806611666440046
+    ],
+    "available_camera_ids": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "decision": "ball"
+  }
+]

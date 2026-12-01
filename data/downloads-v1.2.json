@@ -1,0 +1,340 @@
+{
+  "dataset": "MPSVV",
+  "version": "1.2",
+  "layout": {
+    "native": "surfaces",
+    "rgb": "optical",
+    "points": "optical"
+  },
+  "archives": [
+    {
+      "sequence": "gz",
+      "layer": "native",
+      "start": 0,
+      "stop": 250,
+      "filename": "procedural-gz.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.0/procedural-gz.tar.zst",
+      "bytes": 288066855,
+      "sha256": "22c1d5dbc3a2d0c8f932702b3e7f392826f7848560d3f949e19cbb3a34edff31"
+    },
+    {
+      "sequence": "dg",
+      "layer": "native",
+      "start": 0,
+      "stop": 250,
+      "filename": "procedural-dg.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.0/procedural-dg.tar.zst",
+      "bytes": 265216724,
+      "sha256": "3d5ca1e438c222c91f01a626c1656850394acf7e75c1fb85dbea81509df6c011"
+    },
+    {
+      "sequence": "long360",
+      "layer": "native",
+      "start": 0,
+      "stop": 700,
+      "filename": "procedural-long360.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/procedural-long360.tar.zst",
+      "bytes": 820956848,
+      "sha256": "0374bfb13a24cc52a0aabb5cb5788dbd374d54ba1defe3fcf1134d3d6384cac2"
+    },
+    {
+      "sequence": "gz",
+      "layer": "points",
+      "start": 0,
+      "stop": 100,
+      "filename": "gz-points-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-points-000000-000099.tar.zst",
+      "bytes": 258631951,
+      "sha256": "2c3ba86b6d8286d49707c8d9412a3de4feeae2886d50d16a616dd869da3c601c"
+    },
+    {
+      "sequence": "gz",
+      "layer": "rgb",
+      "start": 0,
+      "stop": 100,
+      "filename": "gz-rgb-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-rgb-000000-000099.tar.zst",
+      "bytes": 33761491,
+      "sha256": "6adc07647bfe57a00b56524013e63578375904f54fcea94e075c7e68d6d58a4d"
+    },
+    {
+      "sequence": "gz",
+      "layer": "points",
+      "start": 100,
+      "stop": 200,
+      "filename": "gz-points-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-points-000100-000199.tar.zst",
+      "bytes": 269553516,
+      "sha256": "ef04b46ff98511b914e868c8c44d96e8571424a4fdb8109ce61324039bd749e9"
+    },
+    {
+      "sequence": "gz",
+      "layer": "rgb",
+      "start": 100,
+      "stop": 200,
+      "filename": "gz-rgb-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-rgb-000100-000199.tar.zst",
+      "bytes": 32565663,
+      "sha256": "e2904dbd6133ee57a42a82788d7b88787de24162931b1ea3a5eabe28fa0436bb"
+    },
+    {
+      "sequence": "gz",
+      "layer": "points",
+      "start": 200,
+      "stop": 250,
+      "filename": "gz-points-000200-000249.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-points-000200-000249.tar.zst",
+      "bytes": 132042382,
+      "sha256": "b49b138d460bbaa341bfc06bca8c077090e272899ba3ea988f8be3cd589a5c88"
+    },
+    {
+      "sequence": "gz",
+      "layer": "rgb",
+      "start": 200,
+      "stop": 250,
+      "filename": "gz-rgb-000200-000249.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-rgb-000200-000249.tar.zst",
+      "bytes": 16666332,
+      "sha256": "103d3ee83afa662bee8663cd8dca8d0be0de966f5624f9dc3b9e93b28745e292"
+    },
+    {
+      "sequence": "dg",
+      "layer": "points",
+      "start": 0,
+      "stop": 100,
+      "filename": "dg-points-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-points-000000-000099.tar.zst",
+      "bytes": 241983692,
+      "sha256": "37fb3f7b3a4dc9ef48f44f1910f08e52403693e9fce0717d4d1cd99598f7e99c"
+    },
+    {
+      "sequence": "dg",
+      "layer": "rgb",
+      "start": 0,
+      "stop": 100,
+      "filename": "dg-rgb-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-rgb-000000-000099.tar.zst",
+      "bytes": 28639525,
+      "sha256": "c338ddcf1c809b00ba3e0dba3c087cebbda6c4b34acfa00568ce19c26166d6b9"
+    },
+    {
+      "sequence": "dg",
+      "layer": "points",
+      "start": 100,
+      "stop": 200,
+      "filename": "dg-points-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-points-000100-000199.tar.zst",
+      "bytes": 250300125,
+      "sha256": "62a2af8e1d0b8fb7462f2f1a6ffbc26e2b445694aa342fc41458660b77c14347"
+    },
+    {
+      "sequence": "dg",
+      "layer": "rgb",
+      "start": 100,
+      "stop": 200,
+      "filename": "dg-rgb-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-rgb-000100-000199.tar.zst",
+      "bytes": 31325404,
+      "sha256": "507e83614845fcda6358d5b8e5f63690ce0ba91e5fc8ed141b5deff66e6e54fc"
+    },
+    {
+      "sequence": "dg",
+      "layer": "points",
+      "start": 200,
+      "stop": 250,
+      "filename": "dg-points-000200-000249.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-points-000200-000249.tar.zst",
+      "bytes": 121024645,
+      "sha256": "8278b6d68288b3c3feb679e054681a2d63a8e5f55958016a6a020f762aaec021"
+    },
+    {
+      "sequence": "dg",
+      "layer": "rgb",
+      "start": 200,
+      "stop": 250,
+      "filename": "dg-rgb-000200-000249.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/dg-rgb-000200-000249.tar.zst",
+      "bytes": 14397172,
+      "sha256": "3fa1ac2769a5a5e0c48d012df366949a96c1177a5acdf5c11865652d31c95b8a"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 0,
+      "stop": 100,
+      "filename": "long360-points-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-points-000000-000099.tar.zst",
+      "bytes": 261579298,
+      "sha256": "e6981c742bbe8f7d2879f31fcef4fa062ef9464709409b9423fe4235063cf142"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 0,
+      "stop": 100,
+      "filename": "long360-rgb-000000-000099.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-rgb-000000-000099.tar.zst",
+      "bytes": 30562485,
+      "sha256": "9e0402bcd59a2d38da659b3e39b3ad9df9f06797a84fa07ec7d88315e1019106"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 100,
+      "stop": 200,
+      "filename": "long360-points-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-points-000100-000199.tar.zst",
+      "bytes": 279993421,
+      "sha256": "79052a213bf189a4b2f192856a985ed7cc0e45f6e1d5370df7fae1e58db51bdf"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 100,
+      "stop": 200,
+      "filename": "long360-rgb-000100-000199.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-rgb-000100-000199.tar.zst",
+      "bytes": 30550819,
+      "sha256": "34e25a3ccf81e6e92b2389d1985e52d59d2b0f00cd5442caec93163691141631"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 200,
+      "stop": 300,
+      "filename": "long360-points-000200-000299.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-points-000200-000299.tar.zst",
+      "bytes": 249951690,
+      "sha256": "3931a136206be64472653ee2d3176363929304f9163d22af0961eeb9cc34c975"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 200,
+      "stop": 300,
+      "filename": "long360-rgb-000200-000299.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-rgb-000200-000299.tar.zst",
+      "bytes": 26196568,
+      "sha256": "359db4e0f1d6dac44e0ed577ebbceb4fca495d99a1156c401ac8ba815d94e8ae"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 300,
+      "stop": 400,
+      "filename": "long360-points-000300-000399.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-points-000300-000399.tar.zst",
+      "bytes": 261064192,
+      "sha256": "c7a6a28899f32ae09bcfcd650a7fb6b4d32af8cc640422c96f217064a728cc2b"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 300,
+      "stop": 400,
+      "filename": "long360-rgb-000300-000399.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-rgb-000300-000399.tar.zst",
+      "bytes": 30853006,
+      "sha256": "676f43c321a4da190ac3b8fc55b0ba2b2e309d3e3ba36f8c92986f04d4659706"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 400,
+      "stop": 500,
+      "filename": "long360-points-000400-000499.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-points-000400-000499.tar.zst",
+      "bytes": 255751086,
+      "sha256": "e3ffa6a8e29687e846a6d6650cc84525eb7e26e3ff2596a46e018ed64b5f3e5e"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 400,
+      "stop": 500,
+      "filename": "long360-rgb-000400-000499.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-rgb-000400-000499.tar.zst",
+      "bytes": 29691170,
+      "sha256": "89e8c8c7fe2b4048d5e0f6df51a7082c31d0afc3f1c67cc210a7fcd466f784ec"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 500,
+      "stop": 600,
+      "filename": "long360-points-000500-000599.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-points-000500-000599.tar.zst",
+      "bytes": 262648117,
+      "sha256": "dc434f1f0b394fe5a41b4e98b4634dcfdf8349ff7459aeac6a57a4a7f09e139e"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 500,
+      "stop": 600,
+      "filename": "long360-rgb-000500-000599.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-rgb-000500-000599.tar.zst",
+      "bytes": 28772206,
+      "sha256": "0e08b183be211c19a011388883b7f95689a02a52d9827b7aad5131f72e5417be"
+    },
+    {
+      "sequence": "long360",
+      "layer": "points",
+      "start": 600,
+      "stop": 700,
+      "filename": "long360-points-000600-000699.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-points-000600-000699.tar.zst",
+      "bytes": 280854338,
+      "sha256": "beeb2601edfbbe17f8ed9bbfc8c75ac6048a01231b0d2239288220f59285335f"
+    },
+    {
+      "sequence": "long360",
+      "layer": "rgb",
+      "start": 600,
+      "stop": 700,
+      "filename": "long360-rgb-000600-000699.tar.zst",
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/long360-rgb-000600-000699.tar.zst",
+      "bytes": 29648699,
+      "sha256": "e8d23ce49e279e3d5b7503650371f148fe882d2c3658f87e41967961ec5708c0"
+    }
+  ],
+  "supplements": [
+    {
+      "filename": "gz-frame-000125-example.tar.zst",
+      "sha256": "9ef44ddced0e06e87a6e770795dae0d860f3c1a77a9644faca31e15d9efcd661",
+      "bytes": 3049964,
+      "files": 32,
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/gz-frame-000125-example.tar.zst"
+    },
+    {
+      "filename": "heldout-validation.tar.zst",
+      "sha256": "4ea1d939e1725f1ed2f4ad8db577ec5b9baeddbf90025a69b8cb7aea2a98c1af",
+      "bytes": 73759997,
+      "files": 52,
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.1/heldout-validation.tar.zst"
+    },
+    {
+      "filename": "frame-receipts.tar.zst",
+      "bytes": 1751764,
+      "sha256": "747e7e721b2aa2a0c149d3fb414e1d1e38958288974c25d0225f1e79f865d208",
+      "files": 1200,
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/frame-receipts.tar.zst"
+    }
+  ],
+  "patches": [
+    {
+      "filename": "long360-native-four-frame-patch.tar.zst",
+      "bytes": 4762175,
+      "sha256": "195c468e6dd44f72f2d148f92df3e19a087ceb5e1763652655fc6cdd1fee26a2",
+      "files": 5,
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-native-four-frame-patch.tar.zst"
+    },
+    {
+      "filename": "long360-rgb-hull-four-frame-patch.tar.zst",
+      "bytes": 11628832,
+      "sha256": "c3727c31faf580c16c2836d0f45b570f16b3ffb11f9d0b1e75192aba131a6ece",
+      "files": 128,
+      "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-rgb-hull-four-frame-patch.tar.zst"
+    }
+  ]
+}

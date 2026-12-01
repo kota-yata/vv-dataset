@@ -1,0 +1,176 @@
+{
+  "config": {
+    "fps": 25,
+    "tile_edges_m": [
+      2
+    ],
+    "tile_origin_m": [
+      0,
+      0,
+      0
+    ],
+    "position_m": [
+      14.0,
+      -12.0,
+      3.0
+    ],
+    "fixed_look_at_m": [
+      14.0,
+      2.0,
+      1.3
+    ],
+    "ball_look_at": "published ball_m (including flagged interpolation); omit null targets",
+    "hfov_deg": 45.0,
+    "aspect_ratio": "16:9",
+    "delay_frames": 5,
+    "code": "zlib level 1, independent frame/tile; 15 bytes per XYZRGB vertex before compression; native PLY order; no headers except zlib stream; IDs excluded",
+    "recall": "pooled in-frustum points in currently occupied tiles requested with stale t-5 membership, six consecutive valid frames",
+    "churn": "mean Jaccard distance of adjacent requested sets on consecutive valid frame pairs",
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "zlib": "1.2.12"
+  },
+  "sequences": {
+    "gz": {
+      "frames": 250,
+      "valid_ball_frames": 250,
+      "paired": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 514.0931392,
+          "oracle_mbps": 199.1241112,
+          "delayed_mbps": 188.63059102040816,
+          "mean_frame_jaccard_distance": 0.08368682958419614,
+          "delayed_point_recall": 0.9408794557830625,
+          "mean_tiles_requested": 7.7,
+          "oracle_frames": 250,
+          "delayed_frames": 245,
+          "adjacent_frame_pairs": 249
+        },
+        {
+          "view": "ball",
+          "tile_m": 2,
+          "full_mbps": 514.0931392,
+          "oracle_mbps": 371.2605168,
+          "delayed_mbps": 356.61128081632654,
+          "mean_frame_jaccard_distance": 0.08438719171075842,
+          "delayed_point_recall": 0.9562518922414462,
+          "mean_tiles_requested": 13.404,
+          "oracle_frames": 250,
+          "delayed_frames": 245,
+          "adjacent_frame_pairs": 249
+        }
+      ],
+      "fixed_all_frames": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 514.0931392,
+          "oracle_mbps": 199.1241112,
+          "delayed_mbps": 188.63059102040816,
+          "mean_frame_jaccard_distance": 0.08368682958419614,
+          "delayed_point_recall": 0.9408794557830625,
+          "mean_tiles_requested": 7.7,
+          "oracle_frames": 250,
+          "delayed_frames": 245,
+          "adjacent_frame_pairs": 249
+        }
+      ]
+    },
+    "dg": {
+      "frames": 250,
+      "valid_ball_frames": 117,
+      "paired": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 482.6303606837607,
+          "oracle_mbps": 120.02515384615384,
+          "delayed_mbps": 113.62123661971832,
+          "mean_frame_jaccard_distance": 0.060498866213151925,
+          "delayed_point_recall": 0.9881894476807085,
+          "mean_tiles_requested": 4.068376068376068,
+          "oracle_frames": 117,
+          "delayed_frames": 71,
+          "adjacent_frame_pairs": 105
+        },
+        {
+          "view": "ball",
+          "tile_m": 2,
+          "full_mbps": 482.6303606837607,
+          "oracle_mbps": 360.2387521367521,
+          "delayed_mbps": 354.1916929577465,
+          "mean_frame_jaccard_distance": 0.07480804909376337,
+          "delayed_point_recall": 0.9733773942484801,
+          "mean_tiles_requested": 12.444444444444445,
+          "oracle_frames": 117,
+          "delayed_frames": 71,
+          "adjacent_frame_pairs": 105
+        }
+      ],
+      "fixed_all_frames": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 475.2470624,
+          "oracle_mbps": 134.736832,
+          "delayed_mbps": 133.05673142857142,
+          "mean_frame_jaccard_distance": 0.0650889271371199,
+          "delayed_point_recall": 0.9802958214337386,
+          "mean_tiles_requested": 4.84,
+          "oracle_frames": 250,
+          "delayed_frames": 245,
+          "adjacent_frame_pairs": 249
+        }
+      ]
+    },
+    "long360": {
+      "frames": 700,
+      "valid_ball_frames": 517,
+      "paired": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 516.9532723404255,
+          "oracle_mbps": 185.99235280464217,
+          "delayed_mbps": 171.23955876777254,
+          "mean_frame_jaccard_distance": 0.10214780663978523,
+          "delayed_point_recall": 0.8648748268025457,
+          "mean_tiles_requested": 6.982591876208898,
+          "oracle_frames": 517,
+          "delayed_frames": 422,
+          "adjacent_frame_pairs": 495
+        },
+        {
+          "view": "ball",
+          "tile_m": 2,
+          "full_mbps": 516.9532723404255,
+          "oracle_mbps": 353.1859439071566,
+          "delayed_mbps": 318.5759099526066,
+          "mean_frame_jaccard_distance": 0.11361981686520656,
+          "delayed_point_recall": 0.9052097938940717,
+          "mean_tiles_requested": 11.613152804642166,
+          "oracle_frames": 517,
+          "delayed_frames": 422,
+          "adjacent_frame_pairs": 495
+        }
+      ],
+      "fixed_all_frames": [
+        {
+          "view": "fixed",
+          "tile_m": 2,
+          "full_mbps": 516.2605054285714,
+          "oracle_mbps": 179.0638402857143,
+          "delayed_mbps": 158.1102630215827,
+          "mean_frame_jaccard_distance": 0.10242022942414258,
+          "delayed_point_recall": 0.864759008273116,
+          "mean_tiles_requested": 6.845714285714286,
+          "oracle_frames": 700,
+          "delayed_frames": 695,
+          "adjacent_frame_pairs": 699
+        }
+      ]
+    }
+  }
+}

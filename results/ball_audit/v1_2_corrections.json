@@ -1,0 +1,50 @@
+[
+  {
+    "sequence": "long360",
+    "frame": 17,
+    "prior_xyz_m": [
+      20.94947902490948,
+      4.560158923941944,
+      0.534563300123885
+    ],
+    "prior_provenance": "interpolated",
+    "v1_2_provenance": "missing",
+    "reason": "Rejected anchor at frame 18 invalidates interpolation between frames 16 and 18."
+  },
+  {
+    "sequence": "long360",
+    "frame": 18,
+    "prior_xyz_m": [
+      17.56863680350914,
+      6.147575362476483,
+      0.04219230355426797
+    ],
+    "prior_provenance": "observed",
+    "v1_2_provenance": "missing",
+    "reason": "Shoe at candidate location in four source cameras."
+  },
+  {
+    "sequence": "long360",
+    "frame": 19,
+    "prior_xyz_m": [
+      17.568249467284073,
+      6.147372382087008,
+      0.04236718215876442
+    ],
+    "prior_provenance": "observed",
+    "v1_2_provenance": "missing",
+    "reason": "Shoe at candidate location in four source cameras."
+  },
+  {
+    "sequence": "long360",
+    "frame": 289,
+    "prior_xyz_m": [
+      2.3358202556097822,
+      -2.7545895634731297,
+      0.06583881540407131
+    ],
+    "prior_provenance": "observed",
+    "v1_2_provenance": "missing",
+    "reason": "Shoe at candidate location in four source cameras."
+  }
+]

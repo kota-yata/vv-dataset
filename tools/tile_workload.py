@@ -72,12 +72,13 @@ def in_frustum(xyz, target):
 
 
 def process_frame(args):
-    path, ball = args
+    path, ball, *options = args
+    widths = options[0] if options else CELL_WIDTHS_M
     pts = read_points(path)
     xyz = np.column_stack([pts[n] for n in ('x', 'y', 'z')])
     masks = [in_frustum(xyz, target) for target in (FIXED_TARGET_M, ball)]
     frame = {}
-    for size in CELL_WIDTHS_M:
+    for size in widths:
         ijk = np.floor(xyz / size).astype(np.int32) + ID_OFFSET
         ids = np.ravel_multi_index(ijk.T, (ID_EXTENT,)*3).astype(np.int32)
         order = np.argsort(ids, kind='stable')
@@ -97,7 +98,7 @@ def process_frame(args):
 def evaluate(frames, valid=None):
     rows = []
     summaries = []
-    for size in CELL_WIDTHS_M:
+    for size in frames[0]:
         for view_index, view in enumerate(VIEWS, 1):
             history = {}
             selected = []

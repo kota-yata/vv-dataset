@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "fps": 25,
-  "landmarks_sha256": "84b4bbc23bd302f464eda956cc4724297ec8bb012d01880cb1d86147e3d70de9",
+  "landmarks_sha256": "ceeb31e35469e824876eec98f0a901bc2b696c1a9e73ea4a8b268d03ce3f5a86",
   "units": "metres",
   "voxel_mm": 0,
   "shoulder_width_m": {
@@ -389,11 +389,11 @@
         12,
         13
       ],
-      "ball": true,
-      "native_points": 95136,
-      "points": 95136,
-      "bytes": 1807814,
-      "sha256": "d4e889ba6dc776903773cddf5731d8afd4ef3cd76215a69cc486dd39f5f002ea"
+      "ball": false,
+      "native_points": 93600,
+      "points": 93600,
+      "bytes": 1778630,
+      "sha256": "9ff80dade32993ab3d1e655c4d99109b36cea5ebfe599c3bb8843debd3724ba4"
     },
     {
       "frame": 18,
@@ -410,11 +410,11 @@
         12,
         13
       ],
-      "ball": true,
-      "native_points": 95136,
-      "points": 95136,
-      "bytes": 1807814,
-      "sha256": "b06dbb474099d9781cda5a8566a8e500d69ce17c4694e0be52abd9f6f9e9eeb5"
+      "ball": false,
+      "native_points": 93600,
+      "points": 93600,
+      "bytes": 1778630,
+      "sha256": "2f0c5bcec387a947734b0b9f1a015212125f8e22347366863cb835dd9f6e4d66"
     },
     {
       "frame": 19,
@@ -431,11 +431,11 @@
         12,
         13
       ],
-      "ball": true,
-      "native_points": 95136,
-      "points": 95136,
-      "bytes": 1807814,
-      "sha256": "c6c60ef37e6ead643307f017fe2414ad04413eb6e4495b6069bd6efa3e07a439"
+      "ball": false,
+      "native_points": 93600,
+      "points": 93600,
+      "bytes": 1778630,
+      "sha256": "57454e2965de4b0a05fe93a3cb895a178087425cc83d7085ecca2a3640dc63a8"
     },
     {
       "frame": 20,
@@ -6004,11 +6004,11 @@
         12,
         13
       ],
-      "ball": true,
-      "native_points": 95136,
-      "points": 95136,
-      "bytes": 1807814,
-      "sha256": "4e5b6e57ac5f3a86ebbf6dcf56076225bf56a7da2bfca585dbe75ef475134795"
+      "ball": false,
+      "native_points": 93600,
+      "points": 93600,
+      "bytes": 1778630,
+      "sha256": "ef65768cd4f0970a7a4ae26de69abd86d2dc063ca95bbc836efd7e3d0be1a3fa"
     },
     {
       "frame": 290,

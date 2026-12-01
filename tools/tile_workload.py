@@ -95,7 +95,9 @@ def process_frame(args):
     return frame
 
 
-def evaluate(frames, valid=None):
+def evaluate(frames, valid=None, delay_frames=DELAY):
+    if delay_frames < 0:
+        raise ValueError('delay_frames must be non-negative')
     rows = []
     summaries = []
     for size in frames[0]:
@@ -107,8 +109,9 @@ def evaluate(frames, valid=None):
                     continue
                 tiles = frame[size]
                 required = {k for k, v in tiles.items() if v[view_index]}
-                can_delay = all(i-offset in history for offset in range(1,DELAY+1))
-                candidates = history[i-DELAY] if can_delay else set()
+                history[i] = required
+                can_delay = i >= delay_frames and all(k in history for k in range(i-delay_frames, i))
+                candidates = history[i-delay_frames] if can_delay else set()
                 stale = candidates.intersection(tiles)
                 current_points = sum(v[view_index] for v in tiles.values())
                 previous = history.get(i-1, required)
@@ -121,18 +124,17 @@ def evaluate(frames, valid=None):
                            stale_covered_points=sum(tiles[t][view_index] for t in stale) if can_delay else '',
                            stale_bytes=sum(tiles[t][0] for t in stale) if can_delay else '',
                            jaccard_distance=(len(required ^ previous)/len(union) if union else 0.) if i-1 in history else '')
-                history[i] = required
                 rows.append(row)
                 selected.append(row)
             delayed = [r for r in selected if r['stale_bytes'] != '']
             transitions = [r['jaccard_distance'] for r in selected if r['jaccard_distance'] != '']
+            visible = sum(r['in_frustum_points'] for r in delayed)
             summaries.append(dict(view=view,tile_m=size,
                                   full_mbps=sum(r['full_bytes'] for r in selected)*8*FPS/len(selected)/1e6,
                                   oracle_mbps=sum(r['oracle_bytes'] for r in selected)*8*FPS/len(selected)/1e6,
-                                  delayed_mbps=sum(r['stale_bytes'] for r in delayed)*8*FPS/len(delayed)/1e6,
-                                  mean_frame_jaccard_distance=float(np.mean(transitions)),
-                                  delayed_point_recall=sum(r['stale_covered_points'] for r in delayed) /
-                                                       sum(r['in_frustum_points'] for r in delayed),
+                                  delayed_mbps=sum(r['stale_bytes'] for r in delayed)*8*FPS/len(delayed)/1e6 if delayed else None,
+                                  mean_frame_jaccard_distance=float(np.mean(transitions)) if transitions else None,
+                                  delayed_point_recall=sum(r['stale_covered_points'] for r in delayed)/visible if visible else None,
                                   mean_tiles_requested=float(np.mean([r['requested'] for r in selected])),
                                   oracle_frames=len(selected), delayed_frames=len(delayed), adjacent_frame_pairs=len(transitions)))
     return rows,summaries
@@ -144,7 +146,10 @@ def main():
     parser.add_argument('--ball',type=Path,default=Path(__file__).with_name('gz_ball_view_targets.csv'))
     parser.add_argument('--output',type=Path,default=Path('results'))
     parser.add_argument('--workers',type=int,default=4)
+    parser.add_argument('--delay-frames',type=int,default=DELAY,help='request age in frames at 25 Hz')
     args = parser.parse_args()
+    if args.delay_frames < 0:
+        parser.error('--delay-frames must be non-negative')
     points = [args.pointclouds/f'frame_{i:06d}.ply' for i in range(250)]
     with args.ball.open() as f:
         targets = list(csv.DictReader(f))
@@ -156,7 +161,7 @@ def main():
             frames.append(frame)
             if (i+1) % 25 == 0:
                 print(f'Encoded {i+1}/{len(jobs)} frames',flush=True)
-    rows,summaries = evaluate(frames)
+    rows,summaries = evaluate(frames, delay_frames=args.delay_frames)
     args.output.mkdir(parents=True,exist_ok=True)
     with (args.output/'tile_workload_frames.csv').open('w') as f:
         writer=csv.DictWriter(f,fieldnames=rows[0].keys(),lineterminator='\n')
@@ -166,10 +171,10 @@ def main():
                   tile_origin_m=[0,0,0],tile_id_encoding='floor(component / edge), world-space',
                   position_m=EYE_M.tolist(),fixed_look_at_m=FIXED_TARGET_M.tolist(),
                   ball_look_at='tools/gz_ball_view_targets.csv, current frame, no smoothing',
-                  hfov_deg=HORIZONTAL_FOV_DEG,aspect_ratio='16:9',delay_frames=DELAY,
+                  hfov_deg=HORIZONTAL_FOV_DEG,aspect_ratio='16:9',delay_frames=args.delay_frames,
                   compressor='zlib stream DEFLATE level 1, independent frame/tile',
                   coded_bytes='native 15-byte XYZRGB records in stable original order; no request, PLY, index or transport headers',
-                  recall='sum currently in-frustum points in requested tiles / sum currently in-frustum points, frames 5..249; no depth occlusion',
+                  recall=f'sum currently in-frustum points in requested tiles / sum currently in-frustum points, starting at frame {args.delay_frames}; no depth occlusion',
                   churn='mean consecutive nonempty requested-set Jaccard distance over 249 transitions',
                   python=platform.python_version(),numpy=np.__version__,zlib=zlib.ZLIB_RUNTIME_VERSION,summary=summaries)
     (args.output/'tile_workload_summary.json').write_text(json.dumps(report,indent=2)+'\n')

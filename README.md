@@ -12,7 +12,7 @@ MPSVV reconstructs coordinated player and ball motion from three VRU Basketball 
 
 ## Download the current version
 
-Version 1.2 contains 1,200 timestamps in two aligned point cloud representations and 36,000 RGB images. The native surfaces carry persistent track and sample IDs. The 30-view, 5 mm visual hulls contain XYZ and RGB. GZ, DG and Long360 run at 25 Hz for 10, 10 and 28 seconds. For downloads grouped by layer, sequence and frame range, see the [dataset page](https://kota-yata.github.io/vv-dataset/#sequences) and [machine-readable catalogue](data/downloads-v1.2.json).
+Version 1.3 contains 1,200 timestamps in two aligned point cloud representations and 36,000 RGB images. The native surfaces carry persistent track and sample IDs. The 30-view, 5 mm visual hulls contain XYZ and RGB. GZ, DG and Long360 run at 25 Hz for 10, 10 and 28 seconds. For downloads grouped by layer, sequence and frame range, see the [dataset page](https://kota-yata.github.io/vv-dataset/#sequences) and [machine-readable catalogue](data/downloads-v1.3.json).
 
 The downloader verifies each compressed archive's SHA-256 and extracts it beneath `dataset/surfaces/` or `dataset/optical/`. It requires Python 3 and tar with Zstandard support (on Linux install `zstd`). From the repository root:
 
@@ -25,7 +25,11 @@ python3 tools/download_dataset.py dataset
 
 The last command downloads every primary archive. The [3 MB GZ example](data/rgb-hull/README.md#try-one-timestamp) includes all 30 inputs and the reconstructed PLY for a single timestamp.
 
-The [v1.2 release](https://github.com/kota-yata/vv-dataset/releases/tag/v1.2) supersedes four Long360 ball positions. Source-camera inspection identified red footwear at three original projected centers (frames 18, 19 and 289); one interpolated neighbor (frame 17) depended on a rejected observation. The corrected native, RGB, and image-derived point clouds retain the player surfaces and omit the ball at those times. [Image evidence and annotation protocol](results/ball_audit/README.md).
+The [v1.3 release](https://github.com/kota-yata/vv-dataset/releases/tag/v1.3) revises 30 DG ball centers using the source camera images. Of these timestamps, 18 had previous observations and 12 had previously been interpolated. DG now has 112 observed centers, five interpolations and 133 missing centers. The revised native samples, 30 RGB views and 5 mm surfaces are included in the current downloads. [Source-image evidence](results/ball_audit/README.md).
+
+Existing v1.2 users can apply the [DG native patch](https://github.com/kota-yata/vv-dataset/releases/download/v1.3/dg-native-30-frame-patch.tar.zst) and [DG RGB/visual-hull patch](https://github.com/kota-yata/vv-dataset/releases/download/v1.3/dg-rgb-hull-30-frame-patch.tar.zst) in their respective extraction roots. For example, run `tar -xf dg-native-30-frame-patch.tar.zst -C dataset/surfaces` and `tar -xf dg-rgb-hull-30-frame-patch.tar.zst -C dataset/optical`. Without earlier downloads, use the versioned downloader above.
+
+The earlier [v1.2 release](https://github.com/kota-yata/vv-dataset/releases/tag/v1.2) supersedes four Long360 ball positions. Source-camera inspection identified red footwear at three original projected centers (frames 18, 19 and 289); one interpolated neighbor (frame 17) depended on a rejected observation. The corrected native, RGB, and image-derived point clouds retain the player surfaces and omit the ball at those times. [Image evidence and annotation protocol](results/ball_audit/README.md).
 
 If you already downloaded v1.0 native and v1.1 optical data, apply the [native patch](https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-native-four-frame-patch.tar.zst) in your native extraction directory, and the [RGB/visual-hull patch](https://github.com/kota-yata/vv-dataset/releases/download/v1.2/long360-rgb-hull-four-frame-patch.tar.zst) in your optical extraction directory. Both archives include their updated per-frame checksums. New downloads from the current page include the corrections directly. The earlier [native](https://github.com/kota-yata/vv-dataset/releases/tag/v1.0) and [optical](https://github.com/kota-yata/vv-dataset/releases/tag/v1.1) versions remain available.
 
@@ -92,3 +96,10 @@ The separate 30-camera GZ avatar replay has [per-frame RGB visual-hull diagnosti
 A subsampled reprojection audit of the released landmarks is also reproducible. Run `python3 -m pip install numpy scipy` then `python3 tools/reproject_motion.py`. For every fifth timestamp, it uses the four initially excluded source-camera calibrations and candidate 2D detections under `data/<sequence>/source_cameras.json` and `validation_detections.jsonl.gz`. The [report](results/released_landmark_reprojection.json) breaks down image-space residuals by landmark provenance and reports unmatched candidates. Automatic detections and calibration estimates are references for this check; they carry their own errors.
 
 Core evaluations are available for both geometry layers. Run `python3 tools/procedural_workload.py dataset/optical --layer optical --tile-widths 2` to reproduce the [5 mm optical workload](results/optical_workload_summary.json). Run `python3 tools/ball_audit.py --help` for the [multiview ball checks](results/ball_audit/README.md). The [RGB reconstruction guide](data/rgb-hull/README.md) describes the camera-count experiment and the [published aggregate](results/rgb_hull_summary.json).
+
+
+## Source motion and identity evidence
+
+The [source-motion examples](data/source_motion/README.md) recover the initial multiview pose fits at the first synchronized timestamp of each play. Each example supplies the camera observations, geometry and court transform. The [source inference and triangulation programs](tools/source_motion/) also run on the original videos when paired with the specified model downloads. The public motion stream includes subsequent identity repairs and completion of short gaps.
+
+The [identity audit](results/identity_audit/README.md) examines nine close player encounters and two reappearances in the original images. It records sequence-local track mappings and reports unmatched source-view counts by camera. The [ball motion screen](results/ball_audit/motion_screen.md) provides a complementary check on large changes in estimated ball velocity. To vary the age of tile requests in the workload, pass `--delay-frames N` to `tools/procedural_workload.py`; each frame corresponds to 40 ms.

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "RTMDet-m person",
+    "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmdet_m_8xb32-100e_coco-obj365-person-235e8209.zip",
+    "model_sha256": "4f4d7e07350b1753299111d1ae500fd64447a5b0e38e4bacbefab6573c742d30"
+  },
+  {
+    "name": "RTMPose-m body7 COCO17",
+    "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-m_simcc-body7_pt-body7_420e-256x192-e48f03d0_20230504.zip",
+    "model_sha256": "5c0a4bf67953e6d2ac43ce15e77dc9d5d354ae18430a47d2c5963a7bc5683e3c"
+  }
+]

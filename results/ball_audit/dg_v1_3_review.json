@@ -1,0 +1,2404 @@
+[
+  {
+    "frame": 5,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      13.288364417397919,
+      3.4555348089599507,
+      0.38771497758292467
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 10,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      12.564781612099075,
+      3.611935558197713,
+      0.8967979633939289
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 11,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      12.45380413296991,
+      3.6604666063654587,
+      0.8939017719640847
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 12,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      12.294636921192946,
+      3.704076474529467,
+      0.8907123968288267
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 13,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      12.176831723095304,
+      3.761013808525318,
+      0.8474294558912525
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 14,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      12.011218683375287,
+      3.8023000774731397,
+      0.8014994090685044
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 15,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.85056172702203,
+      3.8531897533836723,
+      0.7298218944711585
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 16,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.708821320572808,
+      3.9119296092390514,
+      0.638537480774991
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-000.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 17,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.560519588029338,
+      3.9844309381734266,
+      0.46669627399487673
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 18,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.412217855485869,
+      4.056932267107802,
+      0.2948550672147625
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 19,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.369151166416883,
+      4.072513446045757,
+      0.36352166483795045
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 20,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.326084477347893,
+      4.088094624983711,
+      0.43218826246113834
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 21,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.283017788278903,
+      4.103675803921665,
+      0.5008548600843262
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 22,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.239951099209916,
+      4.1192569828596195,
+      0.5695214577075142
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 23,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.184404952375886,
+      4.146112482811915,
+      0.623476501029886
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 24,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.140961495912336,
+      4.167783272317171,
+      0.647259017882661
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 46,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.46143961327371,
+      3.085685727965319,
+      1.4846847184416554
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 47,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.515047781126711,
+      2.9332904056788673,
+      1.5151070373420965
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 48,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.594910316906873,
+      2.7919229442898397,
+      1.5263651128263218
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 66,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.981239124184691,
+      3.392544678058881,
+      1.253013274767041
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-008.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 67,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.9102507669567,
+      3.468135893178408,
+      1.2794038377585502
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 68,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.886571954209208,
+      3.5416973589124336,
+      1.268901412329375
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 69,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.83846702049648,
+      3.6114812469832227,
+      1.2450748223514732
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 70,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.770144902336813,
+      3.675167319075966,
+      1.2066982656227117
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 71,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.709169513780639,
+      3.7511638292156397,
+      1.0871862778516292
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "interpolated",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 72,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      11.648194125224464,
+      3.827160339355313,
+      0.967674290080547
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "interpolated",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 73,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.587218736668289,
+      3.9031568494949864,
+      0.8481623023094644
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 74,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.587647456867995,
+      3.97315420298149,
+      0.6141479637828385
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 75,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.566645368677973,
+      4.034375847232192,
+      0.38447159343253046
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 89,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      11.265413626082763,
+      4.301970327483205,
+      1.8978220310962237
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-016.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 104,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.93335424734827,
+      4.409620520485689,
+      1.226996726707522
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 105,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.959279927068364,
+      4.4623976029926755,
+      1.0645274759529277
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 106,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.9858390240421,
+      4.501460133100417,
+      0.9497547788563184
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 107,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      10.00061892942328,
+      4.5221553690905445,
+      0.8870684056604897
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 108,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.995445866503061,
+      4.512664280782386,
+      0.8757993391802248
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 109,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      10.002708564115753,
+      4.5075987483709685,
+      0.888254170903369
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 110,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.991353267522523,
+      4.4850314083223095,
+      0.929261914693273
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 111,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.98091913707361,
+      4.4617538071445155,
+      0.9774688304700659
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-024.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 112,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.930651390147295,
+      4.382961052623034,
+      1.0343937033545705
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "interpolated",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 113,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.88038364322098,
+      4.304168298101552,
+      1.0913185762390754
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 114,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.875652647927051,
+      4.291560787822611,
+      1.0864242256873897
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 115,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.872397241946027,
+      4.293978319552074,
+      1.0777021894971897
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 116,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.88944598223055,
+      4.334018307405,
+      1.0593977373999643
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "interpolated",
+    "contact_sheet": "dg-source/interp-000.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 117,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.906494722515072,
+      4.374058295257925,
+      1.041093285302739
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 118,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.900983960753749,
+      4.411727861601229,
+      1.0329203406143157
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 119,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.885684097060953,
+      4.454971822930183,
+      1.0373799992127475
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 120,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.844754171576051,
+      4.49040716698923,
+      1.0682855603312145
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 121,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.78537437968981,
+      4.525764198258132,
+      1.138557631451788
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-032.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 122,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.739109014142606,
+      4.561725293053826,
+      1.2405932101132764
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 128,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.04549872035536,
+      4.989161467957845,
+      1.617509983335117
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 129,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.875562461476502,
+      5.094452825905006,
+      1.6275870696664638
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 130,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.710693532314666,
+      5.202191923288256,
+      1.62976432557972
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 131,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.544065812643078,
+      5.306273494189088,
+      1.6229487020453108
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 132,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.374839471644629,
+      5.407967786605111,
+      1.607500939416338
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 133,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.209368443781834,
+      5.511312287029261,
+      1.5875485155101812
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 163,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.638857242067624,
+      4.703134390543731,
+      0.42205123486206664
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-040.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 164,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      8.70242010204006,
+      4.674571633997564,
+      0.3196432028044458
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 165,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.765982962012497,
+      4.646008877451397,
+      0.21723517074682502
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 166,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.808107728008913,
+      4.6377431967123295,
+      0.3915922808727178
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 167,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.854657333137022,
+      4.630270324662865,
+      0.5491713930903751
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 172,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.798294501294702,
+      4.482323376021322,
+      1.3547326083420932
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 173,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.848771264331155,
+      4.442283400106743,
+      1.4066165088522558
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 174,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.879132746202709,
+      4.386413380073773,
+      1.4627304783611477
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 175,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      8.916442525852759,
+      4.313643326626016,
+      1.4862875637733708
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 176,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      8.95375230550281,
+      4.240873273178259,
+      1.5098446491855944
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 177,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.991062085152862,
+      4.168103219730503,
+      1.5334017345978177
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 178,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.039842536464667,
+      4.083773917054421,
+      1.5171301054233672
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-048.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 179,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.065253880657403,
+      3.9767675622134444,
+      1.4916665731776662
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 180,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.162817976300577,
+      3.8183098713379637,
+      1.341673254583568
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 181,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.274120256723355,
+      3.794727563405768,
+      1.180146491049714
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 182,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.307743412931856,
+      3.635952515729395,
+      0.9919213122156889
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 183,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.341366569140355,
+      3.4771774680530223,
+      0.8036961333816638
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 184,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.374989725348856,
+      3.3184024203766493,
+      0.6154709545476384
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 185,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.409209643270037,
+      3.2042468311324677,
+      0.3727145627241408
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 186,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.463569232340397,
+      3.110386993038689,
+      0.0809734970460542
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 187,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.500187075244794,
+      3.0927170270168163,
+      0.30145312630211546
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 188,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.524453953062782,
+      3.067470745448466,
+      0.4959617294278569
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-056.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 189,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.551888352906708,
+      3.0431481419485222,
+      0.6794035514918094
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 190,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.217645270808715,
+      3.090865716980119,
+      1.1069324958701532
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 191,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.422412058091224,
+      3.0327124953283486,
+      1.095903314698549
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 192,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.627178845373734,
+      2.9745592736765785,
+      1.0848741335269447
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 193,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.623699922705432,
+      2.9016779090870637,
+      1.1845582714502978
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 194,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.6417359331567,
+      2.8347838304243327,
+      1.249855773721148
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 195,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.654052782601532,
+      2.762449283353245,
+      1.3009843010283209
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 196,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.650145580291216,
+      2.682562224663634,
+      1.3493417276792223
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "interpolated",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 197,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.6462383779809,
+      2.6026751659740226,
+      1.3976991543301238
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 198,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.617097236935063,
+      2.519230835308194,
+      1.4064593366283287
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-064.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 207,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.425595304533951,
+      1.8924318207584605,
+      0.9784934885175487
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 208,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.437476879593056,
+      1.852149950830272,
+      0.867822164763514
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 209,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.471132665124694,
+      1.8064878775866071,
+      0.7468721527479597
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 210,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.512741788681936,
+      1.74681017577776,
+      0.5424055881394206
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 211,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.565647255446175,
+      1.6882228053738872,
+      0.35965653308803075
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 212,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.625331250739908,
+      1.6429381962218854,
+      0.28216218853273656
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-008.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 213,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.68501524603364,
+      1.597653587069884,
+      0.20466784397744234
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 214,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.743680925991482,
+      1.5748486780617696,
+      0.3379944896333271
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 215,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.800940072692233,
+      1.5522342550430466,
+      0.4787348079349659
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-072.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 216,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.864962956527561,
+      1.5269565103005156,
+      0.5996781979643993
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 217,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.92799137269424,
+      1.4979580549350098,
+      0.7111743954655458
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 226,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.541713077085717,
+      1.5308882845757033,
+      0.8312575780764183
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 232,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.089080600043948,
+      2.4595627690365887,
+      0.23940605751718053
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 233,
+    "v1_2_provenance": "interpolated",
+    "previous_xyz_m": [
+      9.079379810641585,
+      2.5958709907876063,
+      0.25350476784134035
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location displaced from ball; replacement checked on visible ball across cameras",
+    "disposition": "source_refit",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/interp-016.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 234,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.069679021239224,
+      2.732179212538624,
+      0.2676034781655002
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 235,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.105538741615492,
+      2.8438151532314113,
+      0.3788476536149314
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 236,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.13471108053391,
+      2.957733999881163,
+      0.48978971895525786
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 237,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.185439603576016,
+      3.0604115265941503,
+      0.6172126700425161
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-080.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 238,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.179489444994559,
+      3.166555826030052,
+      0.696337656071258
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 239,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.161869562118861,
+      3.266956636243589,
+      0.7730973509063729
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 240,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.126492137724707,
+      3.35782808774301,
+      0.8461251275206851
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 241,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.075125469207771,
+      3.438263336824234,
+      0.9160103688103212
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 3
+  },
+  {
+    "frame": 242,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      9.009143980138617,
+      3.5118091201360353,
+      0.9797265992760685
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 4
+  },
+  {
+    "frame": 243,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.93936706174509,
+      3.5774555217534125,
+      1.035375787863486
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 5
+  },
+  {
+    "frame": 244,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.86289666372899,
+      3.636275075368752,
+      1.0758750727641633
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 6
+  },
+  {
+    "frame": 245,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.778852302258448,
+      3.688507895925871,
+      1.1027137911800322
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-088.jpg",
+    "row_index_in_sheet": 7
+  },
+  {
+    "frame": 246,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.682027053051183,
+      3.7354418480696774,
+      1.120348241234706
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-096.jpg",
+    "row_index_in_sheet": 0
+  },
+  {
+    "frame": 247,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.581261165537233,
+      3.779483183757497,
+      1.1218632614476016
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-096.jpg",
+    "row_index_in_sheet": 1
+  },
+  {
+    "frame": 248,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.467665155246518,
+      3.815884227480311,
+      1.113509409505379
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-096.jpg",
+    "row_index_in_sheet": 2
+  },
+  {
+    "frame": 249,
+    "v1_2_provenance": "observed",
+    "previous_xyz_m": [
+      8.349785823004302,
+      3.8436802721961127,
+      1.0852255480699606
+    ],
+    "in_frame_source_cameras": [
+      0,
+      8,
+      16,
+      24,
+      32
+    ],
+    "specific_visual_finding": "old location lies on or near ball in available unoccluded view(s)",
+    "disposition": "retained",
+    "current_provenance": "observed",
+    "contact_sheet": "dg-source/observed-096.jpg",
+    "row_index_in_sheet": 3
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "gz": {
+    "1": "white",
+    "2": "white",
+    "6": "white",
+    "9": "white",
+    "11": "white",
+    "3": "black",
+    "4": "black",
+    "5": "black",
+    "7": "black",
+    "8": "black"
+  },
+  "dg": {
+    "1": "black",
+    "2": "white",
+    "3": "white",
+    "4": "black",
+    "5": "black",
+    "6": "white",
+    "7": "black",
+    "8": "white",
+    "11": "black",
+    "14": "white"
+  },
+  "long360": {
+    "1": "blue",
+    "3": "white",
+    "4": "blue",
+    "6": "blue",
+    "7": "blue",
+    "8": "white",
+    "9": "blue",
+    "10": "white",
+    "12": "white",
+    "13": "white"
+  }
+}

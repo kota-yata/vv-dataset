@@ -1,0 +1,114 @@
+{
+  "sequence": "long360",
+  "reviewed_input_sha256": "86229d55cdb24db7cb9a366a61be39ff2a23baa686614885e23c460c4a7d67c1",
+  "segments": [
+    {
+      "source_track_id": 1,
+      "target_track_id": 1,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 3,
+      "target_track_id": 3,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 4,
+      "target_track_id": 4,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 6,
+      "target_track_id": 6,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 7,
+      "target_track_id": 7,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 8,
+      "target_track_id": 8,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 9,
+      "target_track_id": 9,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 10,
+      "target_track_id": 10,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 12,
+      "target_track_id": 12,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 13,
+      "target_track_id": 13,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 14,
+      "target_track_id": 1,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 15,
+      "target_track_id": 8,
+      "first_frame": 0,
+      "last_frame": 699
+    },
+    {
+      "source_track_id": 17,
+      "target_track_id": 13,
+      "first_frame": 0,
+      "last_frame": 699
+    }
+  ],
+  "player_labels": {
+    "1": "blue jersey 20",
+    "3": "white jersey 23",
+    "4": "blue jersey 51",
+    "6": "blue jersey 19",
+    "7": "blue jersey 25",
+    "8": "white jersey 9",
+    "9": "blue jersey 3",
+    "10": "white jersey 6",
+    "12": "white jersey 2",
+    "13": "white jersey 14"
+  },
+  "excluded": {
+    "referee_track_ids": [
+      2,
+      5,
+      11,
+      16,
+      18
+    ],
+    "reference": "Referee shirts 106,59,57; long black trousers"
+  },
+  "method": "Seven native-image samples per track checked by jersey identity. Fragment joins 1+14,8+15,13+17 have no timestamp overlap. ID3 is occluded behind ID6 in camera20 at frame234; other original views confirm separate white23 and blue19 players. Only identity labels and roles change; all included coordinates and evidence are copied exactly.",
+  "upstream_evidence_basenames": [
+    "tracks_000.jpg",
+    "tracks_005.jpg",
+    "tracks_010.jpg",
+    "tracks_015.jpg",
+    "overlap_234.jpg"
+  ]
+}

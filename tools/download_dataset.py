@@ -1,4 +1,4 @@
-"""Fetch, SHA-256-check and extract the matching releases for MPSVV v1.2."""
+"""Fetch, SHA-256-check and extract the matching releases for MPSVV v1.3."""
 import argparse
 import hashlib
 import json
@@ -22,7 +22,7 @@ def fetch(record, cache):
     if path.is_file() and path.stat().st_size == record["bytes"] and digest(path) == record["sha256"]:
         return path
     temporary = path.with_suffix(".download")
-    request = urllib.request.Request(record["url"], headers={"User-Agent": "MPSVV-download/1.2"})
+    request = urllib.request.Request(record["url"], headers={"User-Agent": "MPSVV-download/1.3"})
     with urllib.request.urlopen(request, timeout=120) as response, temporary.open("wb") as sink:
         while chunk := response.read(1024 * 1024):
             sink.write(chunk)
@@ -41,12 +41,12 @@ def main():
     parser.add_argument("--frame", type=int, help="Fetch only the block containing this zero-based frame per sequence.")
     parser.add_argument("--list", action="store_true", help="List the download plan and byte total.")
     args = parser.parse_args()
-    catalog = json.loads((ROOT / "data/downloads-v1.2.json").read_bytes())
+    catalog = json.loads((ROOT / "data/downloads-v1.3.json").read_bytes())
     rows = [r for r in catalog["archives"] if r["sequence"] in args.sequences and r["layer"] in args.layers
             and (args.frame is None or r["start"] <= args.frame < r["stop"])]
     if not rows:
         parser.error("No matching sequence, layer and frame range.")
-    print(f"{len(rows)} archives, {sum(r['bytes'] for r in rows):,} bytes")
+    print(f"{len(rows)} archive(s), {sum(r['bytes'] for r in rows):,} bytes")
     for row in rows:
         print(f"{row['sequence']} {row['layer']} [{row['start']}, {row['stop']})  {row['filename']}", flush=True)
         if args.list:

@@ -43,7 +43,7 @@ def fit(observations, cameras):
     return vh[-1, :3] / vh[-1, 3]
 
 
-def compare_motion(frames, revisions):
+def compare_motion(frames, revisions, refits):
     n = len(frames)
     ids = sorted({p['id'] for row in frames for p in row['players']})
     positions = np.full((n, len(ids), 2), np.nan)
@@ -57,12 +57,18 @@ def compare_motion(frames, revisions):
                 positions[i, ids.index(player['id'])] = np.mean(hips, axis=0)[:2]
     observed = np.array([r['ball_provenance'] == 'observed' for r in frames])
     valid = np.isfinite(ball[:, 0])
-    previous = ball.copy()
+    v12 = ball.copy()
+    v12_observed = observed.copy()
+    for row in refits:
+        v12[row['frame']] = row['initial_xyz_m'][:2]
+        v12_observed[row['frame']] = row['status'] == 'observed'
+    previous = v12.copy()
     for row in revisions:
         previous[row['frame']] = row['prior_xyz_m'][:2]
     output = {}
     for name, target, mask in [('v1_0_all', previous, np.isfinite(previous[:, 0])),
-                              ('v1_2_all', ball, valid), ('v1_2_observed_only', ball, observed)]:
+                              ('v1_2_all', v12, np.isfinite(v12[:, 0])), ('v1_2_observed_only', v12, v12_observed),
+                              ('v1_3_all', ball, valid), ('v1_3_observed_only', ball, observed)]:
         # One common cyclic shift preserves relative player timing and the instantaneous formation.
         controls = np.array([measure(np.roll(positions, offset, axis=0)[mask], target[mask])
                              for offset in range(n)])
@@ -94,6 +100,15 @@ def analyze(data, decisions, revisions, sequence):
     cameras = {v['camera_id']: v for v in json.loads((folder / 'source_cameras.json').read_text())['records']}
     motion = read_rows(folder / 'motion.jsonl.gz')
     candidates = read_rows(folder / 'ball_source_observations.jsonl.gz')
+    correction_file = folder / 'v1_3_ball_refinements.jsonl.gz'
+    refits = read_rows(correction_file) if correction_file.exists() else []
+    effective = {r['frame']: r for r in candidates}
+    for row in refits:
+        frame = row['frame']
+        if motion[frame]['ball_provenance'] != 'observed' or motion[frame]['ball_m'] != row['refit_xyz_m']:
+            raise ValueError('Motion is inconsistent with the v1.3 source refit')
+        effective[frame] = dict(frame=frame, candidate_m=row['refit_xyz_m'], image_centers=row['inlier_centers'])
+    candidates = list(effective.values())
     rejected = {r['frame'] for r in decisions if r['sequence'] == sequence and r['decision'] == 'shoe'}
     changes = [r for r in revisions if r['sequence'] == sequence]
     for change in changes:
@@ -120,7 +135,7 @@ def analyze(data, decisions, revisions, sequence):
                 targeted_visual_audit=dict(labels), rejected_candidate_fits=rejected_rows,
                 revised_frames=[r['frame'] for r in changes],
                 interpolation_withheld_windows=hide_observed_intervals(motion),
-                proximity=compare_motion(motion, changes))
+                v1_3_source_refits=len(refits), proximity=compare_motion(motion, changes, refits))
 
 
 def contact_sheets(data, decisions, video_dir, output):

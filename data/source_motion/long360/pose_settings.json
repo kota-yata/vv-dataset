@@ -1,0 +1,44 @@
+{
+  "detector": "RTMDet-m person official OpenMMLab ONNX",
+  "pose": "RTMPose-m body7 COCO17",
+  "detector_score_threshold": 0.25,
+  "nms": "baked_in_official_export",
+  "image_channels": {
+    "detector": "BGR",
+    "pose": "RGB"
+  },
+  "frame_limit": 0,
+  "stride": 1,
+  "model_sha256": {
+    "rtmdet-m_person.onnx": "4f4d7e07350b1753299111d1ae500fd64447a5b0e38e4bacbefab6573c742d30",
+    "rtmpose-m_body7.onnx": "5c0a4bf67953e6d2ac43ce15e77dc9d5d354ae18430a47d2c5963a7bc5683e3c"
+  },
+  "versions": {
+    "rtmlib": "0.0.16",
+    "onnxruntime": "1.30.0",
+    "numpy": "2.5.3",
+    "opencv-python": "5.0.0.93"
+  },
+  "holdout_views": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "court_roi": {
+    "court_sha256": "79d60df1c1b319b52812a6693f43efefcc12abca60392d898946dcd0228e78da",
+    "cameras_sha256": "531f2758bf75da1114d219dd61b0ff8dabb7f5f595a6bfd2f93f8e1207f5cf30",
+    "minimum_m": [
+      -0.5,
+      -8.0,
+      -0.25
+    ],
+    "maximum_m": [
+      28.5,
+      8.0,
+      1.0
+    ],
+    "method": "Three raw bbox-base rays intersect expanded court volume; no inferred point positions",
+    "rejected_candidates": "All retained with bbox, score, and rejection_reason"
+  }
+}

@@ -5,7 +5,7 @@ title: "MPSVV: Court-Scale Basketball Point Cloud Video from Game-Derived Player
 authors:
   - family-names: Yatagai
     given-names: Kota
-version: "1.2"
+version: "1.3"
 date-released: 2026-12-01
 url: "https://kota-yata.github.io/vv-dataset/"
 repository-code: "https://github.com/kota-yata/vv-dataset"
@@ -19,3 +19,6 @@ identifiers:
   - type: url
     value: "https://github.com/kota-yata/vv-dataset/releases/tag/v1.2"
     description: "Corrected ball evidence, aligned point clouds, synchronized images and download index"
+  - type: url
+    value: "https://github.com/kota-yata/vv-dataset/releases/tag/v1.3"
+    description: "Source-reviewed DG ball corrections, aligned RGB and point clouds, source motion and identity audits"

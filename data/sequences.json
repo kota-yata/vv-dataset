@@ -88,8 +88,8 @@
     },
     "ball_provenance_counts": {
       "missing": 133,
-      "observed": 100,
-      "interpolated": 17
+      "observed": 112,
+      "interpolated": 5
     },
     "court_corners_m": [
       [
@@ -115,7 +115,14 @@
     ],
     "source_dataset_revision": "8592b0ddd27938e2c12dbd592fca2ecca54dec38",
     "input_pose_sha256": "0d2d8fda1f8c97bcc3b5ce526f36413ba3c9c773d1833cdd898e88b3c6fa6ea7",
-    "fitted_motion_sha256": "4e5413fef25dd40e6d22e2a21f96fa128bd0293aa7db5052cce1c7eaecb3f546"
+    "fitted_motion_sha256": "4e5413fef25dd40e6d22e2a21f96fa128bd0293aa7db5052cce1c7eaecb3f546",
+    "ball_revision": {
+      "version": "1.3",
+      "replaced_estimates": 30,
+      "source_observed_replacing_interpolation": 12,
+      "evidence": "results/ball_audit/dg_v1_3_review.json",
+      "prior_motion_sha256": "d111600b1d1d40b32c40e85e5ce987cb77e2eedbfb913110ce807d2ae473746e"
+    }
   },
   {
     "sequence": "LONG360",

@@ -18,8 +18,8 @@
   },
   "dg": {
     "filename": "procedural-dg.tar.zst",
-    "bytes": 265216724,
-    "sha256": "3d5ca1e438c222c91f01a626c1656850394acf7e75c1fb85dbea81509df6c011",
+    "bytes": 274430049,
+    "sha256": "52a470ef1fc95cb85cdf8d3bf6534481d496a87f794adcbf43df4d40e8b255b9",
     "frames": 250,
     "point_count_range": [
       74880,
@@ -31,7 +31,7 @@
       "track_id",
       "sample_id"
     ],
-    "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.0/procedural-dg.tar.zst"
+    "url": "https://github.com/kota-yata/vv-dataset/releases/download/v1.3/procedural-dg.tar.zst"
   },
   "long360": {
     "filename": "procedural-long360.tar.zst",

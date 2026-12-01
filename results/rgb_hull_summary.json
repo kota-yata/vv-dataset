@@ -46,9 +46,9 @@
       "rgb_images": 7500,
       "pts_min": 595894,
       "pts_max": 842204,
-      "pts_total": 184936872,
-      "ply_bytes": 2774098080,
-      "rgb_bytes": 82997486,
+      "pts_total": 184912499,
+      "ply_bytes": 2773732485,
+      "rgb_bytes": 83010137,
       "validation_frames": [
         62,
         125,

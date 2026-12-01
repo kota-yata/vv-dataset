@@ -1,0 +1,12 @@
+{
+  "min_joint_views": 4,
+  "reprojection_threshold_px": 8.0,
+  "minimum_joint_views": 4,
+  "reprojection_threshold_undistorted_px": 8.0,
+  "minimum_inlier_fraction": 0.5,
+  "minimum_common_torso_views": 6,
+  "ambiguity_distance_m": 0.25,
+  "ambiguity_weight_ratio": 0.85,
+  "identity_max_gap_frames": 10,
+  "note": "Provisional observation acceptance thresholds; not a body-motion model or a guarantee of 3D ground truth."
+}

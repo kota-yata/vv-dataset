@@ -31,6 +31,7 @@ def check(folder):
         frames={row['frame']:row for row in map(json.loads,f)}
     errors=defaultdict(list)
     matched=unmatched=0
+    by_camera = defaultdict(lambda: dict(projected=0, matched=0, unmatched=0, unmatched_four_torso_in_bounds=0))
     with gzip.open(folder/'validation_detections.jsonl.gz','rt') as f:
         for row in map(json.loads,f):
             players=frames[row['frame']]['players']; detections=np.array(row['xyc'])
@@ -44,12 +45,23 @@ def check(folder):
             ii,jj=linear_sum_assignment(costs)
             pairs=[(i,j) for i,j in zip(ii,jj) if costs[i,j]<35]
             matched+=len(pairs);unmatched+=len(players)-len(pairs)
+            camera = cameras[row['camera']]
+            counts = by_camera[row['camera']]
+            counts['projected'] += len(players)
+            counts['matched'] += len(pairs)
+            counts['unmatched'] += len(players) - len(pairs)
+            associated = {i for i, j in pairs}
+            for i, image_xy in enumerate(projected):
+                if i not in associated:
+                    torso = image_xy[TORSO]
+                    inside = ((torso >= 0) & (torso < [camera['width'], camera['height']])).all()
+                    counts['unmatched_four_torso_in_bounds'] += int(inside)
             for i,j in pairs:
                 dist=np.linalg.norm(projected[i]-detections[j,:,:2],axis=1)
                 for z,e in enumerate(dist):
                     if np.isfinite(e) and detections[j,z,2]>=.3:
                         errors[players[i]['provenance'][z]].append(e)
-    return dict(matched=matched,unmatched=unmatched,errors_px={k:dict(n=len(v),median=float(np.median(v)),p90=float(np.quantile(v,.9))) for k,v in errors.items()})
+    return dict(matched=matched,unmatched=unmatched,by_camera=dict(sorted(by_camera.items())),errors_px={k:dict(n=len(v),median=float(np.median(v)),p90=float(np.quantile(v,.9))) for k,v in errors.items()})
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--data',default=Path('data'),type=Path)

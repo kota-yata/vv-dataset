@@ -1,0 +1,168 @@
+{
+  "sequence": "dg",
+  "reviewed_input_sha256": "b8ec47231a1fd7b00ef5815419cad18c3f69206a8f0601e87a7938bfc8b25eac",
+  "segments": [
+    {
+      "source_track_id": 1,
+      "target_track_id": 1,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 17,
+      "target_track_id": 1,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 3,
+      "target_track_id": 3,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 16,
+      "target_track_id": 3,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 20,
+      "target_track_id": 3,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 4,
+      "target_track_id": 4,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 19,
+      "target_track_id": 4,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 21,
+      "target_track_id": 4,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 6,
+      "target_track_id": 6,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 22,
+      "target_track_id": 6,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 7,
+      "target_track_id": 7,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 8,
+      "target_track_id": 8,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 11,
+      "target_track_id": 11,
+      "first_frame": 0,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 2,
+      "target_track_id": 2,
+      "first_frame": 0,
+      "last_frame": 161
+    },
+    {
+      "source_track_id": 14,
+      "target_track_id": 2,
+      "first_frame": 162,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 14,
+      "target_track_id": 14,
+      "first_frame": 0,
+      "last_frame": 155
+    },
+    {
+      "source_track_id": 2,
+      "target_track_id": 14,
+      "first_frame": 163,
+      "last_frame": 249
+    },
+    {
+      "source_track_id": 5,
+      "target_track_id": 5,
+      "first_frame": 0,
+      "last_frame": 2
+    },
+    {
+      "source_track_id": 13,
+      "target_track_id": 5,
+      "first_frame": 3,
+      "last_frame": 97
+    },
+    {
+      "source_track_id": 18,
+      "target_track_id": 5,
+      "first_frame": 98,
+      "last_frame": 100
+    },
+    {
+      "source_track_id": 13,
+      "target_track_id": 5,
+      "first_frame": 101,
+      "last_frame": 249
+    }
+  ],
+  "player_labels": {
+    "1": "black jersey 22",
+    "2": "white jersey 20",
+    "3": "white jersey 22",
+    "4": "black jersey 30",
+    "5": "black jersey 3",
+    "6": "white jersey 2",
+    "7": "black jersey 13",
+    "8": "white jersey 6",
+    "11": "black jersey 1",
+    "14": "white jersey 13"
+  },
+  "excluded": {
+    "nonplayers": [
+      9,
+      10,
+      12
+    ],
+    "ambiguous_mixed_detection": [
+      15
+    ],
+    "duplicate_observations": [
+      "ID13 frame2 duplicates ID5; ID5 has 26 associations and 17 joints versus 13 associations/15 joints",
+      "ID18 frame97 duplicates ID13 (pelvis separation 4.2cm)",
+      "ID14 frame161 duplicates ID2 white20"
+    ]
+  },
+  "method": "Visual jersey identity review of original source crops, including crossing at frames152-170. Only roles and identity labels change; all included coordinates and evidence are copied exactly. No motion smoothing or extrapolation.",
+  "upstream_evidence_basenames": [
+    "tracks_000.jpg",
+    "tracks_005.jpg",
+    "tracks_010.jpg",
+    "tracks_015.jpg",
+    "tracks_020.jpg",
+    "identity_crossing.jpg"
+  ]
+}

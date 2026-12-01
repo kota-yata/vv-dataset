@@ -1,0 +1,191 @@
+{
+  "gz": [
+    {
+      "kind": "encounter",
+      "tracks": [
+        6,
+        8
+      ],
+      "frames": [
+        112,
+        120,
+        128
+      ],
+      "separation_m": 0.39890168339406157,
+      "views": [
+        0,
+        10
+      ]
+    },
+    {
+      "kind": "encounter",
+      "tracks": [
+        1,
+        3
+      ],
+      "frames": [
+        87,
+        95,
+        103
+      ],
+      "separation_m": 0.4440193441236921,
+      "views": [
+        10,
+        0
+      ]
+    },
+    {
+      "kind": "same-jersey encounter",
+      "tracks": [
+        3,
+        4
+      ],
+      "frames": [
+        29,
+        37,
+        45
+      ],
+      "separation_m": 0.8698536253615758,
+      "views": [
+        0,
+        10
+      ]
+    }
+  ],
+  "dg": [
+    {
+      "kind": "encounter",
+      "tracks": [
+        3,
+        11
+      ],
+      "frames": [
+        229,
+        237,
+        245
+      ],
+      "separation_m": 0.4492115380218142,
+      "views": [
+        20,
+        10
+      ]
+    },
+    {
+      "kind": "encounter",
+      "tracks": [
+        2,
+        5
+      ],
+      "frames": [
+        92,
+        100,
+        108
+      ],
+      "separation_m": 0.48197449456184394,
+      "views": [
+        20,
+        10
+      ]
+    },
+    {
+      "kind": "same-jersey encounter",
+      "tracks": [
+        2,
+        14
+      ],
+      "frames": [
+        148,
+        156,
+        164
+      ],
+      "separation_m": 0.8264266764634242,
+      "views": [
+        20,
+        10
+      ]
+    },
+    {
+      "kind": "reappearance",
+      "tracks": [
+        6
+      ],
+      "frames": [
+        193,
+        215
+      ],
+      "missing_pelvis_frames": 21,
+      "views": [
+        24,
+        25
+      ]
+    }
+  ],
+  "long360": [
+    {
+      "kind": "encounter",
+      "tracks": [
+        7,
+        13
+      ],
+      "frames": [
+        203,
+        211,
+        219
+      ],
+      "separation_m": 0.3764525065584965,
+      "views": [
+        20,
+        0
+      ]
+    },
+    {
+      "kind": "encounter",
+      "tracks": [
+        6,
+        10
+      ],
+      "frames": [
+        104,
+        112,
+        120
+      ],
+      "separation_m": 0.4417634113159275,
+      "views": [
+        10,
+        30
+      ]
+    },
+    {
+      "kind": "same-jersey encounter",
+      "tracks": [
+        8,
+        13
+      ],
+      "frames": [
+        568,
+        576,
+        584
+      ],
+      "separation_m": 0.5723010809932123,
+      "views": [
+        0,
+        10
+      ]
+    },
+    {
+      "kind": "reappearance",
+      "tracks": [
+        1
+      ],
+      "frames": [
+        230,
+        262
+      ],
+      "missing_pelvis_frames": 31,
+      "views": [
+        25,
+        23
+      ]
+    }
+  ]
+}

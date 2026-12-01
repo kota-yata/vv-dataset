@@ -30,7 +30,10 @@ def main():
     parser.add_argument('--data',type=Path,default=ROOT/'data')
     parser.add_argument('--output',type=Path,default=Path('results'))
     parser.add_argument('--workers',type=int,default=4)
+    parser.add_argument('--delay-frames',type=int,default=DELAY,help='request age in frames at 25 Hz')
     args=parser.parse_args()
+    if args.delay_frames < 0:
+        parser.error('--delay-frames must be non-negative')
     reports={}
     frame_rows=[]
     for seq in ('gz','dg','long360'):
@@ -44,8 +47,8 @@ def main():
               for i,r in enumerate(motion)]
         with ProcessPoolExecutor(max_workers=args.workers) as pool:
             tiles=list(pool.map(process_frame,jobs))
-        rows,paired=evaluate(tiles,available)
-        _,unpaired=evaluate(tiles)
+        rows,paired=evaluate(tiles,available,args.delay_frames)
+        _,unpaired=evaluate(tiles,delay_frames=args.delay_frames)
         reports[seq]=dict(frames=len(motion),valid_ball_frames=sum(available),paired=paired,
                           fixed_all_frames=[r for r in unpaired if r['view']=='fixed'])
         frame_rows.extend([dict(sequence=seq,**r) for r in rows])
@@ -59,9 +62,9 @@ def main():
     metadata=dict(fps=FPS,tile_edges_m=args.tile_widths,tile_origin_m=[0,0,0],
                   position_m=EYE_M.tolist(),fixed_look_at_m=FIXED_TARGET_M.tolist(),
                   ball_look_at='published ball_m (including flagged interpolation); omit null targets',
-                  hfov_deg=HORIZONTAL_FOV_DEG,aspect_ratio='16:9',delay_frames=DELAY,
+                  hfov_deg=HORIZONTAL_FOV_DEG,aspect_ratio='16:9',delay_frames=args.delay_frames,
                   code='zlib level 1, independent frame/tile; 15 bytes per XYZRGB vertex before compression; native PLY order; no headers except zlib stream; IDs excluded',
-                  recall='pooled in-frustum points in currently occupied tiles requested with stale t-5 membership, six consecutive valid frames',
+                  recall=f'pooled in-frustum points in occupied tiles requested at t-{args.delay_frames}; requires {args.delay_frames+1} consecutive valid frames',
                   churn='mean Jaccard distance of adjacent requested sets on consecutive valid frame pairs',
                   python=platform.python_version(),numpy=np.__version__,zlib=zlib.ZLIB_RUNTIME_VERSION)
     (args.output/(prefix+'_summary.json')).write_text(json.dumps(dict(config=metadata,sequences=reports),indent=2)+'\n')

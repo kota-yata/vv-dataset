@@ -2,6 +2,32 @@
   "gz": {
     "matched": 1812,
     "unmatched": 188,
+    "by_camera": {
+      "0": {
+        "projected": 500,
+        "matched": 432,
+        "unmatched": 68,
+        "unmatched_four_torso_in_bounds": 24
+      },
+      "10": {
+        "projected": 500,
+        "matched": 477,
+        "unmatched": 23,
+        "unmatched_four_torso_in_bounds": 13
+      },
+      "20": {
+        "projected": 500,
+        "matched": 461,
+        "unmatched": 39,
+        "unmatched_four_torso_in_bounds": 34
+      },
+      "30": {
+        "projected": 500,
+        "matched": 442,
+        "unmatched": 58,
+        "unmatched_four_torso_in_bounds": 20
+      }
+    },
     "errors_px": {
       "observed": {
         "n": 30165,
@@ -23,6 +49,32 @@
   "dg": {
     "matched": 1656,
     "unmatched": 324,
+    "by_camera": {
+      "0": {
+        "projected": 495,
+        "matched": 439,
+        "unmatched": 56,
+        "unmatched_four_torso_in_bounds": 9
+      },
+      "10": {
+        "projected": 495,
+        "matched": 425,
+        "unmatched": 70,
+        "unmatched_four_torso_in_bounds": 36
+      },
+      "20": {
+        "projected": 495,
+        "matched": 416,
+        "unmatched": 79,
+        "unmatched_four_torso_in_bounds": 24
+      },
+      "30": {
+        "projected": 495,
+        "matched": 376,
+        "unmatched": 119,
+        "unmatched_four_torso_in_bounds": 27
+      }
+    },
     "errors_px": {
       "observed": {
         "n": 25023,
@@ -44,6 +96,32 @@
   "long360": {
     "matched": 4459,
     "unmatched": 1117,
+    "by_camera": {
+      "0": {
+        "projected": 1394,
+        "matched": 1080,
+        "unmatched": 314,
+        "unmatched_four_torso_in_bounds": 313
+      },
+      "10": {
+        "projected": 1394,
+        "matched": 924,
+        "unmatched": 470,
+        "unmatched_four_torso_in_bounds": 469
+      },
+      "20": {
+        "projected": 1394,
+        "matched": 1175,
+        "unmatched": 219,
+        "unmatched_four_torso_in_bounds": 214
+      },
+      "30": {
+        "projected": 1394,
+        "matched": 1280,
+        "unmatched": 114,
+        "unmatched_four_torso_in_bounds": 114
+      }
+    },
     "errors_px": {
       "observed": {
         "n": 74257,

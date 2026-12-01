@@ -1,0 +1,46 @@
+{
+  "sequence": "VRU Basketball GZ, frames 0-249, 25 fps",
+  "reviewed_input_sha256": "1caab0b365411a58852ba826dca2acd068ffaf1ae5ebbd427fa641d7b21594ee",
+  "include_track_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+  ],
+  "teams": {
+    "white_jersey": [
+      1,
+      2,
+      6,
+      9,
+      11
+    ],
+    "black_jersey": [
+      3,
+      4,
+      5,
+      7,
+      8
+    ]
+  },
+  "excluded_subjects": {
+    "10": "Referee in gray shirt and black trousers on the positive-Y sideline; camera 10 frame 000 and camera 30 frame 200.",
+    "12": "Referee moving toward the near baseline in frames 000-042; camera 10 frame 000.",
+    "13": "Referee in gray shirt and black trousers on the negative-Y sideline in frames 000-024; camera 10 frame 000.",
+    "14": "Referee on the negative-Y sideline in frames 059-249, clearly visible in camera 00 frame 100. Possibly a later fragment of track 13; no cross-ID merge was performed.",
+    "15": "Peripheral staff member in a suit and white shirt, almost stationary outside the court during frames 095-236. Clothing visible in camera 10 frame 249 after the track disappears."
+  },
+  "review": {
+    "method": "Visual review of multiple held-out views at frames 0, 50, 100, 150, 200, 249, plus pelvis continuity inspection across all 250 frames.",
+    "evidence_directory": "data/validation/",
+    "evidence_pattern": "heldout_{00,10,20,30}_frame{000,050,100,150,200,249}.jpg",
+    "sampled_player_nonplayer_identity_switches_found": false,
+    "scope": "This reviewed reconstruction only. Do not reuse these IDs for another sequence or tracking run."
+  }
+}

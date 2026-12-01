@@ -67,3 +67,5 @@ python3 tools/procedural_workload.py surfaces
 ```
 
 [Per-frame tile selection measurements](results/procedural_workload_frames.csv) and [summaries with experimental settings](results/procedural_workload_summary.json) use one stationary virtual camera looking toward either a fixed target or the available ball centers. Compare fixed and ball-following requests on matched timestamps, with the same tile size, frustum and payload codec. The workloads are scripted viewpoints. [Held-out projection diagnostics](results/source_reprojection.json) compare joint reprojections with image-only detections from excluded real cameras.
+
+The separate 30-camera GZ avatar replay has [per-frame RGB visual-hull diagnostics](results/gz_visual_hull/README.md). Recompute its point-count, color, silhouette and airborne-ball summaries using `python3 tools/summarize_hull.py`. These optical measurements accompany the analytic benchmark as a separate representation.

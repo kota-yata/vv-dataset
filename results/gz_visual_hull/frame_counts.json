@@ -2001,5 +2001,2007 @@
       "color_completed_points": 165718,
       "points_within_25cm_of_ball": 7427
     }
+  ],
+  "previous_frames": [
+    {
+      "frame": 0,
+      "source_time_seconds": 0.0,
+      "point_count": 1280732,
+      "uncolored_points": 189287,
+      "color_completed_points": 200841,
+      "points_within_25cm_of_ball": 8823
+    },
+    {
+      "frame": 1,
+      "source_time_seconds": 0.04,
+      "point_count": 1274562,
+      "uncolored_points": 196709,
+      "color_completed_points": 198815,
+      "points_within_25cm_of_ball": 8546
+    },
+    {
+      "frame": 2,
+      "source_time_seconds": 0.08,
+      "point_count": 1253980,
+      "uncolored_points": 190635,
+      "color_completed_points": 191532,
+      "points_within_25cm_of_ball": 8048
+    },
+    {
+      "frame": 3,
+      "source_time_seconds": 0.12,
+      "point_count": 1260513,
+      "uncolored_points": 198076,
+      "color_completed_points": 191618,
+      "points_within_25cm_of_ball": 7795
+    },
+    {
+      "frame": 4,
+      "source_time_seconds": 0.16,
+      "point_count": 1264223,
+      "uncolored_points": 201104,
+      "color_completed_points": 191533,
+      "points_within_25cm_of_ball": 7536
+    },
+    {
+      "frame": 5,
+      "source_time_seconds": 0.2,
+      "point_count": 1265682,
+      "uncolored_points": 203160,
+      "color_completed_points": 186872,
+      "points_within_25cm_of_ball": 6466
+    },
+    {
+      "frame": 6,
+      "source_time_seconds": 0.24,
+      "point_count": 1299034,
+      "uncolored_points": 213838,
+      "color_completed_points": 201738,
+      "points_within_25cm_of_ball": 6445
+    },
+    {
+      "frame": 7,
+      "source_time_seconds": 0.28,
+      "point_count": 1290202,
+      "uncolored_points": 209365,
+      "color_completed_points": 196081,
+      "points_within_25cm_of_ball": 6508
+    },
+    {
+      "frame": 8,
+      "source_time_seconds": 0.32,
+      "point_count": 1305487,
+      "uncolored_points": 220399,
+      "color_completed_points": 203456,
+      "points_within_25cm_of_ball": 6574
+    },
+    {
+      "frame": 9,
+      "source_time_seconds": 0.36,
+      "point_count": 1296085,
+      "uncolored_points": 208606,
+      "color_completed_points": 208315,
+      "points_within_25cm_of_ball": 6574
+    },
+    {
+      "frame": 10,
+      "source_time_seconds": 0.4,
+      "point_count": 1275734,
+      "uncolored_points": 191882,
+      "color_completed_points": 200838,
+      "points_within_25cm_of_ball": 6513
+    },
+    {
+      "frame": 11,
+      "source_time_seconds": 0.44,
+      "point_count": 1284691,
+      "uncolored_points": 192710,
+      "color_completed_points": 207126,
+      "points_within_25cm_of_ball": 6553
+    },
+    {
+      "frame": 12,
+      "source_time_seconds": 0.48,
+      "point_count": 1284738,
+      "uncolored_points": 192090,
+      "color_completed_points": 206046,
+      "points_within_25cm_of_ball": 6891
+    },
+    {
+      "frame": 13,
+      "source_time_seconds": 0.52,
+      "point_count": 1261929,
+      "uncolored_points": 176554,
+      "color_completed_points": 201731,
+      "points_within_25cm_of_ball": 8625
+    },
+    {
+      "frame": 14,
+      "source_time_seconds": 0.56,
+      "point_count": 1278171,
+      "uncolored_points": 188681,
+      "color_completed_points": 205073,
+      "points_within_25cm_of_ball": 13971
+    },
+    {
+      "frame": 15,
+      "source_time_seconds": 0.6,
+      "point_count": 1275838,
+      "uncolored_points": 185599,
+      "color_completed_points": 204703,
+      "points_within_25cm_of_ball": 15814
+    },
+    {
+      "frame": 16,
+      "source_time_seconds": 0.64,
+      "point_count": 1277895,
+      "uncolored_points": 182653,
+      "color_completed_points": 208853,
+      "points_within_25cm_of_ball": 18372
+    },
+    {
+      "frame": 17,
+      "source_time_seconds": 0.68,
+      "point_count": 1263286,
+      "uncolored_points": 170144,
+      "color_completed_points": 200402,
+      "points_within_25cm_of_ball": 21077
+    },
+    {
+      "frame": 18,
+      "source_time_seconds": 0.72,
+      "point_count": 1264051,
+      "uncolored_points": 176221,
+      "color_completed_points": 197116,
+      "points_within_25cm_of_ball": 19491
+    },
+    {
+      "frame": 19,
+      "source_time_seconds": 0.76,
+      "point_count": 1264595,
+      "uncolored_points": 175385,
+      "color_completed_points": 196159,
+      "points_within_25cm_of_ball": 19780
+    },
+    {
+      "frame": 20,
+      "source_time_seconds": 0.8,
+      "point_count": 1276487,
+      "uncolored_points": 175176,
+      "color_completed_points": 204761,
+      "points_within_25cm_of_ball": 20920
+    },
+    {
+      "frame": 21,
+      "source_time_seconds": 0.84,
+      "point_count": 1285812,
+      "uncolored_points": 179499,
+      "color_completed_points": 209096,
+      "points_within_25cm_of_ball": 20844
+    },
+    {
+      "frame": 22,
+      "source_time_seconds": 0.88,
+      "point_count": 1294426,
+      "uncolored_points": 179034,
+      "color_completed_points": 218397,
+      "points_within_25cm_of_ball": 20066
+    },
+    {
+      "frame": 23,
+      "source_time_seconds": 0.92,
+      "point_count": 1292507,
+      "uncolored_points": 165290,
+      "color_completed_points": 224063,
+      "points_within_25cm_of_ball": 18678
+    },
+    {
+      "frame": 24,
+      "source_time_seconds": 0.96,
+      "point_count": 1280501,
+      "uncolored_points": 156636,
+      "color_completed_points": 221075,
+      "points_within_25cm_of_ball": 19012
+    },
+    {
+      "frame": 25,
+      "source_time_seconds": 1.0,
+      "point_count": 1271167,
+      "uncolored_points": 149585,
+      "color_completed_points": 221545,
+      "points_within_25cm_of_ball": 19616
+    },
+    {
+      "frame": 26,
+      "source_time_seconds": 1.04,
+      "point_count": 1243217,
+      "uncolored_points": 144267,
+      "color_completed_points": 206871,
+      "points_within_25cm_of_ball": 18949
+    },
+    {
+      "frame": 27,
+      "source_time_seconds": 1.08,
+      "point_count": 1241364,
+      "uncolored_points": 140642,
+      "color_completed_points": 207959,
+      "points_within_25cm_of_ball": 19399
+    },
+    {
+      "frame": 28,
+      "source_time_seconds": 1.12,
+      "point_count": 1233702,
+      "uncolored_points": 136582,
+      "color_completed_points": 205963,
+      "points_within_25cm_of_ball": 20725
+    },
+    {
+      "frame": 29,
+      "source_time_seconds": 1.16,
+      "point_count": 1206089,
+      "uncolored_points": 116962,
+      "color_completed_points": 201674,
+      "points_within_25cm_of_ball": 19898
+    },
+    {
+      "frame": 30,
+      "source_time_seconds": 1.2,
+      "point_count": 1187967,
+      "uncolored_points": 112137,
+      "color_completed_points": 193452,
+      "points_within_25cm_of_ball": 17753
+    },
+    {
+      "frame": 31,
+      "source_time_seconds": 1.24,
+      "point_count": 1204485,
+      "uncolored_points": 116730,
+      "color_completed_points": 201427,
+      "points_within_25cm_of_ball": 17472
+    },
+    {
+      "frame": 32,
+      "source_time_seconds": 1.28,
+      "point_count": 1190708,
+      "uncolored_points": 108115,
+      "color_completed_points": 197092,
+      "points_within_25cm_of_ball": 15217
+    },
+    {
+      "frame": 33,
+      "source_time_seconds": 1.32,
+      "point_count": 1203789,
+      "uncolored_points": 112455,
+      "color_completed_points": 202371,
+      "points_within_25cm_of_ball": 17713
+    },
+    {
+      "frame": 34,
+      "source_time_seconds": 1.36,
+      "point_count": 1222161,
+      "uncolored_points": 112438,
+      "color_completed_points": 211159,
+      "points_within_25cm_of_ball": 19935
+    },
+    {
+      "frame": 35,
+      "source_time_seconds": 1.4,
+      "point_count": 1239363,
+      "uncolored_points": 121987,
+      "color_completed_points": 213847,
+      "points_within_25cm_of_ball": 7041
+    },
+    {
+      "frame": 36,
+      "source_time_seconds": 1.44,
+      "point_count": 1208907,
+      "uncolored_points": 108390,
+      "color_completed_points": 202876,
+      "points_within_25cm_of_ball": 6525
+    },
+    {
+      "frame": 37,
+      "source_time_seconds": 1.48,
+      "point_count": 1215365,
+      "uncolored_points": 115287,
+      "color_completed_points": 205447,
+      "points_within_25cm_of_ball": 6494
+    },
+    {
+      "frame": 38,
+      "source_time_seconds": 1.52,
+      "point_count": 1211637,
+      "uncolored_points": 107789,
+      "color_completed_points": 205553,
+      "points_within_25cm_of_ball": 6383
+    },
+    {
+      "frame": 39,
+      "source_time_seconds": 1.56,
+      "point_count": 1239124,
+      "uncolored_points": 121497,
+      "color_completed_points": 213530,
+      "points_within_25cm_of_ball": 6482
+    },
+    {
+      "frame": 40,
+      "source_time_seconds": 1.6,
+      "point_count": 1232913,
+      "uncolored_points": 124578,
+      "color_completed_points": 206614,
+      "points_within_25cm_of_ball": 6412
+    },
+    {
+      "frame": 41,
+      "source_time_seconds": 1.64,
+      "point_count": 1258468,
+      "uncolored_points": 140652,
+      "color_completed_points": 218510,
+      "points_within_25cm_of_ball": 6582
+    },
+    {
+      "frame": 42,
+      "source_time_seconds": 1.68,
+      "point_count": 1284489,
+      "uncolored_points": 149909,
+      "color_completed_points": 229662,
+      "points_within_25cm_of_ball": 8333
+    },
+    {
+      "frame": 43,
+      "source_time_seconds": 1.72,
+      "point_count": 1283987,
+      "uncolored_points": 146497,
+      "color_completed_points": 227002,
+      "points_within_25cm_of_ball": 8640
+    },
+    {
+      "frame": 44,
+      "source_time_seconds": 1.76,
+      "point_count": 1285246,
+      "uncolored_points": 150448,
+      "color_completed_points": 226666,
+      "points_within_25cm_of_ball": 9588
+    },
+    {
+      "frame": 45,
+      "source_time_seconds": 1.8,
+      "point_count": 1289927,
+      "uncolored_points": 149581,
+      "color_completed_points": 229109,
+      "points_within_25cm_of_ball": 9842
+    },
+    {
+      "frame": 46,
+      "source_time_seconds": 1.84,
+      "point_count": 1299567,
+      "uncolored_points": 158666,
+      "color_completed_points": 227538,
+      "points_within_25cm_of_ball": 10359
+    },
+    {
+      "frame": 47,
+      "source_time_seconds": 1.88,
+      "point_count": 1298978,
+      "uncolored_points": 158100,
+      "color_completed_points": 226763,
+      "points_within_25cm_of_ball": 11261
+    },
+    {
+      "frame": 48,
+      "source_time_seconds": 1.92,
+      "point_count": 1288819,
+      "uncolored_points": 155162,
+      "color_completed_points": 219353,
+      "points_within_25cm_of_ball": 11527
+    },
+    {
+      "frame": 49,
+      "source_time_seconds": 1.96,
+      "point_count": 1294442,
+      "uncolored_points": 159834,
+      "color_completed_points": 218763,
+      "points_within_25cm_of_ball": 11539
+    },
+    {
+      "frame": 50,
+      "source_time_seconds": 2.0,
+      "point_count": 1313246,
+      "uncolored_points": 168291,
+      "color_completed_points": 223432,
+      "points_within_25cm_of_ball": 11597
+    },
+    {
+      "frame": 51,
+      "source_time_seconds": 2.04,
+      "point_count": 1290248,
+      "uncolored_points": 161587,
+      "color_completed_points": 211652,
+      "points_within_25cm_of_ball": 10590
+    },
+    {
+      "frame": 52,
+      "source_time_seconds": 2.08,
+      "point_count": 1299816,
+      "uncolored_points": 165108,
+      "color_completed_points": 218492,
+      "points_within_25cm_of_ball": 10618
+    },
+    {
+      "frame": 53,
+      "source_time_seconds": 2.12,
+      "point_count": 1285665,
+      "uncolored_points": 158040,
+      "color_completed_points": 213167,
+      "points_within_25cm_of_ball": 10848
+    },
+    {
+      "frame": 54,
+      "source_time_seconds": 2.16,
+      "point_count": 1268949,
+      "uncolored_points": 152267,
+      "color_completed_points": 203841,
+      "points_within_25cm_of_ball": 9191
+    },
+    {
+      "frame": 55,
+      "source_time_seconds": 2.2,
+      "point_count": 1266330,
+      "uncolored_points": 142373,
+      "color_completed_points": 208727,
+      "points_within_25cm_of_ball": 7010
+    },
+    {
+      "frame": 56,
+      "source_time_seconds": 2.24,
+      "point_count": 1256441,
+      "uncolored_points": 142388,
+      "color_completed_points": 203594,
+      "points_within_25cm_of_ball": 6329
+    },
+    {
+      "frame": 57,
+      "source_time_seconds": 2.28,
+      "point_count": 1260826,
+      "uncolored_points": 153106,
+      "color_completed_points": 202021,
+      "points_within_25cm_of_ball": 6285
+    },
+    {
+      "frame": 58,
+      "source_time_seconds": 2.32,
+      "point_count": 1258694,
+      "uncolored_points": 151338,
+      "color_completed_points": 204751,
+      "points_within_25cm_of_ball": 6453
+    },
+    {
+      "frame": 59,
+      "source_time_seconds": 2.36,
+      "point_count": 1253633,
+      "uncolored_points": 154003,
+      "color_completed_points": 204068,
+      "points_within_25cm_of_ball": 6430
+    },
+    {
+      "frame": 60,
+      "source_time_seconds": 2.4,
+      "point_count": 1254117,
+      "uncolored_points": 154752,
+      "color_completed_points": 206294,
+      "points_within_25cm_of_ball": 7609
+    },
+    {
+      "frame": 61,
+      "source_time_seconds": 2.44,
+      "point_count": 1269726,
+      "uncolored_points": 161936,
+      "color_completed_points": 211198,
+      "points_within_25cm_of_ball": 8364
+    },
+    {
+      "frame": 62,
+      "source_time_seconds": 2.48,
+      "point_count": 1276888,
+      "uncolored_points": 157864,
+      "color_completed_points": 211381,
+      "points_within_25cm_of_ball": 9148
+    },
+    {
+      "frame": 63,
+      "source_time_seconds": 2.52,
+      "point_count": 1270224,
+      "uncolored_points": 153431,
+      "color_completed_points": 206885,
+      "points_within_25cm_of_ball": 9383
+    },
+    {
+      "frame": 64,
+      "source_time_seconds": 2.56,
+      "point_count": 1298909,
+      "uncolored_points": 164525,
+      "color_completed_points": 219694,
+      "points_within_25cm_of_ball": 9900
+    },
+    {
+      "frame": 65,
+      "source_time_seconds": 2.6,
+      "point_count": 1312111,
+      "uncolored_points": 172276,
+      "color_completed_points": 222683,
+      "points_within_25cm_of_ball": 9810
+    },
+    {
+      "frame": 66,
+      "source_time_seconds": 2.64,
+      "point_count": 1311547,
+      "uncolored_points": 163001,
+      "color_completed_points": 223628,
+      "points_within_25cm_of_ball": 10101
+    },
+    {
+      "frame": 67,
+      "source_time_seconds": 2.68,
+      "point_count": 1331934,
+      "uncolored_points": 172460,
+      "color_completed_points": 232301,
+      "points_within_25cm_of_ball": 10567
+    },
+    {
+      "frame": 68,
+      "source_time_seconds": 2.72,
+      "point_count": 1325751,
+      "uncolored_points": 171094,
+      "color_completed_points": 229765,
+      "points_within_25cm_of_ball": 11293
+    },
+    {
+      "frame": 69,
+      "source_time_seconds": 2.76,
+      "point_count": 1323846,
+      "uncolored_points": 175715,
+      "color_completed_points": 227889,
+      "points_within_25cm_of_ball": 10882
+    },
+    {
+      "frame": 70,
+      "source_time_seconds": 2.8,
+      "point_count": 1289178,
+      "uncolored_points": 159735,
+      "color_completed_points": 220243,
+      "points_within_25cm_of_ball": 9706
+    },
+    {
+      "frame": 71,
+      "source_time_seconds": 2.84,
+      "point_count": 1270067,
+      "uncolored_points": 151489,
+      "color_completed_points": 213436,
+      "points_within_25cm_of_ball": 9449
+    },
+    {
+      "frame": 72,
+      "source_time_seconds": 2.88,
+      "point_count": 1262800,
+      "uncolored_points": 145501,
+      "color_completed_points": 213481,
+      "points_within_25cm_of_ball": 8222
+    },
+    {
+      "frame": 73,
+      "source_time_seconds": 2.92,
+      "point_count": 1256303,
+      "uncolored_points": 135748,
+      "color_completed_points": 215538,
+      "points_within_25cm_of_ball": 6898
+    },
+    {
+      "frame": 74,
+      "source_time_seconds": 2.96,
+      "point_count": 1253015,
+      "uncolored_points": 130822,
+      "color_completed_points": 215921,
+      "points_within_25cm_of_ball": 6207
+    },
+    {
+      "frame": 75,
+      "source_time_seconds": 3.0,
+      "point_count": 1255073,
+      "uncolored_points": 126788,
+      "color_completed_points": 213361,
+      "points_within_25cm_of_ball": 6243
+    },
+    {
+      "frame": 76,
+      "source_time_seconds": 3.04,
+      "point_count": 1275108,
+      "uncolored_points": 133591,
+      "color_completed_points": 220494,
+      "points_within_25cm_of_ball": 6339
+    },
+    {
+      "frame": 77,
+      "source_time_seconds": 3.08,
+      "point_count": 1284703,
+      "uncolored_points": 134477,
+      "color_completed_points": 225261,
+      "points_within_25cm_of_ball": 7986
+    },
+    {
+      "frame": 78,
+      "source_time_seconds": 3.12,
+      "point_count": 1299527,
+      "uncolored_points": 144948,
+      "color_completed_points": 229530,
+      "points_within_25cm_of_ball": 7731
+    },
+    {
+      "frame": 79,
+      "source_time_seconds": 3.16,
+      "point_count": 1303507,
+      "uncolored_points": 146007,
+      "color_completed_points": 230889,
+      "points_within_25cm_of_ball": 8617
+    },
+    {
+      "frame": 80,
+      "source_time_seconds": 3.2,
+      "point_count": 1299554,
+      "uncolored_points": 147381,
+      "color_completed_points": 229074,
+      "points_within_25cm_of_ball": 7631
+    },
+    {
+      "frame": 81,
+      "source_time_seconds": 3.24,
+      "point_count": 1295559,
+      "uncolored_points": 142378,
+      "color_completed_points": 228914,
+      "points_within_25cm_of_ball": 9400
+    },
+    {
+      "frame": 82,
+      "source_time_seconds": 3.28,
+      "point_count": 1301009,
+      "uncolored_points": 141710,
+      "color_completed_points": 234215,
+      "points_within_25cm_of_ball": 8091
+    },
+    {
+      "frame": 83,
+      "source_time_seconds": 3.32,
+      "point_count": 1291259,
+      "uncolored_points": 134147,
+      "color_completed_points": 234188,
+      "points_within_25cm_of_ball": 6426
+    },
+    {
+      "frame": 84,
+      "source_time_seconds": 3.36,
+      "point_count": 1324229,
+      "uncolored_points": 145993,
+      "color_completed_points": 249802,
+      "points_within_25cm_of_ball": 10471
+    },
+    {
+      "frame": 85,
+      "source_time_seconds": 3.4,
+      "point_count": 1307522,
+      "uncolored_points": 129106,
+      "color_completed_points": 242366,
+      "points_within_25cm_of_ball": 9072
+    },
+    {
+      "frame": 86,
+      "source_time_seconds": 3.44,
+      "point_count": 1324768,
+      "uncolored_points": 130585,
+      "color_completed_points": 253016,
+      "points_within_25cm_of_ball": 6460
+    },
+    {
+      "frame": 87,
+      "source_time_seconds": 3.48,
+      "point_count": 1322527,
+      "uncolored_points": 135457,
+      "color_completed_points": 248175,
+      "points_within_25cm_of_ball": 6726
+    },
+    {
+      "frame": 88,
+      "source_time_seconds": 3.52,
+      "point_count": 1336045,
+      "uncolored_points": 140915,
+      "color_completed_points": 254739,
+      "points_within_25cm_of_ball": 7345
+    },
+    {
+      "frame": 89,
+      "source_time_seconds": 3.56,
+      "point_count": 1330697,
+      "uncolored_points": 132338,
+      "color_completed_points": 255360,
+      "points_within_25cm_of_ball": 7967
+    },
+    {
+      "frame": 90,
+      "source_time_seconds": 3.6,
+      "point_count": 1330768,
+      "uncolored_points": 128374,
+      "color_completed_points": 258552,
+      "points_within_25cm_of_ball": 8982
+    },
+    {
+      "frame": 91,
+      "source_time_seconds": 3.64,
+      "point_count": 1337650,
+      "uncolored_points": 134066,
+      "color_completed_points": 262338,
+      "points_within_25cm_of_ball": 8891
+    },
+    {
+      "frame": 92,
+      "source_time_seconds": 3.68,
+      "point_count": 1344592,
+      "uncolored_points": 140483,
+      "color_completed_points": 264624,
+      "points_within_25cm_of_ball": 9190
+    },
+    {
+      "frame": 93,
+      "source_time_seconds": 3.72,
+      "point_count": 1337601,
+      "uncolored_points": 141316,
+      "color_completed_points": 261685,
+      "points_within_25cm_of_ball": 8910
+    },
+    {
+      "frame": 94,
+      "source_time_seconds": 3.76,
+      "point_count": 1356761,
+      "uncolored_points": 158644,
+      "color_completed_points": 269308,
+      "points_within_25cm_of_ball": 9264
+    },
+    {
+      "frame": 95,
+      "source_time_seconds": 3.8,
+      "point_count": 1344114,
+      "uncolored_points": 163321,
+      "color_completed_points": 262855,
+      "points_within_25cm_of_ball": 9647
+    },
+    {
+      "frame": 96,
+      "source_time_seconds": 3.84,
+      "point_count": 1337623,
+      "uncolored_points": 167598,
+      "color_completed_points": 257586,
+      "points_within_25cm_of_ball": 10349
+    },
+    {
+      "frame": 97,
+      "source_time_seconds": 3.88,
+      "point_count": 1352530,
+      "uncolored_points": 176675,
+      "color_completed_points": 264588,
+      "points_within_25cm_of_ball": 10339
+    },
+    {
+      "frame": 98,
+      "source_time_seconds": 3.92,
+      "point_count": 1335252,
+      "uncolored_points": 161336,
+      "color_completed_points": 263293,
+      "points_within_25cm_of_ball": 9962
+    },
+    {
+      "frame": 99,
+      "source_time_seconds": 3.96,
+      "point_count": 1340460,
+      "uncolored_points": 162336,
+      "color_completed_points": 266663,
+      "points_within_25cm_of_ball": 10162
+    },
+    {
+      "frame": 100,
+      "source_time_seconds": 4.0,
+      "point_count": 1325996,
+      "uncolored_points": 155485,
+      "color_completed_points": 257841,
+      "points_within_25cm_of_ball": 9865
+    },
+    {
+      "frame": 101,
+      "source_time_seconds": 4.04,
+      "point_count": 1318251,
+      "uncolored_points": 149014,
+      "color_completed_points": 253173,
+      "points_within_25cm_of_ball": 10074
+    },
+    {
+      "frame": 102,
+      "source_time_seconds": 4.08,
+      "point_count": 1309563,
+      "uncolored_points": 142815,
+      "color_completed_points": 250236,
+      "points_within_25cm_of_ball": 9981
+    },
+    {
+      "frame": 103,
+      "source_time_seconds": 4.12,
+      "point_count": 1305909,
+      "uncolored_points": 148573,
+      "color_completed_points": 244173,
+      "points_within_25cm_of_ball": 10083
+    },
+    {
+      "frame": 104,
+      "source_time_seconds": 4.16,
+      "point_count": 1272751,
+      "uncolored_points": 130116,
+      "color_completed_points": 237001,
+      "points_within_25cm_of_ball": 9820
+    },
+    {
+      "frame": 105,
+      "source_time_seconds": 4.2,
+      "point_count": 1253989,
+      "uncolored_points": 123373,
+      "color_completed_points": 229965,
+      "points_within_25cm_of_ball": 9386
+    },
+    {
+      "frame": 106,
+      "source_time_seconds": 4.24,
+      "point_count": 1262748,
+      "uncolored_points": 131261,
+      "color_completed_points": 230479,
+      "points_within_25cm_of_ball": 8618
+    },
+    {
+      "frame": 107,
+      "source_time_seconds": 4.28,
+      "point_count": 1259045,
+      "uncolored_points": 138113,
+      "color_completed_points": 222023,
+      "points_within_25cm_of_ball": 8038
+    },
+    {
+      "frame": 108,
+      "source_time_seconds": 4.32,
+      "point_count": 1247177,
+      "uncolored_points": 131976,
+      "color_completed_points": 218886,
+      "points_within_25cm_of_ball": 7752
+    },
+    {
+      "frame": 109,
+      "source_time_seconds": 4.36,
+      "point_count": 1244427,
+      "uncolored_points": 126944,
+      "color_completed_points": 219770,
+      "points_within_25cm_of_ball": 6493
+    },
+    {
+      "frame": 110,
+      "source_time_seconds": 4.4,
+      "point_count": 1266348,
+      "uncolored_points": 138214,
+      "color_completed_points": 226565,
+      "points_within_25cm_of_ball": 6748
+    },
+    {
+      "frame": 111,
+      "source_time_seconds": 4.44,
+      "point_count": 1290395,
+      "uncolored_points": 148698,
+      "color_completed_points": 234876,
+      "points_within_25cm_of_ball": 7841
+    },
+    {
+      "frame": 112,
+      "source_time_seconds": 4.48,
+      "point_count": 1292037,
+      "uncolored_points": 143449,
+      "color_completed_points": 232798,
+      "points_within_25cm_of_ball": 6750
+    },
+    {
+      "frame": 113,
+      "source_time_seconds": 4.52,
+      "point_count": 1310792,
+      "uncolored_points": 151967,
+      "color_completed_points": 237958,
+      "points_within_25cm_of_ball": 6755
+    },
+    {
+      "frame": 114,
+      "source_time_seconds": 4.56,
+      "point_count": 1320917,
+      "uncolored_points": 147460,
+      "color_completed_points": 245667,
+      "points_within_25cm_of_ball": 6952
+    },
+    {
+      "frame": 115,
+      "source_time_seconds": 4.6,
+      "point_count": 1339162,
+      "uncolored_points": 158834,
+      "color_completed_points": 251855,
+      "points_within_25cm_of_ball": 8108
+    },
+    {
+      "frame": 116,
+      "source_time_seconds": 4.64,
+      "point_count": 1337967,
+      "uncolored_points": 152139,
+      "color_completed_points": 259655,
+      "points_within_25cm_of_ball": 8211
+    },
+    {
+      "frame": 117,
+      "source_time_seconds": 4.68,
+      "point_count": 1345503,
+      "uncolored_points": 155720,
+      "color_completed_points": 263909,
+      "points_within_25cm_of_ball": 8192
+    },
+    {
+      "frame": 118,
+      "source_time_seconds": 4.72,
+      "point_count": 1346344,
+      "uncolored_points": 146323,
+      "color_completed_points": 270486,
+      "points_within_25cm_of_ball": 9118
+    },
+    {
+      "frame": 119,
+      "source_time_seconds": 4.76,
+      "point_count": 1352570,
+      "uncolored_points": 149262,
+      "color_completed_points": 278989,
+      "points_within_25cm_of_ball": 8947
+    },
+    {
+      "frame": 120,
+      "source_time_seconds": 4.8,
+      "point_count": 1315464,
+      "uncolored_points": 134551,
+      "color_completed_points": 258505,
+      "points_within_25cm_of_ball": 9478
+    },
+    {
+      "frame": 121,
+      "source_time_seconds": 4.84,
+      "point_count": 1307320,
+      "uncolored_points": 132449,
+      "color_completed_points": 253844,
+      "points_within_25cm_of_ball": 9920
+    },
+    {
+      "frame": 122,
+      "source_time_seconds": 4.88,
+      "point_count": 1292710,
+      "uncolored_points": 126220,
+      "color_completed_points": 247393,
+      "points_within_25cm_of_ball": 10458
+    },
+    {
+      "frame": 123,
+      "source_time_seconds": 4.92,
+      "point_count": 1322887,
+      "uncolored_points": 143261,
+      "color_completed_points": 257413,
+      "points_within_25cm_of_ball": 12472
+    },
+    {
+      "frame": 124,
+      "source_time_seconds": 4.96,
+      "point_count": 1326522,
+      "uncolored_points": 145822,
+      "color_completed_points": 257065,
+      "points_within_25cm_of_ball": 11965
+    },
+    {
+      "frame": 125,
+      "source_time_seconds": 5.0,
+      "point_count": 1309229,
+      "uncolored_points": 145079,
+      "color_completed_points": 246095,
+      "points_within_25cm_of_ball": 10426
+    },
+    {
+      "frame": 126,
+      "source_time_seconds": 5.04,
+      "point_count": 1311208,
+      "uncolored_points": 150693,
+      "color_completed_points": 247098,
+      "points_within_25cm_of_ball": 8988
+    },
+    {
+      "frame": 127,
+      "source_time_seconds": 5.08,
+      "point_count": 1306105,
+      "uncolored_points": 148691,
+      "color_completed_points": 243569,
+      "points_within_25cm_of_ball": 9418
+    },
+    {
+      "frame": 128,
+      "source_time_seconds": 5.12,
+      "point_count": 1313815,
+      "uncolored_points": 153241,
+      "color_completed_points": 247722,
+      "points_within_25cm_of_ball": 8174
+    },
+    {
+      "frame": 129,
+      "source_time_seconds": 5.16,
+      "point_count": 1315856,
+      "uncolored_points": 155112,
+      "color_completed_points": 250301,
+      "points_within_25cm_of_ball": 8789
+    },
+    {
+      "frame": 130,
+      "source_time_seconds": 5.2,
+      "point_count": 1336157,
+      "uncolored_points": 161947,
+      "color_completed_points": 259350,
+      "points_within_25cm_of_ball": 11068
+    },
+    {
+      "frame": 131,
+      "source_time_seconds": 5.24,
+      "point_count": 1344530,
+      "uncolored_points": 152173,
+      "color_completed_points": 271681,
+      "points_within_25cm_of_ball": 10334
+    },
+    {
+      "frame": 132,
+      "source_time_seconds": 5.28,
+      "point_count": 1323386,
+      "uncolored_points": 144974,
+      "color_completed_points": 259393,
+      "points_within_25cm_of_ball": 9212
+    },
+    {
+      "frame": 133,
+      "source_time_seconds": 5.32,
+      "point_count": 1345787,
+      "uncolored_points": 152954,
+      "color_completed_points": 270255,
+      "points_within_25cm_of_ball": 9493
+    },
+    {
+      "frame": 134,
+      "source_time_seconds": 5.36,
+      "point_count": 1342990,
+      "uncolored_points": 154250,
+      "color_completed_points": 267952,
+      "points_within_25cm_of_ball": 9191
+    },
+    {
+      "frame": 135,
+      "source_time_seconds": 5.4,
+      "point_count": 1327644,
+      "uncolored_points": 145471,
+      "color_completed_points": 266318,
+      "points_within_25cm_of_ball": 9155
+    },
+    {
+      "frame": 136,
+      "source_time_seconds": 5.44,
+      "point_count": 1317343,
+      "uncolored_points": 150941,
+      "color_completed_points": 255639,
+      "points_within_25cm_of_ball": 9225
+    },
+    {
+      "frame": 137,
+      "source_time_seconds": 5.48,
+      "point_count": 1306367,
+      "uncolored_points": 149319,
+      "color_completed_points": 247657,
+      "points_within_25cm_of_ball": 9163
+    },
+    {
+      "frame": 138,
+      "source_time_seconds": 5.52,
+      "point_count": 1317399,
+      "uncolored_points": 152640,
+      "color_completed_points": 254851,
+      "points_within_25cm_of_ball": 9125
+    },
+    {
+      "frame": 139,
+      "source_time_seconds": 5.56,
+      "point_count": 1341628,
+      "uncolored_points": 167736,
+      "color_completed_points": 262941,
+      "points_within_25cm_of_ball": 9688
+    },
+    {
+      "frame": 140,
+      "source_time_seconds": 5.6,
+      "point_count": 1358038,
+      "uncolored_points": 178016,
+      "color_completed_points": 265952,
+      "points_within_25cm_of_ball": 10764
+    },
+    {
+      "frame": 141,
+      "source_time_seconds": 5.64,
+      "point_count": 1358040,
+      "uncolored_points": 170636,
+      "color_completed_points": 265447,
+      "points_within_25cm_of_ball": 11347
+    },
+    {
+      "frame": 142,
+      "source_time_seconds": 5.68,
+      "point_count": 1341403,
+      "uncolored_points": 161460,
+      "color_completed_points": 256957,
+      "points_within_25cm_of_ball": 8078
+    },
+    {
+      "frame": 143,
+      "source_time_seconds": 5.72,
+      "point_count": 1360062,
+      "uncolored_points": 167054,
+      "color_completed_points": 266853,
+      "points_within_25cm_of_ball": 6377
+    },
+    {
+      "frame": 144,
+      "source_time_seconds": 5.76,
+      "point_count": 1360992,
+      "uncolored_points": 164684,
+      "color_completed_points": 268253,
+      "points_within_25cm_of_ball": 6535
+    },
+    {
+      "frame": 145,
+      "source_time_seconds": 5.8,
+      "point_count": 1352498,
+      "uncolored_points": 158327,
+      "color_completed_points": 266629,
+      "points_within_25cm_of_ball": 6905
+    },
+    {
+      "frame": 146,
+      "source_time_seconds": 5.84,
+      "point_count": 1344679,
+      "uncolored_points": 151141,
+      "color_completed_points": 266450,
+      "points_within_25cm_of_ball": 6400
+    },
+    {
+      "frame": 147,
+      "source_time_seconds": 5.88,
+      "point_count": 1354287,
+      "uncolored_points": 154107,
+      "color_completed_points": 273175,
+      "points_within_25cm_of_ball": 6376
+    },
+    {
+      "frame": 148,
+      "source_time_seconds": 5.92,
+      "point_count": 1375967,
+      "uncolored_points": 158651,
+      "color_completed_points": 285028,
+      "points_within_25cm_of_ball": 6351
+    },
+    {
+      "frame": 149,
+      "source_time_seconds": 5.96,
+      "point_count": 1378674,
+      "uncolored_points": 162609,
+      "color_completed_points": 283729,
+      "points_within_25cm_of_ball": 6303
+    },
+    {
+      "frame": 150,
+      "source_time_seconds": 6.0,
+      "point_count": 1387410,
+      "uncolored_points": 170258,
+      "color_completed_points": 286180,
+      "points_within_25cm_of_ball": 6241
+    },
+    {
+      "frame": 151,
+      "source_time_seconds": 6.04,
+      "point_count": 1383750,
+      "uncolored_points": 162491,
+      "color_completed_points": 285120,
+      "points_within_25cm_of_ball": 6393
+    },
+    {
+      "frame": 152,
+      "source_time_seconds": 6.08,
+      "point_count": 1398111,
+      "uncolored_points": 173968,
+      "color_completed_points": 287823,
+      "points_within_25cm_of_ball": 6500
+    },
+    {
+      "frame": 153,
+      "source_time_seconds": 6.12,
+      "point_count": 1387489,
+      "uncolored_points": 176095,
+      "color_completed_points": 279922,
+      "points_within_25cm_of_ball": 9705
+    },
+    {
+      "frame": 154,
+      "source_time_seconds": 6.16,
+      "point_count": 1368501,
+      "uncolored_points": 167784,
+      "color_completed_points": 276623,
+      "points_within_25cm_of_ball": 9962
+    },
+    {
+      "frame": 155,
+      "source_time_seconds": 6.2,
+      "point_count": 1346380,
+      "uncolored_points": 157955,
+      "color_completed_points": 268485,
+      "points_within_25cm_of_ball": 9492
+    },
+    {
+      "frame": 156,
+      "source_time_seconds": 6.24,
+      "point_count": 1343315,
+      "uncolored_points": 163075,
+      "color_completed_points": 264481,
+      "points_within_25cm_of_ball": 9984
+    },
+    {
+      "frame": 157,
+      "source_time_seconds": 6.28,
+      "point_count": 1340617,
+      "uncolored_points": 153847,
+      "color_completed_points": 266583,
+      "points_within_25cm_of_ball": 10098
+    },
+    {
+      "frame": 158,
+      "source_time_seconds": 6.32,
+      "point_count": 1326010,
+      "uncolored_points": 152422,
+      "color_completed_points": 257588,
+      "points_within_25cm_of_ball": 10274
+    },
+    {
+      "frame": 159,
+      "source_time_seconds": 6.36,
+      "point_count": 1351963,
+      "uncolored_points": 157034,
+      "color_completed_points": 273659,
+      "points_within_25cm_of_ball": 11143
+    },
+    {
+      "frame": 160,
+      "source_time_seconds": 6.4,
+      "point_count": 1363560,
+      "uncolored_points": 167191,
+      "color_completed_points": 275436,
+      "points_within_25cm_of_ball": 11352
+    },
+    {
+      "frame": 161,
+      "source_time_seconds": 6.44,
+      "point_count": 1354225,
+      "uncolored_points": 162344,
+      "color_completed_points": 271028,
+      "points_within_25cm_of_ball": 12077
+    },
+    {
+      "frame": 162,
+      "source_time_seconds": 6.48,
+      "point_count": 1352866,
+      "uncolored_points": 163329,
+      "color_completed_points": 271143,
+      "points_within_25cm_of_ball": 11725
+    },
+    {
+      "frame": 163,
+      "source_time_seconds": 6.52,
+      "point_count": 1359486,
+      "uncolored_points": 165984,
+      "color_completed_points": 272335,
+      "points_within_25cm_of_ball": 11793
+    },
+    {
+      "frame": 164,
+      "source_time_seconds": 6.56,
+      "point_count": 1365776,
+      "uncolored_points": 174270,
+      "color_completed_points": 270552,
+      "points_within_25cm_of_ball": 10826
+    },
+    {
+      "frame": 165,
+      "source_time_seconds": 6.6,
+      "point_count": 1351207,
+      "uncolored_points": 162535,
+      "color_completed_points": 265928,
+      "points_within_25cm_of_ball": 9917
+    },
+    {
+      "frame": 166,
+      "source_time_seconds": 6.64,
+      "point_count": 1341909,
+      "uncolored_points": 156322,
+      "color_completed_points": 262188,
+      "points_within_25cm_of_ball": 9616
+    },
+    {
+      "frame": 167,
+      "source_time_seconds": 6.68,
+      "point_count": 1359960,
+      "uncolored_points": 157530,
+      "color_completed_points": 271658,
+      "points_within_25cm_of_ball": 9238
+    },
+    {
+      "frame": 168,
+      "source_time_seconds": 6.72,
+      "point_count": 1346200,
+      "uncolored_points": 149074,
+      "color_completed_points": 267689,
+      "points_within_25cm_of_ball": 14875
+    },
+    {
+      "frame": 169,
+      "source_time_seconds": 6.76,
+      "point_count": 1342440,
+      "uncolored_points": 147040,
+      "color_completed_points": 265768,
+      "points_within_25cm_of_ball": 16042
+    },
+    {
+      "frame": 170,
+      "source_time_seconds": 6.8,
+      "point_count": 1350012,
+      "uncolored_points": 153035,
+      "color_completed_points": 268597,
+      "points_within_25cm_of_ball": 17218
+    },
+    {
+      "frame": 171,
+      "source_time_seconds": 6.84,
+      "point_count": 1346176,
+      "uncolored_points": 152230,
+      "color_completed_points": 267696,
+      "points_within_25cm_of_ball": 15618
+    },
+    {
+      "frame": 172,
+      "source_time_seconds": 6.88,
+      "point_count": 1350733,
+      "uncolored_points": 151068,
+      "color_completed_points": 269525,
+      "points_within_25cm_of_ball": 15435
+    },
+    {
+      "frame": 173,
+      "source_time_seconds": 6.92,
+      "point_count": 1351746,
+      "uncolored_points": 140507,
+      "color_completed_points": 275146,
+      "points_within_25cm_of_ball": 14324
+    },
+    {
+      "frame": 174,
+      "source_time_seconds": 6.96,
+      "point_count": 1343365,
+      "uncolored_points": 139693,
+      "color_completed_points": 268701,
+      "points_within_25cm_of_ball": 11038
+    },
+    {
+      "frame": 175,
+      "source_time_seconds": 7.0,
+      "point_count": 1327374,
+      "uncolored_points": 139062,
+      "color_completed_points": 257799,
+      "points_within_25cm_of_ball": 9318
+    },
+    {
+      "frame": 176,
+      "source_time_seconds": 7.04,
+      "point_count": 1318552,
+      "uncolored_points": 142168,
+      "color_completed_points": 249896,
+      "points_within_25cm_of_ball": 8049
+    },
+    {
+      "frame": 177,
+      "source_time_seconds": 7.08,
+      "point_count": 1324330,
+      "uncolored_points": 140822,
+      "color_completed_points": 253339,
+      "points_within_25cm_of_ball": 7516
+    },
+    {
+      "frame": 178,
+      "source_time_seconds": 7.12,
+      "point_count": 1332389,
+      "uncolored_points": 147485,
+      "color_completed_points": 255249,
+      "points_within_25cm_of_ball": 7203
+    },
+    {
+      "frame": 179,
+      "source_time_seconds": 7.16,
+      "point_count": 1332875,
+      "uncolored_points": 147867,
+      "color_completed_points": 255254,
+      "points_within_25cm_of_ball": 7399
+    },
+    {
+      "frame": 180,
+      "source_time_seconds": 7.2,
+      "point_count": 1333682,
+      "uncolored_points": 146277,
+      "color_completed_points": 257488,
+      "points_within_25cm_of_ball": 7226
+    },
+    {
+      "frame": 181,
+      "source_time_seconds": 7.24,
+      "point_count": 1338287,
+      "uncolored_points": 146408,
+      "color_completed_points": 262976,
+      "points_within_25cm_of_ball": 6983
+    },
+    {
+      "frame": 182,
+      "source_time_seconds": 7.28,
+      "point_count": 1340042,
+      "uncolored_points": 148258,
+      "color_completed_points": 262319,
+      "points_within_25cm_of_ball": 7583
+    },
+    {
+      "frame": 183,
+      "source_time_seconds": 7.32,
+      "point_count": 1326281,
+      "uncolored_points": 146583,
+      "color_completed_points": 253178,
+      "points_within_25cm_of_ball": 8446
+    },
+    {
+      "frame": 184,
+      "source_time_seconds": 7.36,
+      "point_count": 1325171,
+      "uncolored_points": 150191,
+      "color_completed_points": 251011,
+      "points_within_25cm_of_ball": 8595
+    },
+    {
+      "frame": 185,
+      "source_time_seconds": 7.4,
+      "point_count": 1318326,
+      "uncolored_points": 151068,
+      "color_completed_points": 243646,
+      "points_within_25cm_of_ball": 8517
+    },
+    {
+      "frame": 186,
+      "source_time_seconds": 7.44,
+      "point_count": 1312646,
+      "uncolored_points": 155532,
+      "color_completed_points": 235377,
+      "points_within_25cm_of_ball": 8596
+    },
+    {
+      "frame": 187,
+      "source_time_seconds": 7.48,
+      "point_count": 1331921,
+      "uncolored_points": 156972,
+      "color_completed_points": 243829,
+      "points_within_25cm_of_ball": 8995
+    },
+    {
+      "frame": 188,
+      "source_time_seconds": 7.52,
+      "point_count": 1335121,
+      "uncolored_points": 153552,
+      "color_completed_points": 246378,
+      "points_within_25cm_of_ball": 9395
+    },
+    {
+      "frame": 189,
+      "source_time_seconds": 7.56,
+      "point_count": 1342646,
+      "uncolored_points": 162953,
+      "color_completed_points": 245494,
+      "points_within_25cm_of_ball": 9373
+    },
+    {
+      "frame": 190,
+      "source_time_seconds": 7.6,
+      "point_count": 1340693,
+      "uncolored_points": 162043,
+      "color_completed_points": 245993,
+      "points_within_25cm_of_ball": 9228
+    },
+    {
+      "frame": 191,
+      "source_time_seconds": 7.64,
+      "point_count": 1346846,
+      "uncolored_points": 165519,
+      "color_completed_points": 249166,
+      "points_within_25cm_of_ball": 9108
+    },
+    {
+      "frame": 192,
+      "source_time_seconds": 7.68,
+      "point_count": 1345378,
+      "uncolored_points": 161737,
+      "color_completed_points": 252076,
+      "points_within_25cm_of_ball": 9118
+    },
+    {
+      "frame": 193,
+      "source_time_seconds": 7.72,
+      "point_count": 1377087,
+      "uncolored_points": 179285,
+      "color_completed_points": 263003,
+      "points_within_25cm_of_ball": 9005
+    },
+    {
+      "frame": 194,
+      "source_time_seconds": 7.76,
+      "point_count": 1374447,
+      "uncolored_points": 182217,
+      "color_completed_points": 257962,
+      "points_within_25cm_of_ball": 7989
+    },
+    {
+      "frame": 195,
+      "source_time_seconds": 7.8,
+      "point_count": 1370853,
+      "uncolored_points": 180192,
+      "color_completed_points": 253626,
+      "points_within_25cm_of_ball": 9073
+    },
+    {
+      "frame": 196,
+      "source_time_seconds": 7.84,
+      "point_count": 1378866,
+      "uncolored_points": 188479,
+      "color_completed_points": 248017,
+      "points_within_25cm_of_ball": 9314
+    },
+    {
+      "frame": 197,
+      "source_time_seconds": 7.88,
+      "point_count": 1372402,
+      "uncolored_points": 176953,
+      "color_completed_points": 247398,
+      "points_within_25cm_of_ball": 9311
+    },
+    {
+      "frame": 198,
+      "source_time_seconds": 7.92,
+      "point_count": 1385210,
+      "uncolored_points": 191462,
+      "color_completed_points": 245110,
+      "points_within_25cm_of_ball": 10754
+    },
+    {
+      "frame": 199,
+      "source_time_seconds": 7.96,
+      "point_count": 1393949,
+      "uncolored_points": 200354,
+      "color_completed_points": 247340,
+      "points_within_25cm_of_ball": 9108
+    },
+    {
+      "frame": 200,
+      "source_time_seconds": 8.0,
+      "point_count": 1377559,
+      "uncolored_points": 178377,
+      "color_completed_points": 255358,
+      "points_within_25cm_of_ball": 8938
+    },
+    {
+      "frame": 201,
+      "source_time_seconds": 8.04,
+      "point_count": 1346019,
+      "uncolored_points": 159556,
+      "color_completed_points": 245504,
+      "points_within_25cm_of_ball": 9121
+    },
+    {
+      "frame": 202,
+      "source_time_seconds": 8.08,
+      "point_count": 1340222,
+      "uncolored_points": 158032,
+      "color_completed_points": 244566,
+      "points_within_25cm_of_ball": 9162
+    },
+    {
+      "frame": 203,
+      "source_time_seconds": 8.12,
+      "point_count": 1316252,
+      "uncolored_points": 154679,
+      "color_completed_points": 236535,
+      "points_within_25cm_of_ball": 9113
+    },
+    {
+      "frame": 204,
+      "source_time_seconds": 8.16,
+      "point_count": 1306984,
+      "uncolored_points": 152556,
+      "color_completed_points": 232505,
+      "points_within_25cm_of_ball": 9187
+    },
+    {
+      "frame": 205,
+      "source_time_seconds": 8.2,
+      "point_count": 1282010,
+      "uncolored_points": 145689,
+      "color_completed_points": 221082,
+      "points_within_25cm_of_ball": 8688
+    },
+    {
+      "frame": 206,
+      "source_time_seconds": 8.24,
+      "point_count": 1292044,
+      "uncolored_points": 144649,
+      "color_completed_points": 233571,
+      "points_within_25cm_of_ball": 8327
+    },
+    {
+      "frame": 207,
+      "source_time_seconds": 8.28,
+      "point_count": 1302540,
+      "uncolored_points": 143553,
+      "color_completed_points": 242935,
+      "points_within_25cm_of_ball": 8087
+    },
+    {
+      "frame": 208,
+      "source_time_seconds": 8.32,
+      "point_count": 1308829,
+      "uncolored_points": 148784,
+      "color_completed_points": 242349,
+      "points_within_25cm_of_ball": 7722
+    },
+    {
+      "frame": 209,
+      "source_time_seconds": 8.36,
+      "point_count": 1313813,
+      "uncolored_points": 147292,
+      "color_completed_points": 248752,
+      "points_within_25cm_of_ball": 7064
+    },
+    {
+      "frame": 210,
+      "source_time_seconds": 8.4,
+      "point_count": 1323594,
+      "uncolored_points": 145757,
+      "color_completed_points": 260066,
+      "points_within_25cm_of_ball": 6672
+    },
+    {
+      "frame": 211,
+      "source_time_seconds": 8.44,
+      "point_count": 1320249,
+      "uncolored_points": 143118,
+      "color_completed_points": 261362,
+      "points_within_25cm_of_ball": 6685
+    },
+    {
+      "frame": 212,
+      "source_time_seconds": 8.48,
+      "point_count": 1297444,
+      "uncolored_points": 135826,
+      "color_completed_points": 249330,
+      "points_within_25cm_of_ball": 7173
+    },
+    {
+      "frame": 213,
+      "source_time_seconds": 8.52,
+      "point_count": 1317700,
+      "uncolored_points": 141732,
+      "color_completed_points": 261915,
+      "points_within_25cm_of_ball": 6520
+    },
+    {
+      "frame": 214,
+      "source_time_seconds": 8.56,
+      "point_count": 1326076,
+      "uncolored_points": 127038,
+      "color_completed_points": 273112,
+      "points_within_25cm_of_ball": 10396
+    },
+    {
+      "frame": 215,
+      "source_time_seconds": 8.6,
+      "point_count": 1342331,
+      "uncolored_points": 130889,
+      "color_completed_points": 275421,
+      "points_within_25cm_of_ball": 9463
+    },
+    {
+      "frame": 216,
+      "source_time_seconds": 8.64,
+      "point_count": 1335075,
+      "uncolored_points": 126023,
+      "color_completed_points": 265876,
+      "points_within_25cm_of_ball": 7528
+    },
+    {
+      "frame": 217,
+      "source_time_seconds": 8.68,
+      "point_count": 1342388,
+      "uncolored_points": 116886,
+      "color_completed_points": 273691,
+      "points_within_25cm_of_ball": 8196
+    },
+    {
+      "frame": 218,
+      "source_time_seconds": 8.72,
+      "point_count": 1347166,
+      "uncolored_points": 117549,
+      "color_completed_points": 275628,
+      "points_within_25cm_of_ball": 7339
+    },
+    {
+      "frame": 219,
+      "source_time_seconds": 8.76,
+      "point_count": 1359936,
+      "uncolored_points": 116466,
+      "color_completed_points": 285806,
+      "points_within_25cm_of_ball": 7066
+    },
+    {
+      "frame": 220,
+      "source_time_seconds": 8.8,
+      "point_count": 1360627,
+      "uncolored_points": 113384,
+      "color_completed_points": 288461,
+      "points_within_25cm_of_ball": 6841
+    },
+    {
+      "frame": 221,
+      "source_time_seconds": 8.84,
+      "point_count": 1353762,
+      "uncolored_points": 111596,
+      "color_completed_points": 285822,
+      "points_within_25cm_of_ball": 7310
+    },
+    {
+      "frame": 222,
+      "source_time_seconds": 8.88,
+      "point_count": 1354168,
+      "uncolored_points": 114261,
+      "color_completed_points": 283492,
+      "points_within_25cm_of_ball": 6882
+    },
+    {
+      "frame": 223,
+      "source_time_seconds": 8.92,
+      "point_count": 1353747,
+      "uncolored_points": 107542,
+      "color_completed_points": 287050,
+      "points_within_25cm_of_ball": 6635
+    },
+    {
+      "frame": 224,
+      "source_time_seconds": 8.96,
+      "point_count": 1355357,
+      "uncolored_points": 109004,
+      "color_completed_points": 288803,
+      "points_within_25cm_of_ball": 6697
+    },
+    {
+      "frame": 225,
+      "source_time_seconds": 9.0,
+      "point_count": 1386797,
+      "uncolored_points": 119018,
+      "color_completed_points": 305910,
+      "points_within_25cm_of_ball": 6715
+    },
+    {
+      "frame": 226,
+      "source_time_seconds": 9.04,
+      "point_count": 1398727,
+      "uncolored_points": 125601,
+      "color_completed_points": 312451,
+      "points_within_25cm_of_ball": 6641
+    },
+    {
+      "frame": 227,
+      "source_time_seconds": 9.08,
+      "point_count": 1405766,
+      "uncolored_points": 129161,
+      "color_completed_points": 317963,
+      "points_within_25cm_of_ball": 6729
+    },
+    {
+      "frame": 228,
+      "source_time_seconds": 9.12,
+      "point_count": 1400396,
+      "uncolored_points": 131801,
+      "color_completed_points": 314144,
+      "points_within_25cm_of_ball": 6498
+    },
+    {
+      "frame": 229,
+      "source_time_seconds": 9.16,
+      "point_count": 1410646,
+      "uncolored_points": 138793,
+      "color_completed_points": 322878,
+      "points_within_25cm_of_ball": 8281
+    },
+    {
+      "frame": 230,
+      "source_time_seconds": 9.2,
+      "point_count": 1410031,
+      "uncolored_points": 139484,
+      "color_completed_points": 321225,
+      "points_within_25cm_of_ball": 9044
+    },
+    {
+      "frame": 231,
+      "source_time_seconds": 9.24,
+      "point_count": 1424741,
+      "uncolored_points": 150599,
+      "color_completed_points": 325724,
+      "points_within_25cm_of_ball": 8890
+    },
+    {
+      "frame": 232,
+      "source_time_seconds": 9.28,
+      "point_count": 1434491,
+      "uncolored_points": 167321,
+      "color_completed_points": 320994,
+      "points_within_25cm_of_ball": 7404
+    },
+    {
+      "frame": 233,
+      "source_time_seconds": 9.32,
+      "point_count": 1415765,
+      "uncolored_points": 170295,
+      "color_completed_points": 306923,
+      "points_within_25cm_of_ball": 7020
+    },
+    {
+      "frame": 234,
+      "source_time_seconds": 9.36,
+      "point_count": 1396429,
+      "uncolored_points": 167935,
+      "color_completed_points": 296442,
+      "points_within_25cm_of_ball": 7089
+    },
+    {
+      "frame": 235,
+      "source_time_seconds": 9.4,
+      "point_count": 1395261,
+      "uncolored_points": 164950,
+      "color_completed_points": 295975,
+      "points_within_25cm_of_ball": 7053
+    },
+    {
+      "frame": 236,
+      "source_time_seconds": 9.44,
+      "point_count": 1394813,
+      "uncolored_points": 153661,
+      "color_completed_points": 304173,
+      "points_within_25cm_of_ball": 7237
+    },
+    {
+      "frame": 237,
+      "source_time_seconds": 9.48,
+      "point_count": 1374237,
+      "uncolored_points": 137851,
+      "color_completed_points": 297318,
+      "points_within_25cm_of_ball": 7289
+    },
+    {
+      "frame": 238,
+      "source_time_seconds": 9.52,
+      "point_count": 1376076,
+      "uncolored_points": 137964,
+      "color_completed_points": 296470,
+      "points_within_25cm_of_ball": 7313
+    },
+    {
+      "frame": 239,
+      "source_time_seconds": 9.56,
+      "point_count": 1378179,
+      "uncolored_points": 144758,
+      "color_completed_points": 295981,
+      "points_within_25cm_of_ball": 7222
+    },
+    {
+      "frame": 240,
+      "source_time_seconds": 9.6,
+      "point_count": 1369706,
+      "uncolored_points": 145863,
+      "color_completed_points": 291142,
+      "points_within_25cm_of_ball": 7102
+    },
+    {
+      "frame": 241,
+      "source_time_seconds": 9.64,
+      "point_count": 1378401,
+      "uncolored_points": 147063,
+      "color_completed_points": 295410,
+      "points_within_25cm_of_ball": 7150
+    },
+    {
+      "frame": 242,
+      "source_time_seconds": 9.68,
+      "point_count": 1395807,
+      "uncolored_points": 159745,
+      "color_completed_points": 298354,
+      "points_within_25cm_of_ball": 7152
+    },
+    {
+      "frame": 243,
+      "source_time_seconds": 9.72,
+      "point_count": 1392254,
+      "uncolored_points": 154133,
+      "color_completed_points": 302981,
+      "points_within_25cm_of_ball": 7228
+    },
+    {
+      "frame": 244,
+      "source_time_seconds": 9.76,
+      "point_count": 1397262,
+      "uncolored_points": 154767,
+      "color_completed_points": 305167,
+      "points_within_25cm_of_ball": 7188
+    },
+    {
+      "frame": 245,
+      "source_time_seconds": 9.8,
+      "point_count": 1387122,
+      "uncolored_points": 154411,
+      "color_completed_points": 299901,
+      "points_within_25cm_of_ball": 7179
+    },
+    {
+      "frame": 246,
+      "source_time_seconds": 9.84,
+      "point_count": 1383896,
+      "uncolored_points": 157956,
+      "color_completed_points": 290960,
+      "points_within_25cm_of_ball": 7593
+    },
+    {
+      "frame": 247,
+      "source_time_seconds": 9.88,
+      "point_count": 1408589,
+      "uncolored_points": 157831,
+      "color_completed_points": 311179,
+      "points_within_25cm_of_ball": 7871
+    },
+    {
+      "frame": 248,
+      "source_time_seconds": 9.92,
+      "point_count": 1413652,
+      "uncolored_points": 160078,
+      "color_completed_points": 317247,
+      "points_within_25cm_of_ball": 7182
+    },
+    {
+      "frame": 249,
+      "source_time_seconds": 9.96,
+      "point_count": 1385278,
+      "uncolored_points": 154661,
+      "color_completed_points": 305696,
+      "points_within_25cm_of_ball": 8511
+    }
   ]
 }

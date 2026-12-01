@@ -7,3 +7,7 @@ The files here report measurements made on the 250-frame RGB visual-hull reconst
 - `heldout_silhouette_comparison.json` compares rendered point footprints against an estimated foreground silhouette in an unused game camera; three 8-bit thresholds are reported on 25 timestamps. This measures 2D agreement in the synthetic experiment.
 - In both comparisons `previous` is the courtside rig before specific goal avoidance. `courtside` is the adjusted rig with the baselines' cameras placed below and beside the basket supports.
 - The associated archive-independent [frame CSV](../tile_workload_frames.csv) and [summary](../tile_workload_summary.json) report tile workload measurements on the low-goal reconstruction. The native analytic release has its own [publicly reproducible workload](../procedural_workload_summary.json).
+
+### Recalculate the published statistics
+
+From the repository root, run `python3 tools/summarize_hull.py` (Python standard library). It prints the range and total of frame sizes; the sum of fallback-gray points divided by the sum of all points; the median over the per-frame ball residual medians; and the arithmetic mean of frame silhouette IoUs for each threshold. `frame_counts.json` contains both layouts under `frames` (low-goal) and `previous_frames` (standard courtside).
